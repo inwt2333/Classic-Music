@@ -2301,8 +2301,8 @@
     },
     "9d0af2dca7108100e7186128": {
       "status": "failed",
-      "attempts": 2,
-      "updatedAt": "2026-11-28T21:52:17.048Z",
+      "attempts": 3,
+      "updatedAt": "2026-11-29T21:55:18.374Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_f8a608750f6ef7dd"
@@ -2311,8 +2311,8 @@
     },
     "b314316292e49eb235dc14ac": {
       "status": "failed",
-      "attempts": 1,
-      "updatedAt": "2026-11-28T21:52:17.048Z",
+      "attempts": 2,
+      "updatedAt": "2026-11-29T21:55:18.374Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_7e65ef17211a92ab"
@@ -2321,11 +2321,31 @@
     },
     "e66a0033ee0fba5552d53426": {
       "status": "failed",
-      "attempts": 1,
-      "updatedAt": "2026-11-28T21:52:17.048Z",
+      "attempts": 2,
+      "updatedAt": "2026-11-29T21:55:18.374Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_0dd5ec661dd6ea80"
+      ],
+      "pipelineVersion": "deepseek-v4-flash:2.0.4"
+    },
+    "f0140f7cf2691a483513ab75": {
+      "status": "failed",
+      "attempts": 1,
+      "updatedAt": "2026-11-29T21:55:18.374Z",
+      "reason": "DeepSeek 请求失败（HTTP 401）",
+      "sourceEventIds": [
+        "perf_4ab39673a455929a"
+      ],
+      "pipelineVersion": "deepseek-v4-flash:2.0.4"
+    },
+    "0422368e9d9627ffc119251d": {
+      "status": "failed",
+      "attempts": 1,
+      "updatedAt": "2026-11-29T21:55:18.374Z",
+      "reason": "DeepSeek 请求失败（HTTP 401）",
+      "sourceEventIds": [
+        "perf_dbed65a648776bdd"
       ],
       "pipelineVersion": "deepseek-v4-flash:2.0.4"
     }
