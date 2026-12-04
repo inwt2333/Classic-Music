@@ -207,6 +207,16 @@ export function buildIcsCalendar(events: Array<ConcertEvent | ConcertEventSummar
         ? `节目单：${event.program.slice(0, 8).map(formatProgramLine).join("；")}`
         : undefined,
     ].filter(Boolean).join("\\n");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(event.startTime)) {
+      const nextDate = new Date(`${event.startTime}T00:00:00Z`);
+      nextDate.setUTCDate(nextDate.getUTCDate() + 1);
+      lines.push("BEGIN:VEVENT", `UID:${escapeIcsText(event.id)}@classic-music.local`, `DTSTAMP:${now}`,
+        `DTSTART;VALUE=DATE:${event.startTime.replace(/-/g, "")}`,
+        `DTEND;VALUE=DATE:${nextDate.toISOString().slice(0, 10).replace(/-/g, "")}`,
+        `SUMMARY:${escapeIcsText(event.title)}`, `LOCATION:${escapeIcsText(location)}`,
+        `DESCRIPTION:${escapeIcsText(`开演时间待定\\n${description}`)}`, "END:VEVENT");
+      continue;
+    }
     lines.push(
       "BEGIN:VEVENT",
       `UID:${escapeIcsText(event.id)}@classic-music.local`,

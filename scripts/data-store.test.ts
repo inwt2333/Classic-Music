@@ -722,3 +722,14 @@ assert.equal(noDuplicateHarbin.events.length, 1);
 assert.equal(noDuplicateHarbin.sources[0].eventCount, 1);
 
 console.log("Data store tests passed.");
+
+const dateOnly = mergeCrossSourceEvents([{ ...baseEvent, startTime: "2027-03-07", timeLabel: "时间待定" }], [])[0];
+assert.equal(dateOnly.startTime, "2027-03-07");
+assert.equal(dateOnly.timeLabel, "时间待定");
+
+assert.equal(toPublishedDataset({ ...dataset, events: [{ ...baseEvent, startTime: "2027-03-07" }] }, Date.parse("2027-03-07T12:00:00+08:00")).events.length, 1);
+const shenzhenPartialSource = { ...harbinSource, id: "shenzhen-symphony-official", name: "深圳交响乐团官网", partial: true };
+const previousShenzhen = { ...previousHarbinDataset, sources: [shenzhenPartialSource], events: [{ ...previousHarbinDataset.events[0], sourceName: shenzhenPartialSource.name, sources: [{ ...previousHarbinDataset.events[0].sources![0], sourceId: shenzhenPartialSource.id, sourceName: shenzhenPartialSource.name }] }] };
+const partialShenzhen = restoreUnavailableSourceEvents({ ...previousShenzhen, events: [], sources: [shenzhenPartialSource] }, previousShenzhen, [shenzhenPartialSource.id], Date.parse("2026-08-09T00:00:00Z"));
+assert.equal(partialShenzhen.events.length, 1);
+assert.equal(partialShenzhen.sources[0].partial, true);

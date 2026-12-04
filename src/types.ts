@@ -173,6 +173,7 @@ export type ConcertDataset = {
     url: string;
     ok: boolean;
     eventCount: number;
+    partial?: boolean;
     rawCount?: number;
     normalizedCount?: number;
     message?: string;

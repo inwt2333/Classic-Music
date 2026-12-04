@@ -522,3 +522,21 @@ assert.equal(isXianConcertHallClassical({ category: "戏剧", fullCnName: "古�
 assert.equal(isXianConcertHallClassical({ category: "音乐会", fullCnName: "阿格里奇钢琴独奏音乐会" }), true);
 
 console.log("New source parser tests passed.");
+
+async function verifyShenzhenFallback() {
+  const { loadShenzhenSymphonySources } = await import("./shenzhen-symphony");
+  const source = await loadShenzhenSymphonySources(
+    async () => { throw new Error("HTTP 403"); },
+    async () => ["https://szyyt.com/performance/show_1.html"],
+  );
+  assert.deepEqual(source.items, []);
+  assert.equal(source.primaryError, "HTTP 403");
+  assert.equal(source.supplementalUrls.length, 1);
+  await assert.rejects(() => loadShenzhenSymphonySources(
+    async () => { throw new Error("HTTP 403"); }, async () => [],
+  ), /403/);
+  const primary = await loadShenzhenSymphonySources(async () => [{ url: "http://www.sso.org.cn/1", date: "2026-12-18", title: "音乐会" }], async () => { throw new Error("HTTP 503"); });
+  assert.equal(primary.items.length, 1);
+  assert.equal(primary.supplementalError, "HTTP 503");
+}
+void verifyShenzhenFallback().catch((error) => { console.error(error); process.exitCode = 1; });

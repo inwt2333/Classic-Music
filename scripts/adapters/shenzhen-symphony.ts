@@ -50,3 +50,23 @@ export function parseShenzhenSymphonyProgramText(text: string, confidence: Progr
 
 function dedupe(items: ProgramItem[]) { const s = new Set<string>(); return items.filter((x) => { const k = `${x.composer}:${x.title}`; if (s.has(k)) return false; s.add(k); return true; }); }
 function cleanText(value: string) { return value.replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim(); }
+
+export async function loadShenzhenSymphonySources(
+  loadPrimary: () => Promise<ReturnType<typeof parseShenzhenSymphonyList>>,
+  loadSupplemental: () => Promise<string[]>,
+) {
+  let primaryError: string | undefined;
+  let supplementalError: string | undefined;
+  const items = await loadPrimary().catch((error) => {
+    primaryError = error instanceof Error ? error.message : String(error);
+    return [];
+  });
+  const supplementalUrls = await loadSupplemental().catch((error) => {
+    supplementalError = error instanceof Error ? error.message : String(error);
+    return [];
+  });
+  if (!items.length && !supplementalUrls.length && (primaryError || supplementalError)) {
+    throw new Error(`Shenzhen Symphony sources unavailable: ${primaryError || supplementalError}`);
+  }
+  return { items, supplementalUrls, primaryError, supplementalError };
+}

@@ -33,7 +33,7 @@ import {
 } from "./adapters/national-centre-performing-arts";
 import { isProgramRoleLabel, stripPerformanceForceSuffix } from "./program-role-labels";
 import { parseChinaNationalSymphonyDetail } from "./adapters/china-national-symphony";
-import { parseChinaPhilharmonicDetail } from "./adapters/china-philharmonic";
+import { parseChinaPhilharmonicDetail, parseChinaPhilharmonicList, buildChinaPhilharmonicListRequest } from "./adapters/china-philharmonic";
 import { parseShanghaiPhilharmonicDetail } from "./adapters/shanghai-philharmonic";
 import {
   isShanghaiGrandTheatreClassical,
@@ -55,6 +55,7 @@ import {
 } from "./adapters/xinghai-concert-hall";
 import {
   parseShenzhenSymphonyDetail,
+  loadShenzhenSymphonySources,
   parseShenzhenSymphonyList,
   parseShenzhenSymphonyProgramText,
 } from "./adapters/shenzhen-symphony";
@@ -398,6 +399,7 @@ async function main() {
       });
       const events = result.events;
 
+      const partial = "partial" in result && result.partial === true;
       dataset.events.push(...events);
       dataset.stats.rawEvents += rawCount;
       dataset.sources.push({
@@ -405,6 +407,7 @@ async function main() {
         name: source.name,
         url: source.url,
         ok: true,
+        ...(partial ? { partial: true, message: "部分官网不可用，已使用可访问的官方来源并保留此前演出" } : {}),
         eventCount: events.length,
         rawCount,
         normalizedCount,
@@ -1600,24 +1603,18 @@ async function scrapeChinaPhilharmonic(
   source: Extract<SourceConfig, { adapter: "china-philharmonic-html" }>,
   scrapedAt: string,
 ) {
-  const params = new URLSearchParams({
-    strSelectID: "6529",
-    i_columnid: "1701",
-    field: "field_6529:1",
-    initKind: "FieldForm",
-    currentplace: "",
-    splitflag: "",
-    fullpath: "0",
-    field_6529: "",
-  });
-  const searchUrl = new URL(`/module/search/index.jsp?${params}`, source.url).href;
-  const searchHtml = await fetchText(searchUrl);
-  const $ = cheerio.load(searchHtml);
+  const indexHtml = await fetchText(source.url);
   const detailUrls = new Set<string>();
-  $('a[href*="art_1701_"][href$=".html"]').each((_, element) => {
-    const href = $(element).attr("href");
-    if (href) detailUrls.add(new URL(href, searchUrl).href);
-  });
+  for (let page = 1; page <= 30; page += 1) {
+    const url = buildChinaPhilharmonicListRequest(indexHtml, source.url, page);
+    const response = await fetchJson(url);
+    if (!response.success || typeof response.data?.html !== "string") throw new Error("China Philharmonic list API invalid response");
+    const list = parseChinaPhilharmonicList(response.data.html, source.url);
+    const before = detailUrls.size;
+    list.urls.forEach((url) => detailUrls.add(url));
+    if (detailUrls.size >= list.total) break;
+    if (detailUrls.size === before) throw new Error("China Philharmonic pagination made no progress");
+  }
   await writeFile(
     resolve(snapshotDir, `${source.id}.list.json`),
     JSON.stringify(Array.from(detailUrls), null, 2),
@@ -1629,7 +1626,8 @@ async function scrapeChinaPhilharmonic(
     const html = await fetchText(detailUrl);
     const parsed = parseChinaPhilharmonicDetail(html);
     if (!parsed.title || !parsed.dateTime) continue;
-    const start = parseFlexibleChinaDate(parsed.dateTime);
+    const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(parsed.dateTime);
+    const start = dateOnly ? new Date(`${parsed.dateTime}T00:00:00+08:00`) : parseFlexibleChinaDate(parsed.dateTime);
     if (!start || !isBeijingVenue(parsed.venue)) continue;
     await writeFile(
       resolve(snapshotDir, `${source.id}.${detailUrl.split("/").at(-1)}`),
@@ -1652,10 +1650,10 @@ async function scrapeChinaPhilharmonic(
       city: source.city,
       venue: place.venue,
       hall: place.hall,
-      startTime: start.toISOString(),
+      startTime: dateOnly ? parsed.dateTime : start.toISOString(),
       weekday: labels.weekday,
       dateLabel: labels.dateLabel,
-      timeLabel: labels.timeLabel,
+      timeLabel: dateOnly ? "时间待定" : labels.timeLabel,
       description: parsed.description,
       status: "scheduled",
       sourceName: source.name,
@@ -1981,11 +1979,14 @@ async function scrapeShenzhenSymphony(
   source: Extract<SourceConfig, { adapter: "shenzhen-symphony-html" }>,
   scrapedAt: string,
 ) {
-  const listHtml = await fetchText(source.url);
-  const items = parseShenzhenSymphonyList(listHtml, source.url);
-  const supplementalUrls = source.supplementalIndexUrl
-    ? await discoverShenzhenConcertHallPages(source.supplementalIndexUrl, source.supplementalMaxPages)
-    : [];
+  const { items, supplementalUrls, primaryError, supplementalError } = await loadShenzhenSymphonySources(
+    async () => parseShenzhenSymphonyList(await fetchText(source.url), source.url),
+    async () => source.supplementalIndexUrl
+      ? discoverShenzhenConcertHallPages(source.supplementalIndexUrl, source.supplementalMaxPages) : [],
+  );
+  if (primaryError) console.warn(`[source] ${source.name}: 乐团官网不可用，使用深圳音乐厅官方演出页：${primaryError}`);
+  if (supplementalError) console.warn(`[source] ${source.name}: 深圳音乐厅补充索引不可用：${supplementalError}`);
+  let partial = Boolean(primaryError || supplementalError);
   const localOcr = useOcr ? await createConfiguredOcr() : undefined;
   const events: ConcertEvent[] = [];
   try {
@@ -2007,7 +2008,14 @@ async function scrapeShenzhenSymphony(
     }
     const supplementalDates = new Set(events.map((event) => event.startTime.slice(0, 10)));
     for (const item of items) {
-      const html = await fetchText(item.url);
+      let html: string;
+      try { html = await fetchText(item.url); }
+      catch (error) {
+        if (!events.length) throw error;
+        partial = true;
+        console.warn(`[source] ${source.name}: 乐团详情不可用，保留官方场馆结果：${error instanceof Error ? error.message : String(error)}`);
+        break;
+      }
       const parsed = parseShenzhenSymphonyDetail(html, item.url);
       const key = `sso_sz_${stableId(item.url).replace("perf_", "")}`;
       const extraction = !parsed.program.length && parsed.imageUrls.length && localOcr
@@ -2022,7 +2030,7 @@ async function scrapeShenzhenSymphony(
         evidenceText: html }));
     }
   } finally { await localOcr?.terminate(); }
-  return { rawCount: items.length + supplementalUrls.length, events: dedupeEvents(events) };
+  return { rawCount: items.length + supplementalUrls.length, events: dedupeEvents(events), partial };
 }
 
 async function scrapeShenzhenConcertHall(

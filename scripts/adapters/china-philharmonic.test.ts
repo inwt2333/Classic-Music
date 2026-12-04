@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import { parseChinaPhilharmonicDetail } from "./china-philharmonic";
+import { readFileSync } from "node:fs";
+import { parseChinaPhilharmonicDetail, parseChinaPhilharmonicList, buildChinaPhilharmonicListRequest } from "./china-philharmonic";
 
 const parsed = parseChinaPhilharmonicDetail(`
   <meta name="ArticleTitle" content="余隆与梅第扬演绎久石让与德沃夏克">
@@ -27,3 +28,14 @@ assert.equal(parsed.program.length, 2);
 assert.deepEqual(parsed.program[0].alternateTitles, ["Joe Hisaishi: Viola Saga for orchestra"]);
 
 console.log("China Philharmonic parser tests passed.");
+
+const modern = parseChinaPhilharmonicDetail(readFileSync("scripts/fixtures/china-philharmonic/brahms-2027.html", "utf8"));
+assert.equal(modern.dateTime, "2027-03-07");
+assert.equal(modern.program.length, 2);
+assert.equal(parsed.dateTime, "2026年06月26日 星期五 19:30");
+const listing = parseChinaPhilharmonicList(readFileSync("scripts/fixtures/china-philharmonic/list.html", "utf8"), "http://www.cpolive.com/");
+assert.equal(listing.urls.length, 5);
+assert.equal(listing.total, 5);
+const request = buildChinaPhilharmonicListRequest(readFileSync("scripts/fixtures/china-philharmonic/index.html", "utf8"), "http://www.cpolive.com/col/col1701/index.html", 2);
+assert.equal(new URL(request).pathname, "/api-gateway/jpaas-publish-server/front/page/build/unit");
+assert.equal(JSON.parse(new URL(request).searchParams.get("paramJson")!).pageNo, 2);

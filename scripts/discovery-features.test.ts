@@ -259,3 +259,9 @@ assert.ok(issues.some((issue) => issue.includes("场馆")));
 assert.ok(issues.some((issue) => issue.includes("乐团")));
 
 console.log("Discovery feature tests passed.");
+
+const { buildIcsCalendar } = require("../src/product-features");
+const calendarWithoutTime = buildIcsCalendar([summary({ startTime: "2027-03-07", timeLabel: "时间待定" })]);
+assert.ok(calendarWithoutTime.includes("DTSTART;VALUE=DATE:20270307"));
+assert.ok(calendarWithoutTime.includes("DTEND;VALUE=DATE:20270308"));
+assert.ok(!calendarWithoutTime.includes("TRIGGER:-PT2H"));

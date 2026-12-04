@@ -53,7 +53,7 @@ export async function prepareAndPersistDataset(
   const retainedDataset = restoreUnavailableSourceEvents(
     recoveredDataset,
     previous,
-    ["harbin-music-hall-maitix"],
+    ["harbin-music-hall-maitix", ...dataset.sources.filter((source) => source.partial).map((source) => source.id)],
   );
   const manualEventPath = resolve(dirname(databasePath), "manual-events.json");
   const manualEvents = await loadManualEvents(manualEventPath);
@@ -342,7 +342,11 @@ export function buildIndex(dataset: ConcertDataset): ConcertIndexDataset {
 }
 
 export function toPublishedDataset(dataset: ConcertDataset, now = Date.now()): ConcertDataset {
-  const events = dataset.events.filter((event) => new Date(event.startTime).getTime() >= now);
+  const events = dataset.events.filter((event) => {
+    const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(event.startTime);
+    const cutoff = dateOnly ? new Date(`${event.startTime}T23:59:59+08:00`).getTime() : new Date(event.startTime).getTime();
+    return cutoff >= now;
+  });
   const countBySource = new Map<string, number>();
   for (const event of events) {
     for (const source of event.sources ?? []) {
@@ -1071,7 +1075,7 @@ function mergeEventGroup(
     projectId,
     weekday: dateLabels.weekday,
     dateLabel: dateLabels.dateLabel,
-    timeLabel: dateLabels.timeLabel,
+    timeLabel: /^\d{4}-\d{2}-\d{2}$/.test(base.startTime) ? "时间待定" : dateLabels.timeLabel,
     description: ranked.find((event) => event.description)?.description,
     price: ranked.find((event) => event.price)?.price,
     priceTiers: Array.from(new Set(group.flatMap((event) => event.priceTiers ?? []))).sort((a, b) => a - b),

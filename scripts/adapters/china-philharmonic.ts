@@ -7,10 +7,10 @@ export function parseChinaPhilharmonicDetail(html: string) {
   const paragraphs = article.find("p").toArray();
   const title =
     cleanText($('meta[name="ArticleTitle"]').attr("content") ?? "") || cleanText($(".content h2").first().text());
-  const dateTime =
-    cleanText($('meta[name="PubDate"]').attr("content") ?? "") ||
-    cleanText($("ul.desc li").first().text()).match(/20\d{2}年\d{1,2}月\d{1,2}日.*?\d{1,2}:\d{2}/)?.[0] ||
-    "";
+  const scheduleText = cleanText($("ul.desc li").first().text());
+  const date = scheduleText.match(/(20\d{2})年(\d{1,2})月(\d{1,2})日/);
+  const dateTime = scheduleText.match(/20\d{2}年\d{1,2}月\d{1,2}日.*?\d{1,2}:\d{2}/)?.[0]
+    || (date ? `${date[1]}-${date[2].padStart(2, "0")}-${date[3].padStart(2, "0")}` : "");
   const venue = cleanText($("ul.desc li").eq(1).clone().find("a").remove().end().text());
 
   const markers = markerIndexes($, paragraphs);
@@ -121,4 +121,27 @@ function unique<T>(values: T[]) {
 
 function cleanText(value: string) {
   return value.replace(/\u00a0/g, " ").replace(/\s+/g, " ").trim();
+}
+
+export function buildChinaPhilharmonicListRequest(html: string, pageUrl: string, page = 1) {
+  const $ = cheerio.load(html);
+  const unit = $("script[queryData][url]").first();
+  const path = unit.attr("url");
+  if (!path) throw new Error("China Philharmonic list unit missing");
+  const url = new URL(path, pageUrl);
+  if (url.origin !== new URL(pageUrl).origin) throw new Error("China Philharmonic list unit origin mismatch");
+  const query = JSON.parse((unit.attr("querydata") || "{}").replace(/'/g, '"'));
+  for (const [key, value] of Object.entries(query)) url.searchParams.set(key, String(value));
+  url.searchParams.set("paramJson", JSON.stringify({ pageNo: page, pageSize: 30 }));
+  return url.href;
+}
+
+export function parseChinaPhilharmonicList(html: string, baseUrl: string) {
+  const $ = cheerio.load(html);
+  const urls = new Set<string>();
+  $('a[href$=".html"]').each((_, element) => {
+    const url = new URL($(element).attr("href")!, baseUrl);
+    if (url.origin === new URL(baseUrl).origin && /\/col\/col1701\/art\/\d{4}\/art_[\da-f]+\.html$/.test(url.pathname)) urls.add(url.href);
+  });
+  return { urls: [...urls], total: Number($("[data-total]").attr("data-total") || urls.size) };
 }
