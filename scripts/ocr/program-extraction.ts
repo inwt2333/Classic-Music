@@ -115,6 +115,9 @@ export function normalizeOcrText(value: string) {
 function isPlausibleProgramItem(item: ProgramItem) {
   const title = item.title.trim();
   if (title.length < 2 || title.length > 180) return false;
+  // 海报中的信息区标签可能被 OCR 保留为完整的「曲目」，包括混用括号。
+  const label = title.replace(/[【】\[\]（）()\s:：]/g, "");
+  if (/^(?:演出|开演)(?:时间|日期|剧院|场馆|地点)|^(?:节目单|曲目单|购票须知)$/.test(label)) return false;
   if (
     /^(?:曲目|节目单|programme?s?|艺术家简介|演出阵容|温馨提示|购票须知)$|音乐会(?:[IVⅠⅡⅢⅣⅤ]+)?$/i.test(
       title,

@@ -183,4 +183,15 @@ assert.equal(
   "节目单\n曲目; 贝多芬",
 );
 
+for (const structured of [false, true]) {
+  const source = page("节目单\nCity of Stars\nAnother Day of Sun\n【演出时间]】\n【演出剧院】");
+  const program = ["City of Stars", "Another Day of Sun", "【演出时间]】", "【演出剧院】"]
+    .map((title) => ({ title, confidence: "ocr" as const }));
+  const result = evaluateOcrProgram([{ ...source,
+    ...(structured ? { programSections: [{ program }] } : {}),
+  }], () => program);
+  assert.equal(result.accepted, true);
+  assert.deepEqual(result.program.map((item) => item.title), ["City of Stars", "Another Day of Sun"]);
+}
+
 console.log("OCR extraction quality-gate tests passed.");

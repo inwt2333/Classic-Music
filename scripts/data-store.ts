@@ -1419,6 +1419,8 @@ export function sanitizeKnownSourceProgram(event: ConcertEvent): ConcertEvent {
 
 function isUnmistakablyNonProgramItem(item: ProgramItem, sourceName: string) {
   const title = normalizeProgramTitle(item.title);
+  const label = title.replace(/[【】\[\]（）()\s:：]/g, "");
+  if (/^(?:演出|开演)(?:时间|日期|剧院|场馆|地点)$/.test(label)) return true;
   const composer = normalizeProgramTitle(item.composer ?? "");
   if (/^(?:注|说明|备注|曲目说明|温馨提示)\s*[：:]/.test(title)) return true;
   if (/^(?:演出|演奏|伴奏|领唱|合唱|独唱|指挥|艺术指导|钢琴伴奏)$/.test(composer)) return true;

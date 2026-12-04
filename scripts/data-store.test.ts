@@ -359,6 +359,17 @@ assert.equal(arrangedOverture.title, "魔笛序曲");
 assert.equal(arrangedOverture.composer, "莫扎特");
 assert.deepEqual(arrangedOverture.credits, [{ name: "阿卡迪·瑟佩尔", role: "改编" }]);
 
+const sanitizedPoster = sanitizeKnownSourceProgram({
+  ...baseEvent,
+  sourceName: "上海东方艺术中心官网",
+  program: [
+    { title: "City of Stars", confidence: "ocr" },
+    { title: "【演出时间]】", confidence: "ocr" },
+    { title: "【演出剧院】", confidence: "ocr" },
+  ],
+});
+assert.deepEqual(sanitizedPoster.program.map((item) => item.title), ["City of Stars"]);
+
 const sanitizedNcpa = sanitizeKnownSourceProgram({
   ...baseEvent,
   sourceName: "国家大剧院官网",
