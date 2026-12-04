@@ -467,6 +467,21 @@
       "reviewedAt": "2026-08-08T14:41:05.043Z"
     },
     {
+      "id": "mapping_auto_966aee13e05f4e89",
+      "workId": "work_000001",
+      "composers": [
+        "路德维希・凡・贝多芬"
+      ],
+      "titles": [
+        "c 小调第五交响曲，作品 67"
+      ],
+      "opus": [
+        "作品 67"
+      ],
+      "method": "automated-exact",
+      "reviewedAt": "2026-12-04T22:09:26.299Z"
+    },
+    {
       "id": "mapping_auto_a6b38b87ed28d0ae",
       "workId": "work_auto_44ced29ce961d011",
       "composers": [
