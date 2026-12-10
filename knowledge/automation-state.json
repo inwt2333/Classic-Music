@@ -2462,8 +2462,8 @@
     },
     "795343eac2105e67d8e6af7f": {
       "status": "failed",
-      "attempts": 2,
-      "updatedAt": "2026-12-09T00:57:01.625Z",
+      "attempts": 3,
+      "updatedAt": "2026-12-10T05:13:46.192Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_f6743e1b0c0d0908"
@@ -2472,8 +2472,8 @@
     },
     "7d92b40dbea7f151eecdaa87": {
       "status": "failed",
-      "attempts": 2,
-      "updatedAt": "2026-12-09T00:57:01.625Z",
+      "attempts": 3,
+      "updatedAt": "2026-12-10T05:13:46.192Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_e3c62b45b7689841"
@@ -2482,8 +2482,8 @@
     },
     "a476288241cbd29c9d1c787b": {
       "status": "failed",
-      "attempts": 1,
-      "updatedAt": "2026-12-08T03:46:25.922Z",
+      "attempts": 2,
+      "updatedAt": "2026-12-10T05:13:46.192Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_2980fb235025a14f"
@@ -2492,11 +2492,21 @@
     },
     "177a4b00c893b726e00a3263": {
       "status": "failed",
-      "attempts": 1,
-      "updatedAt": "2026-12-09T00:57:01.625Z",
+      "attempts": 2,
+      "updatedAt": "2026-12-10T05:13:46.192Z",
       "reason": "DeepSeek 请求失败（HTTP 401）",
       "sourceEventIds": [
         "perf_72b809910a2c6db0"
+      ],
+      "pipelineVersion": "deepseek-v4-flash:2.0.4"
+    },
+    "aa2e82a55f21baec5714ccce": {
+      "status": "failed",
+      "attempts": 1,
+      "updatedAt": "2026-12-10T05:13:46.192Z",
+      "reason": "DeepSeek 请求失败（HTTP 401）",
+      "sourceEventIds": [
+        "perf_dedaed0db4783949"
       ],
       "pipelineVersion": "deepseek-v4-flash:2.0.4"
     }
