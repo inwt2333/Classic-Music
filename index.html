@@ -2,7 +2,7 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
     <link rel="apple-touch-icon" href="%BASE_URL%app-icon-180.png" />
     <meta
@@ -60,7 +60,7 @@
     <div id="root">
       <main class="boot-shell" aria-label="正在加载古典乐演出日历">
         <header class="boot-header">
-          <img src="%BASE_URL%brand-logo.png" alt="" aria-hidden="true" />
+          <img src="%BASE_URL%favicon.png" alt="" aria-hidden="true" />
           <div><strong>古典乐演出日历</strong><span>全国演出 · 持续更新</span></div>
         </header>
         <section class="boot-main">
@@ -72,41 +72,6 @@
         </section>
       </main>
     </div>
-    <script>
-      (() => {
-        if (!("serviceWorker" in navigator)) return;
-        const appBase = "%BASE_URL%";
-        const cleanupKey = `classic-music-cache-cleanup:${appBase}`;
-        navigator.serviceWorker.getRegistrations().then(async (registrations) => {
-          const owned = registrations.filter((registration) => {
-            try {
-              return new URL(registration.scope).pathname === appBase;
-            } catch {
-              return false;
-            }
-          });
-          if (!owned.length) return;
-
-          const wasControlled = Boolean(navigator.serviceWorker.controller);
-          await Promise.all(owned.map((registration) => registration.unregister()));
-          if ("caches" in window) {
-            const names = await caches.keys();
-            await Promise.all(
-              names.filter((name) => name.startsWith("classic-music-")).map((name) => caches.delete(name)),
-            );
-          }
-
-          if (!wasControlled) return;
-          try {
-            if (sessionStorage.getItem(cleanupKey)) return;
-            sessionStorage.setItem(cleanupKey, "1");
-            window.location.reload();
-          } catch {
-            // The current page remains usable if private browsing blocks storage.
-          }
-        }).catch(() => undefined);
-      })();
-    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

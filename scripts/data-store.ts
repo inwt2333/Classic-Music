@@ -30,6 +30,7 @@ import { applyManualReviews, loadManualReviews } from "./review-store";
 import { attachOcrEvidence, loadOcrEvidence } from "./ocr/evidence";
 import { mergeXinghaiProgramTranslations } from "./adapters/xinghai-concert-hall";
 import { buildCalendarFeed, buildChangesRss, buildFeedIndex, cityFeedSlug } from "./feeds";
+import { latestChangesByEvent } from "../src/discovery-features";
 
 type PreparedData = {
   dataset: ConcertDataset;
@@ -80,27 +81,7 @@ export async function prepareAndPersistDataset(
     events: reviewedEvents,
     stats: { ...retainedDataset.stats, normalizedEvents: reviewedEvents.length },
   };
-  const entities = buildEntities(canonicalDataset);
-  const latestChanges = buildChanges(previous, canonicalDataset);
-  const changes = mergeChangeHistory(
-    await readPreviousChangeHistory(resolve(dirname(outputPath), "changes.json")),
-    latestChanges,
-  );
-  const eventRedirects = await mergeEventRedirects(
-    resolve(dirname(outputPath), "redirects.json"),
-    buildEventRedirects(previous, canonicalDataset),
-    canonicalDataset,
-  );
-  const publishedDataset = toPublishedDataset(canonicalDataset);
-  const index = buildIndex(publishedDataset);
-  const publishedEntities = buildEntities(publishedDataset);
-  const knowledge = prepareKnowledge(knowledgeRegistry, publishedDataset);
-  const knowledgeAutomation = await summarizeKnowledgeAutomation(resolve(dirname(databasePath), ".."));
-  const prepared = { dataset: canonicalDataset, index, entities, changes, eventRedirects, knowledgeAutomation, publishedDataset, publishedEntities, knowledge };
-
-  await persistSqlite(prepared, databasePath);
-  await exportStaticData(prepared, outputPath);
-  return prepared;
+  return persistReviewedDataset(canonicalDataset, previous, knowledgeRegistry, outputPath, databasePath);
 }
 
 export async function reapplyManualReviewsAndPersist(
@@ -135,33 +116,33 @@ export async function reapplyManualReviewsAndPersist(
       normalizedEvents: reviewedEvents.length,
     },
   };
-  const entities = buildEntities(reviewedDataset);
-  const latestChanges = buildChanges(previous, reviewedDataset);
+  return persistReviewedDataset(reviewedDataset, previous, knowledgeRegistry, outputPath, databasePath);
+}
+
+async function persistReviewedDataset(
+  dataset: ConcertDataset,
+  previous: ConcertDataset | null,
+  knowledgeRegistry: KnowledgeRegistry,
+  outputPath: string,
+  databasePath: string,
+) {
+  const entities = buildEntities(dataset);
+  const latestChanges = buildChanges(previous, dataset);
   const changes = mergeChangeHistory(
     await readPreviousChangeHistory(resolve(dirname(outputPath), "changes.json")),
     latestChanges,
   );
   const eventRedirects = await mergeEventRedirects(
     resolve(dirname(outputPath), "redirects.json"),
-    buildEventRedirects(previous, reviewedDataset),
-    reviewedDataset,
+    buildEventRedirects(previous, dataset),
+    dataset,
   );
-  const publishedDataset = toPublishedDataset(reviewedDataset);
-  const index = buildIndex(publishedDataset);
+  const publishedDataset = toPublishedDataset(dataset);
+  const index = buildIndex(publishedDataset, changes);
   const publishedEntities = buildEntities(publishedDataset);
   const knowledge = prepareKnowledge(knowledgeRegistry, publishedDataset);
   const knowledgeAutomation = await summarizeKnowledgeAutomation(resolve(dirname(databasePath), ".."));
-  const prepared = {
-    dataset: reviewedDataset,
-    index,
-    entities,
-    changes,
-    eventRedirects,
-    knowledgeAutomation,
-    publishedDataset,
-    publishedEntities,
-    knowledge,
-  };
+  const prepared = { dataset, index, entities, changes, eventRedirects, knowledgeAutomation, publishedDataset, publishedEntities, knowledge };
 
   await persistSqlite(prepared, databasePath);
   await exportStaticData(prepared, outputPath);
@@ -330,8 +311,14 @@ export function mergeCrossSourceEvents(
   return groups.map((group) => mergeEventGroup(group, sourceIdByName));
 }
 
-export function buildIndex(dataset: ConcertDataset): ConcertIndexDataset {
+export function buildIndex(dataset: ConcertDataset, changes?: ChangeDataset): ConcertIndexDataset {
+  const ids = new Set(dataset.events.map((event) => event.id));
+  const latestChanges = changes && Object.fromEntries(
+    [...latestChangesByEvent(changes)].filter(([id]) => ids.has(id))
+      .map(([id, { type, detectedAt }]) => [id, { type, detectedAt }]),
+  );
   return {
+    latestChanges,
     schemaVersion: 2,
     generatedAt: dataset.generatedAt,
     city: dataset.city,
@@ -349,8 +336,8 @@ export function toPublishedDataset(dataset: ConcertDataset, now = Date.now()): C
   });
   const countBySource = new Map<string, number>();
   for (const event of events) {
-    for (const source of event.sources ?? []) {
-      countBySource.set(source.sourceId, (countBySource.get(source.sourceId) ?? 0) + 1);
+    for (const id of new Set(event.sources?.map((reference) => reference.sourceId))) {
+      countBySource.set(id, (countBySource.get(id) ?? 0) + 1);
     }
     if (!event.sources?.length) {
       const source = dataset.sources.find((item) => item.name === event.sourceName);
@@ -606,7 +593,7 @@ export function mergeChangeHistory(
   return {
     schemaVersion: 2,
     generatedAt: latest.generatedAt,
-    latestChangeIds: latestChanges.map((item) => item.id),
+    latestChangeIds: Array.from(currentRun),
     runs: Array.from(runsByTime, ([generatedAt, ids]) => ({
       generatedAt,
       changeIds: Array.from(ids),
@@ -700,6 +687,7 @@ async function summarizeKnowledgeAutomation(root: string) {
 }
 
 async function writeStatsFile(prepared: PreparedData, dataDir: string) {
+  const sourceCounts = new Map(prepared.publishedDataset.sources.map((source) => [source.id, source.eventCount]));
   const qualityCounts: Record<string, number> = {};
   const cityCounts: Record<string, number> = {};
   for (const event of prepared.publishedDataset.events) {
@@ -717,8 +705,10 @@ async function writeStatsFile(prepared: PreparedData, dataDir: string) {
     sources: prepared.dataset.sources.map((source) => ({
       id: source.id,
       name: source.name,
+      url: source.url,
       ok: source.ok,
       eventCount: source.eventCount,
+      upcomingCount: sourceCounts.get(source.id) ?? 0,
       rawCount: source.rawCount,
       normalizedCount: source.normalizedCount,
       message: source.message,
@@ -753,15 +743,16 @@ async function writeFeedFiles(prepared: PreparedData, dataDir: string) {
       "utf8",
     );
   }
-  for (const [sourceId, events] of eventsBySource) {
+  const feedIndex = buildFeedIndex(prepared.publishedDataset);
+  for (const [sourceId, source] of Object.entries(feedIndex.sources)) {
     await writeFile(
       resolve(feedsDir, "sources", `${sourceId}.ics`),
-      buildCalendarFeed(events, { name: `古典音乐演出日历 · ${events[0]?.sourceName ?? sourceId}`, generatedAt }),
+      buildCalendarFeed(eventsBySource.get(sourceId) ?? [], { name: `古典音乐演出日历 · ${source.name}`, generatedAt }),
       "utf8",
     );
   }
   await writeFile(resolve(feedsDir, "changes.rss.xml"), buildChangesRss(prepared.changes), "utf8");
-  await writeFile(resolve(feedsDir, "index.json"), JSON.stringify(buildFeedIndex(prepared.publishedDataset)), "utf8");
+  await writeFile(resolve(feedsDir, "index.json"), JSON.stringify(feedIndex), "utf8");
 }
 
 async function persistSqlite(prepared: PreparedData, databasePath: string) {
@@ -1158,6 +1149,7 @@ function toSummary(event: ConcertEvent): ConcertEventSummary {
     })),
     searchText,
     sourceCount: event.sources?.length ?? 1,
+    sourceIds: [...new Set(event.sources?.map((source) => source.sourceId))],
   };
 }
 
@@ -1246,7 +1238,8 @@ function assignProgramIdentities(
       const knowledgeMapping = mapProgramItemToKnowledge(normalizedItem, knowledgeRegistry);
       return {
         ...normalizedItem,
-        ...knowledgeMapping,
+        knowledgeWorkId: knowledgeMapping.knowledgeWorkId,
+        knowledgeMapping: knowledgeMapping.knowledgeMapping,
         id: stableId("program", `${event.id}:${index}:${itemWorkId}`),
         workId: itemWorkId,
       };

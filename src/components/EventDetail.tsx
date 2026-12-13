@@ -46,6 +46,8 @@ import {
 export default function EventDetail({
   event,
   loading,
+  error,
+  onRetry,
   open,
   modal,
   entitiesByKey,
@@ -68,6 +70,8 @@ export default function EventDetail({
 }: {
   event: ConcertEvent | null;
   loading: boolean;
+  error?: string;
+  onRetry?: () => void;
   open: boolean;
   modal: boolean;
   entitiesByKey: Map<string, EntityRecord>;
@@ -119,7 +123,8 @@ export default function EventDetail({
       <section ref={panelRef} className={`detail-panel empty ${open ? "open" : ""}`}>
         <DetailClose buttonRef={closeButtonRef} onClose={onClose} />
         <Music size={28} />
-        <p>选择一场演出查看节目单和购票信息</p>
+        <p role="status">{error || "选择一场演出查看节目单和购票信息"}</p>
+        {onRetry && <button type="button" onClick={onRetry}>重试</button>}
       </section>
     );
   }
@@ -163,7 +168,7 @@ export default function EventDetail({
       <div className="detail-meta">
         <span><CalendarDays size={16} />{formatDateTime(event.startTime)}</span>
         <button type="button" onClick={() => onExploreVenue(event.venue)}>
-          <MapPin size={16} />{formatEventVenue(event)}
+          <MapPin size={16} />{event.city} · {formatEventVenue(event)}
         </button>
         {event.price ? <span><Ticket size={16} />{event.price}</span> : null}
         {event.ticketStatus === "on-sale" ? <span className="ticket-pill on-sale">售票中</span> : null}
@@ -178,9 +183,8 @@ export default function EventDetail({
             <Ticket size={16} />购票
           </a>
         ) : null}
-        <a href={event.sourceUrl} target="_blank" rel="noreferrer">
-          <ExternalLink size={16} />官网详情
-        </a>
+        {(event.ticketUrl !== event.sourceUrl || event.ticketStatus === "sold-out" || event.ticketStatus === "off-sale") &&
+          <a href={event.sourceUrl} target="_blank" rel="noreferrer"><ExternalLink size={16} />演出详情原文</a>}
         <button type="button" onClick={() => onDownloadIcs(event)}>
           <Download size={16} />加入日历
         </button>
@@ -203,6 +207,7 @@ export default function EventDetail({
       <div className="personal-actions" aria-label="个人标记">
         <button
           type="button"
+          aria-pressed={personalStatus === "interested"}
           className={personalStatus === "interested" ? "active" : ""}
           onClick={() => onSetPersonalStatus(event, personalStatus === "interested" ? null : "interested")}
         >
@@ -210,6 +215,7 @@ export default function EventDetail({
         </button>
         <button
           type="button"
+          aria-pressed={personalStatus === "attended"}
           className={personalStatus === "attended" ? "active" : ""}
           onClick={() => onSetPersonalStatus(event, personalStatus === "attended" ? null : "attended")}
         >

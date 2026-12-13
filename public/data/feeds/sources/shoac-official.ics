@@ -5,676 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:古典音乐演出日历 · 上海东方艺术中心官网
 BEGIN:VEVENT
-UID:perf_ad83d8df1af5fec4@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260829T060000Z
-DTEND:20260829T080000Z
-SUMMARY:星耀之约·音你闪耀音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥680
-URL:https://www.shoac.com.cn/#/detail?projectId=1299017649881477120
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_ca6ae48053f3bbb6@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260829T113000Z
-DTEND:20260829T133000Z
-SUMMARY:许忠与上海歌剧院交响乐团演绎莫扎特
+UID:perf_8c73f8cd9729bd39@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:《权力的游戏》超燃史诗冬日交响音乐会
 LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:许忠与上海歌剧院交响乐团\n¥180 - ¥680\n莫扎特·降E大调第九钢琴协奏曲“热纳米”，作品271\n莫扎特·C大调
- 第二十一钢琴协奏曲，作品467\n莫扎特·D大调第三十一交响曲“巴黎”，作品297\n莫扎特·D大调第三十八交响曲“布拉格”，作品504
-URL:https://www.shoac.com.cn/#/detail?projectId=1276853225232302080
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_ee5ef32e7fe595c1@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260830T060000Z
-DTEND:20260830T080000Z
-SUMMARY:星耀之约·音你闪耀音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥680
-URL:https://www.shoac.com.cn/#/detail?projectId=1299017649881477120
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_93fd23c27ad58adc@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260830T060000Z
-DTEND:20260830T080000Z
-SUMMARY:Key上海交响乐音乐会2026——键曲回响
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥880\n鸟之诗\n夏影\n等风的日子\nLittle Busters Medley\nCLANNAD Su
- ite
-URL:https://www.shoac.com.cn/#/detail?projectId=1288848393559138304
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_48d03b4d7848ab06@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260830T113000Z
-DTEND:20260830T133000Z
-SUMMARY:Key上海交响乐音乐会2026——键曲回响
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥880\n鸟之诗\n夏影\n等风的日子\nLittle Busters Medley\nCLANNAD Su
- ite
-URL:https://www.shoac.com.cn/#/detail?projectId=1288848393559138304
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_69619ec6fd78cdf3@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260903T114500Z
-DTEND:20260903T134500Z
-SUMMARY:《光与行-苏美玲独唱音乐会》
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥380\n应尚能·我侬词\n丁善德·玻璃窗\n邹彦卓·新编燕子歌\n郑镇玉·闺女之歌\n三宝·相思
-URL:https://www.shoac.com.cn/#/detail?projectId=1287044463345242112
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_6fa37ec9ec423f60@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260904T113000Z
-DTEND:20260904T133000Z
-SUMMARY:南方回响-Marcin Dylla(马钦·迪拉)古典吉他演奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥120 - ¥480\n华金·图里纳·塞维利亚纳，作品号29\n若安·玛能·幻想奏鸣曲，作品号22\n弗朗西斯科·泰雷嘉·
- 玛祖卡四首\n何塞·玛丽亚·桑切斯·维尔杜·书写 I\n华金·罗德里格·祈祷与舞蹈
-URL:https://www.shoac.com.cn/#/detail?projectId=1279023567967125504
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_b288f08773faa14c@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260904T114500Z
-DTEND:20260904T134500Z
-SUMMARY:未来大师：浮生若梦——汪月含早期钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥80 - ¥300\n海顿·C大调第60奏鸣曲\n贝多芬·C大调“黎明”奏鸣曲\n舒曼·童年情景\n舒伯特·即兴曲四首，D
- . 899
-URL:https://www.shoac.com.cn/#/detail?projectId=1216386638815326208
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_dafacbc62c2e4b94@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260905T020000Z
-DTEND:20260905T040000Z
-SUMMARY:2026东方市民音乐会：法朵音乐节——葡萄牙歌后克里斯蒂娜·布兰科音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥50 - ¥80\n冷澈之光\n云之河\n自由\n圆海夫人\n我将法朵深藏于感官
-URL:https://www.shoac.com.cn/#/detail?projectId=1253302967820189696
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_1313462567317362@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260905T113000Z
-DTEND:20260905T133000Z
-SUMMARY:帕格尼尼冠军之夜——吉博尼&达莉娅小提琴与吉他音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥80 - ¥480\n帕格尼尼·E小调奏鸣曲，选自《六首小提琴与吉他奏鸣曲》\n马斯内·沉思曲\n帕格尼尼·6首小提琴随想
- 曲，选自《24首随想曲集》\n朱塞佩·塔尔蒂尼·魔鬼的颤音\n弗朗西斯科·塔雷加·阿拉伯风格随想曲（吉他独奏）
-URL:https://www.shoac.com.cn/#/detail?projectId=1280905486115831808
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_4d6abef4805ad402@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260906T113000Z
-DTEND:20260906T133000Z
-SUMMARY:上海爱乐乐团2026-2027音乐季 开幕音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:上海爱乐乐团\n指挥：张艺\n¥50 - ¥480\n德米特里·肖斯塔科维奇·交响合唱《阳光照耀着我们的祖国》，作品90（中
- 国首演）\n德米特里·肖斯塔科维奇·芭蕾组曲《螺栓》，作品27a\n德米特里·肖斯塔科维奇·清唱剧《森林之歌》，作品81
-URL:https://www.shoac.com.cn/#/detail?projectId=1287373359820890112
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_b93eba4e56e2b085@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260910T113000Z
-DTEND:20260910T133000Z
-SUMMARY:德国斯图加特室内乐团2026上海音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:德国斯图加特室内乐团\n¥100 - ¥480\n博凯里尼·F大调第十交响曲，作品35之4\n柴科夫斯基·如歌的行板，选自D
- 大调第一弦乐四重奏，作品11\n何占豪、陈钢·梁山伯与祝英台选段\n圣-桑·A小调第一大提琴协奏曲（弦乐团改编版）\n斯卡尔科塔斯·为弦乐团而作的
- 五首希腊舞曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1276893942516318208
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_9c5cfdbf11f3d7cb@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260911T113000Z
-DTEND:20260911T133000Z
-SUMMARY:奥斯卡·罗曼耶卓钢琴独奏音乐会-上海站
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥99 - ¥580\n邓垚·诀别书\n林俊杰·曹操\n克劳德·德彪西·月光\n约翰·帕赫贝尔·卡农幻想曲\n彭飞·这世界那
- 么多人
-URL:https://www.shoac.com.cn/#/detail?projectId=1253696578524217344
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_8a7e7dbb86fcb403@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260912T114500Z
-DTEND:20260912T134500Z
-SUMMARY:海上雅乐·浙派古筝艺术音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥80 - ¥320\n上元灯火中秋月\n春莺啭 唐大曲\n四合如意 浙派传统筝曲\n高山流水 浙派传统筝曲\n别港 李汉颖
- 曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1276912060246290432
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_91c586018e13cb84@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260919T020000Z
-DTEND:20260919T040000Z
-SUMMARY:2026东方市民音乐会：舞蹈与歌剧——牛牛钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥50 - ¥80\n普罗科菲耶夫·《罗密欧与朱丽叶》选曲，作品75\n柴科夫斯基·《胡桃夹⼦》⾳乐会组曲（普莱特涅夫改编）
- \n普契尼·我亲爱的爸爸，选⾃《贾尼·斯基基》（牛牛改编）\n普契尼·晴朗的⼀天，选⾃《蝴蝶夫⼈》（牛牛改编）\n普契尼·今夜星光灿烂，选⾃《托斯
- 卡》（牛牛改编）
-URL:https://www.shoac.com.cn/#/detail?projectId=1253400899781230592
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_819698c9f57beffc@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260919T060000Z
-DTEND:20260919T080000Z
-SUMMARY:新加坡文化节2026--《和鸣》 音乐会 Harmonic Echoes
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥69 - ¥129
-URL:https://www.shoac.com.cn/#/detail?projectId=1298680541604474880
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_c7073b4b45d4b91d@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260919T110000Z
-DTEND:20260919T130000Z
-SUMMARY:新加坡文化节2026--《和鸣》 音乐会 Harmonic Echoes
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥69 - ¥129
-URL:https://www.shoac.com.cn/#/detail?projectId=1298680541604474880
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_1eb3348d2a5db7fd@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260920T060000Z
-DTEND:20260920T080000Z
-SUMMARY:新加坡文化节2026--《和鸣》 音乐会 Harmonic Echoes
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥69 - ¥129
-URL:https://www.shoac.com.cn/#/detail?projectId=1298680541604474880
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_73e13430a8a07ca5@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260920T110000Z
-DTEND:20260920T130000Z
-SUMMARY:新加坡文化节2026--《和鸣》 音乐会 Harmonic Echoes
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥69 - ¥129
-URL:https://www.shoac.com.cn/#/detail?projectId=1298680541604474880
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_15f1e272a6de76ab@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260922T113000Z
-DTEND:20260922T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-安东尼奥·帕帕诺与伦敦交响乐团音乐会-“与国同进 与君同行”国泰海通倾情支持
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:安东尼奥·帕帕诺与伦敦交响乐团\n¥280 - ¥1680\n阿纳托利·里亚多夫·魔湖\n谢尔盖·普罗科菲耶夫·第三钢琴协奏
- 曲\n德米特里·肖斯塔科维奇·第五交响曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1275881439496785920
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_19da9b1d8bf95494@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260923T113000Z
-DTEND:20260923T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-安东尼奥·帕帕诺与伦敦交响乐团音乐会-“与国同进 与君同行”国泰海通倾情支持
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:安东尼奥·帕帕诺与伦敦交响乐团\n¥280 - ¥1680\n沃尔夫冈·莫扎特·交响协奏曲\n安东·布鲁克纳·第九交响曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1275881439496785920
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_6df5a422ba4f37ff@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260925T114500Z
-DTEND:20260925T134500Z
-SUMMARY:《浪漫之夜：肖邦和他的朋友们》传世经典名曲音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥100 - ¥300
-URL:https://www.shoac.com.cn/#/detail?projectId=1283426947536793600
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_4bcd03fc45685816@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260926T113000Z
-DTEND:20260926T133000Z
-SUMMARY:王健与约兰·索舍尔大提琴、吉他二重奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥880\n皮亚佐拉·天使米隆加\n西贝柳斯·练习曲，作品76第2首\n福雷·摇篮曲，作品16\n达维多夫·无
- 词浪漫曲，作品23\n舒伯特·A小调阿佩乔尼奏鸣曲，作品821
-URL:https://www.shoac.com.cn/#/detail?projectId=1274387787331162112
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_8270532f1150fa0c@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260927T113000Z
-DTEND:20260927T133000Z
-SUMMARY:《梁祝》东方经典交响音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥100 - ¥480\n茉莉花\n桃花诺\n射雕英雄传组曲\n舌尖上的中国\n大鱼海棠
-URL:https://www.shoac.com.cn/#/detail?projectId=1286672503416872960
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_c9bf8a4211886384@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260927T114500Z
-DTEND:20260927T134500Z
-SUMMARY:取消 未来大师：梦幻瞬间——安娜斯塔西娅·沃尔乔克钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥80 - ¥300\n舒曼·狂欢节，作品9\n肖邦·升C小调夜曲，作品27之1\n肖邦·第2降B小调谐谑曲，作品31\n安
- 娜斯塔西娅·沃尔乔克·玛丽母子的即兴梦境\n梅西安·钢琴前奏曲（选段）
-URL:https://www.shoac.com.cn/#/detail?projectId=1217826360255213568
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_8800e69717c202a5@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261001T113000Z
-DTEND:20261001T133000Z
-SUMMARY:我和我的祖国-2026红色经典交响演唱音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥80 - ¥480\n《红旗颂》\n《七律·长征》\n《我爱五指山，我爱万泉河》\n《红色娘子军》组曲\n《中国心》
-URL:https://www.shoac.com.cn/#/detail?projectId=1287363242257866752
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_00730c5d2c688944@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261001T114500Z
-DTEND:20261001T134500Z
-SUMMARY:《巴洛克与探戈》—— 维瓦尔第VS.皮亚佐拉的四季对话
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥100 - ¥300\n安东尼奥·维瓦尔第·四季\n阿斯托尔·皮亚佐拉·布宜诺斯艾利斯的四季
-URL:https://www.shoac.com.cn/#/detail?projectId=1296843135003652096
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_1c48599877347ff9@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261002T113000Z
-DTEND:20261002T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-破界交响 乐无边界 德国古典电子跨界乐队“交响狂徒”上海2026音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥680\n维瓦尔第·冬，选自小提琴协奏曲《四季》\n卡尔·詹金斯·帕拉迪奥\n酷玩乐队·满天繁星\n巴赫·前
- 奏曲，选自《第一无伴奏大提琴组曲》\n大卫·库塔/希雅·钛（金刚不坏）
-URL:https://www.shoac.com.cn/#/detail?projectId=1279100605757157376
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_7de4da8acfa3de49@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261003T111500Z
-DTEND:20261003T131500Z
-SUMMARY:「复刻回忆」Pianoboy高至豪流行钢琴音乐会
-LOCATION:上海东方艺术中心 东方歌剧厅
-DESCRIPTION:¥180 - ¥980
-URL:https://www.shoac.com.cn/#/detail?projectId=1246540212129697792
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_94ea8f3351d9e4fa@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261003T113000Z
-DTEND:20261003T133000Z
-SUMMARY:维也纳之声-金秋交响音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥80 - ¥480\n红旗颂\n南国玫瑰圆舞曲\n狩猎波尔卡\n皇帝圆舞曲\n雷鸣电闪波尔卡
-URL:https://www.shoac.com.cn/#/detail?projectId=1278380144847257600
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_b77346aea0c693ae@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261004T113000Z
-DTEND:20261004T133000Z
-SUMMARY:维也纳圆舞曲之夜-2026交响音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥80 - ¥480\n小约翰·施特劳斯·蝙蝠序曲\n小约翰·施特劳斯·春之声圆舞曲\n小约翰·施特劳斯·南国玫瑰圆舞曲\n
- 小约翰·施特劳斯·狩猎波尔卡\n小约翰·施特劳斯·皇帝圆舞曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1287403318006308864
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_993d06f4a9a11cb6@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261006T113000Z
-DTEND:20261006T133000Z
-SUMMARY:来自奥地利的天籁-维也纳童声合唱团音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:维也纳童声合唱团\n指挥：曼努埃尔·胡贝尔\n¥180 - ¥680\n莫扎特·让我们欢庆和平，选自歌剧《伊多梅纽斯》\n莫
- 扎特·G大调弦乐小夜曲《一首小夜曲》，K. 525\n舒伯特·鳟鱼，作品32\n小约翰·施特劳斯·圆舞曲《一千零一夜》，作品346\n罗伯特·斯托
- 尔茨·普拉特公园的树木又开花了
-URL:https://www.shoac.com.cn/#/detail?projectId=1282816491156930560
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_1d6dd52e5823a860@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261010T113000Z
-DTEND:20261010T133000Z
-SUMMARY:宁峰与德国波茨坦室内乐团演绎莫扎特全套小提琴协奏曲
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:宁峰与德国波茨坦室内乐团\n¥180 - ¥680\n莫扎特·降B大调第一小提琴协奏曲，作品207\n莫扎特·D大调第二小提
- 琴协奏曲，作品211\n莫扎特·《善意的谎言》序曲，作品51\n莫扎特·A大调第五小提琴协奏曲“土耳其”，作品219
-URL:https://www.shoac.com.cn/#/detail?projectId=1278668590912405504
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_d815305d37a8783f@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261011T113000Z
-DTEND:20261011T133000Z
-SUMMARY:宁峰与德国波茨坦室内乐团演绎莫扎特全套小提琴协奏曲
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:宁峰与德国波茨坦室内乐团\n¥180 - ¥680\n莫扎特·G大调第十三弦乐小夜曲，作品525\n莫扎特·G大调第三小提琴
- 协奏曲，作品216\n莫扎特·降B大调第三十三交响曲，作品319\n莫扎特·D大调第四小提琴协奏曲，作品218
-URL:https://www.shoac.com.cn/#/detail?projectId=1278668590912405504
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_b9f19673ebe375ad@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261013T113000Z
-DTEND:20261013T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-女高音安娜·奈瑞贝科音乐会-上药雷允上 虔脩蕴佳作
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥280 - ¥1280\n朱塞佩·威尔第·静谧安宁的夜色\n朱塞佩·威尔第·那可恶的老东西诅咒我……\n朱塞佩·威尔第·女
- 儿！我的父亲！……啊，姑娘，请守护这朵花\n朱塞佩·威尔第·她从未爱过我\n朱塞佩·威尔第·你沉溺虚荣
-URL:https://www.shoac.com.cn/#/detail?projectId=1284902605109579776
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_15ec1091535baba0@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261015T113000Z
-DTEND:20261015T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-女高音安娜·奈瑞贝科音乐会-上药雷允上 虔脩蕴佳作
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥280 - ¥1280\n朱塞佩·威尔第·静谧安宁的夜色\n朱塞佩·威尔第·那可恶的老东西诅咒我……\n朱塞佩·威尔第·女
- 儿！我的父亲！……啊，姑娘，请守护这朵花\n朱塞佩·威尔第·她从未爱过我\n朱塞佩·威尔第·看那荒芜的田野……但我仍要从这枯枝上将它摘下
-URL:https://www.shoac.com.cn/#/detail?projectId=1284902605109579776
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_471f50836fea1370@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261016T113000Z
-DTEND:20261016T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-世界音乐传奇阿努什卡·香卡2026上海音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥280 - ¥1080\nOffering 奉献\nStolen Moments 被偷走的时刻\nPacifica 太平洋
- 之歌\nWhat Will We Remember 我们将记住什么\nHiraeth 乡愁
-URL:https://www.shoac.com.cn/#/detail?projectId=1284160086591655936
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_8d4f5dcf2c26be1f@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261017T020000Z
-DTEND:20261017T040000Z
-SUMMARY:2026东方市民音乐会：刻在我心底的名字——北京大学百周年纪念讲堂室内合唱团音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:北京大学百周年纪念讲堂室内合唱团\n指挥：王铮\n¥50 - ¥80\n徐志摩词 周鑫泉编曲·偶然\n刻在我心底的名字\n张
- 曼娟词 周鑫泉曲·月光笺\n唐恬词 钱雷曲 乐律创编工作室·无名的人\n柳永原词马玉洁词 吴明昊曲·钱塘梦华
-URL:https://www.shoac.com.cn/#/detail?projectId=1253397390704869376
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_d818d2420962a305@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261017T113000Z
-DTEND:20261017T133000Z
-SUMMARY:莉莉亚·齐柏丝坦钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥580\n李斯特·六首安慰曲\n车尔尼·引子、辉煌变奏曲与狩猎回旋曲\n肖邦·升F大调船歌\n拉赫玛尼诺夫·
- 十三首前奏曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1227972199646834688
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_26229805b05ad53c@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261018T060000Z
-DTEND:20261018T080000Z
-SUMMARY:2026上海儿童视听交响音乐会—演唱版
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥80 - ¥480\n《疯狂动物城》主题曲\n《玩具兵进行曲》\n《Happy》\n《春之声圆舞曲》\n《小猪佩奇》主题曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1285984706600927232
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_e0ab3fdfd74e880d@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261019T113000Z
-DTEND:20261019T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-图甘·索契耶夫与维也纳爱乐乐团2026上海音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:图甘·索契耶夫与维也纳爱乐乐团\n¥380 - ¥2880\n贝多芬·G大调第四钢琴协奏曲，作品58（钢琴：郎朗）\n勃拉姆
- 斯·D大调第二交响曲，作品73
-URL:https://www.shoac.com.cn/#/detail?projectId=1264259457443942400
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_8b7011af45c3f659@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261020T113000Z
-DTEND:20261020T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-图甘·索契耶夫与维也纳爱乐乐团2026上海音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:图甘·索契耶夫与维也纳爱乐乐团\n¥380 - ¥2880\n莫扎特·G小调第四十交响曲，作品550\n柴科夫斯基·F小调第
- 四交响曲，作品36
-URL:https://www.shoac.com.cn/#/detail?projectId=1264259457443942400
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_3680789f67ff0d77@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261022T113000Z
-DTEND:20261022T133000Z
-SUMMARY:帕沃·雅尔维、亚历山大·康托洛夫与爱沙尼亚节日管弦乐团音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:亚历山大·康托洛夫与爱沙尼亚节日管弦乐团\n指挥：帕沃·雅尔维\n¥180 - ¥880\n埃尔基-斯文·图尔·《激情 幻象
- 》\n拉赫玛尼诺夫·第二钢琴协奏曲，作品18\n西贝柳斯·第五交响曲，作品82
-URL:https://www.shoac.com.cn/#/detail?projectId=1291792979474534400
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_9f87f6889df7c932@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261024T113000Z
-DTEND:20261024T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-今夜星光灿烂——阿格里奇/文格洛夫/伊瑟利斯领衔室内乐音乐节
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥380 - ¥1880\n李斯特·唐璜的回忆\,作品S. 418\n勃拉姆斯·F-A-E奏鸣曲:第三乐章 C小调谐谑曲\n
- 柴科夫斯基·回忆留恋的地方\,作品42\n舒曼·幻想曲\,作品73\n马勒·A小调钢琴四重奏
-URL:https://www.shoac.com.cn/#/detail?projectId=1291341703482720256
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_dbaf2d3bc76bd238@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261024T114500Z
-DTEND:20261024T134500Z
-SUMMARY:海上雅乐·古弦心声—陆笑姿独奏音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥320\n阳春\n塞上曲\n大胡笳\n乌夜啼\n流水
-URL:https://www.shoac.com.cn/#/detail?projectId=1291417109140361216
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_30629d0c8881ac4e@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261025T113000Z
-DTEND:20261025T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-今夜星光灿烂——阿格里奇/文格洛夫/伊瑟利斯领衔室内乐音乐节
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥380 - ¥1880\n李斯特·唐璜的回忆\n勃拉姆斯·F-A-E奏鸣曲:第三乐章 C小调谐谑曲\n柴科夫斯基·回忆留恋
- 的地方\n舒曼·幻想曲\n马勒·A小调钢琴四重奏
-URL:https://www.shoac.com.cn/#/detail?projectId=1291341703482720256
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_6979ea50efa37277@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261031T113000Z
-DTEND:20261031T133000Z
-SUMMARY:幻奏盛宴·2026上海场
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥280 - ¥980\nBad Apple!\n众神眷恋的幻想乡\n幽灵客船的穿越时空之旅\n敬迎莅临地狱街道\n狸猫的五
- 十种变化
-URL:https://www.shoac.com.cn/#/detail?projectId=1281668336988991488
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_ec562d69f3db703d@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261104T113000Z
-DTEND:20261104T133000Z
-SUMMARY:爱的喜悦——女高音安吉拉·乔治乌独唱音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥680\n乔尔达尼·我亲爱的\n帕伊谢洛·我心里不再感到青春火焰燃烧\n多尼采蒂·我要建一座王宫\n贝多芬·
- 《我心里不再感到青春火焰燃烧》六首变奏曲（钢琴独奏）\n托斯蒂·理想佳人
-URL:https://www.shoac.com.cn/#/detail?projectId=1279106246710161408
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_ba6bfc9f6baca049@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261105T113000Z
-DTEND:20261105T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-维京格尔·奥拉夫松钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥580\n巴赫·E大调前奏曲，作品BWV 854\n贝多芬·E小调第二十七钢琴奏鸣曲，作品90\n巴赫·E小
- 调第六帕蒂塔，作品BWV 830\n舒伯特·E小调第六钢琴奏鸣曲，作品D566\n贝多芬·E大调第三十钢琴奏鸣曲，作品109
-URL:https://www.shoac.com.cn/#/detail?projectId=1291025259950788608
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_41df39ef2c6a2a2a@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261106T113000Z
-DTEND:20261106T133000Z
-SUMMARY:40Fingers—意大利指弹天团世界巡演 上海站
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥100 - ¥880\n公路之星\n摇摆苏丹\n波西米亚狂想曲\n加勒比海盗\n星球大战
-URL:https://www.shoac.com.cn/#/detail?projectId=1279444699979481088
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_991820f70c48c3bb@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261107T020000Z
-DTEND:20261107T040000Z
-SUMMARY:2026东方市民音乐会：海上双钢琴师——小捷杰耶夫与方演双钢琴音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥50 - ¥80\n肖斯塔科维奇·双钢琴组曲，作品6\n莫里康内·《海上钢琴师》选段\n舒伯特·F小调幻想曲，作品940\
- n柴科夫斯基·花之圆舞曲，选自《胡桃夹子组曲》
-URL:https://www.shoac.com.cn/#/detail?projectId=1253307189416525824
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_a01075ca6a633c30@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261107T113000Z
-DTEND:20261107T133000Z
-SUMMARY:【交响+演唱】“四大名著”红楼梦·西游记·三国演义·水浒传 大型交响演唱会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥100 - ¥680\n历史的天空\n短歌行\n貂蝉已经随风而去\n这一拜\n滚滚长江东逝水
-URL:https://www.shoac.com.cn/#/detail?projectId=1261311744527515648
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_6760b6859c1d6cc7@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261109T113000Z
-DTEND:20261109T133000Z
-SUMMARY:瓦西里∙佩特连科与英国皇家爱乐乐团2026上海音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:佩特连科与英国皇家爱乐乐团\n指挥：瓦西里·佩特连科\n¥280 - ¥1280\n巴特沃斯·《什罗普郡少年》狂想曲\n谭盾
- ·《狼图腾》低音提琴协奏曲\nSoloist·Jason Henery\, RPO's Principal Double Bass\n斯特拉文斯基
- ·彼得鲁什卡（1947年版）
-URL:https://www.shoac.com.cn/#/detail?projectId=1296828957845090304
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_605438689a8a6c99@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261112T113000Z
-DTEND:20261112T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-完全莫扎特——诺亚·本迪克斯-巴尔格利、梅第扬 与柏林爱乐巴洛克独奏家合奏团音乐会-上药神象荣
- 誉呈现 参启精气神
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥980\n沃尔夫冈·莫扎特·第一小提琴协奏曲\n沃尔夫冈·莫扎特·单簧管协奏曲\n沃尔夫冈·莫扎特·c小调柔
- 板与赋格\n沃尔夫冈·莫扎特·小提琴与中提琴交响复协奏曲
-URL:https://www.shoac.com.cn/#/detail?projectId=1278712085746053120
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_3371cc4fb4077976@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261114T113000Z
-DTEND:20261114T133000Z
-SUMMARY:厦门爱歌室内合唱团专场音乐会『万物有声』巡演上海站
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:厦门爱歌室内合唱团\n¥100 - ¥680
-URL:https://www.shoac.com.cn/#/detail?projectId=1299009194365939712
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_bbc6c35aee173f30@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261114T114500Z
-DTEND:20261114T134500Z
-SUMMARY:海上雅乐 喜马拉雅·风信—愈心音乐剧场
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥320\n序曲 · 风起\n风的消息 —— 长笛与打击乐\n清风拂面…笛声悠扬，我听到山间细雨、林间风歌…！
- \n第一章 · 萌生\n随风而行 —— 扬琴
-URL:https://www.shoac.com.cn/#/detail?projectId=1298998294091264000
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_c54e0115856a5d1b@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261115T113000Z
-DTEND:20261115T133000Z
-SUMMARY:第二十五届中国上海国际艺术节参演节目-卡蒂雅·布尼亚季什维莉钢琴独奏音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥180 - ¥1080\n舒伯特·降B大调第二十一钢琴奏鸣曲\, 作品960\n萨蒂·D大调第一玄秘曲，选自《三首玄秘曲》
- \n肖邦·E小调前奏曲，作品28之4\n肖邦·升C小调第三谐谑曲，作品39\n巴赫·《G弦上的咏叹调》，选自D大调第三管弦乐组曲，作品1068
-URL:https://www.shoac.com.cn/#/detail?projectId=1289608913147367424
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_d7bd0885477dd2a5@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261120T113000Z
-DTEND:20261120T133000Z
-SUMMARY:暴雪35周年官方游戏交响音乐会（Jason Hayes 领衔）
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥280 - ¥1380
-URL:https://www.shoac.com.cn/#/detail?projectId=1263853537697910784
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_4e8659b25a1a62aa@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261121T020000Z
-DTEND:20261121T040000Z
-SUMMARY:2026东方市民音乐会：俄罗斯浪漫曲——莫斯科国立柴科夫斯基音乐学院室内合唱团音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:莫斯科国立柴科夫斯基音乐学院室内合唱团\n¥80\n斯克里亚宾·向艺术致敬！\n塔涅耶夫·在船上\n谢巴林·母亲把思念寄给儿
- 子\n列杰涅夫·我们被遗忘的土地，选自《克柳耶夫三联画》\n波捷延科·一个女孩在合唱团里歌唱
-URL:https://www.shoac.com.cn/#/detail?projectId=1253307636814544896
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_87b9c211456a8684@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261128T114500Z
-DTEND:20261128T134500Z
-SUMMARY:海上雅乐·琶音诗话——李晖与琵琶舞室内乐音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥180 - ¥320\n余祎曈·素弦 琵琶与古琴\n陈思昂·广东音画 琵琶四重奏\n刘天琪·云中君 琵琶四重奏\n李博禅·
- 悄然 琵琶四重奏\n王云飞·武生 琵琶七重奏
-URL:https://www.shoac.com.cn/#/detail?projectId=1296497903689027584
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_269d8df72c050bff@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:2026东方市民音乐会：神奇的管风琴之旅——马丁·施梅丁管风琴音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:¥50 - ¥80\n瓦格纳·《漂泊的荷兰人》序曲，作品63（埃德温·H·勒马尔改编）\n巴赫·D大调前奏曲与赋格，作品53
- 2\n马丁·施梅丁·即兴演奏，基于中国民歌旋律的前奏曲与托卡塔\n门德尔松·D小调严肃变奏曲，作品54（马丁·施梅丁改编）\n李斯特·传奇曲，作品
- 175之2（马克斯·雷格/沃尔夫冈·S·迈耶改编）
-URL:https://www.shoac.com.cn/#/detail?projectId=1253337499306917888
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_5a848033a5c2f885@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261205T114500Z
-DTEND:20261205T134500Z
-SUMMARY:未来大师：巴赫×苏轼 跨时空的邂逅——匡俊宏吉他独奏音乐会
-LOCATION:上海东方艺术中心 东方演奏厅
-DESCRIPTION:¥80 - ¥300\n巴赫·为鲁特琴而作的C小调前奏曲，BWV 999\n巴赫·G大调大提琴组曲第1首，BWV 1007\
- n巴赫·为鲁特琴而作的降E大调前奏曲、赋格与快板，BWV 998（选曲）\n姚晨·邂逅（上海首演）\n巴赫·D小调小提琴帕蒂塔第2首，BWV 10
- 04
-URL:https://www.shoac.com.cn/#/detail?projectId=1217826798790668288
+DESCRIPTION:¥100 - ¥480\n李旭吴·钢铁洪流进行曲\nJames Horner·燃情岁月\nThomas Bergersen·
+ Victory\nPietro Mascagni·乡村骑士\nJohn Wiliams·帝国进行曲
+URL:https://www.shoac.com.cn/#/detail?projectId=1307727752587554816
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_783fb9d413c11640@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261211T114500Z
 DTEND:20261211T134500Z
 SUMMARY:未来大师：对话金奖——琥珀四重奏与王丽雅音乐会
@@ -684,8 +27,39 @@ DESCRIPTION:¥80 - ¥300\n柴科夫斯基·D大调第一弦乐四重奏，作品
 URL:https://www.shoac.com.cn/#/detail?projectId=1288863526841192448
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_3faa886dc070b5b1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:《一样的月光》——上海新歌合唱团、上海星扬室内合唱团、 上海星扬新古典爱乐合唱团 现代合唱作品音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:上海新歌合唱团\n¥180 - ¥380\n方”勇\n本场音乐会艺术总监\n上海新歌合唱团、上海星扬室内合唱团常任指挥，白玉
+ 兰国际艺术节\n声乐大赛执行总监，中国国际青少年合唱节特约作曲家，上海市老年学学\n海市工人文化宫茉莉花合唱团常任指挥。
+URL:https://www.shoac.com.cn/#/detail?projectId=1334603824288833536
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_32fd685feb74400f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T114500Z
+DTEND:20261212T134500Z
+SUMMARY:春花秋月与浪漫小径 中法声乐作品专场音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥80 - ¥300\n张美林\n故乡\n陆华柏曲·张帆 词\n听雨\n赵元任曲·刘半农 词
+URL:https://www.shoac.com.cn/#/detail?projectId=1325145012000317440
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bd22d010d0acee0c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:古典乐巨匠之夜 贝多芬传世经典音乐会《命运交响曲》
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥180 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1317466600015687680
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_400979604aad424f@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261213T114500Z
 DTEND:20261213T134500Z
 SUMMARY:未来大师：心的形状——竖琴与萨克斯二重奏音乐会
@@ -695,30 +69,62 @@ DESCRIPTION:¥80 - ¥300\n德彪西·萨克斯狂想曲（为萨克斯与竖琴�
 URL:https://www.shoac.com.cn/#/detail?projectId=1296111751408668672
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_e2fbf2296d157446@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:《我相信》籁之音极光男声合唱团流行经典歌曲合唱音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:籁之音极光男声合唱团\n¥100 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1317894615031902208
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_720d501e91e00b32@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:2026东方市民音乐会：上海城市交响乐团音乐会
 LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:上海城市交响乐团\n¥80\n莫扎特·《费加罗的婚礼》序曲\n肖斯塔科维奇·《牛虻》组曲，作品97a\n莫扎特·G大调小夜曲
- ，作品525
+DESCRIPTION:上海城市交响乐团\n¥80\n肖斯塔科维奇·节日序曲，作品96\n肖斯塔科维奇·《牛虻》组曲，作品97a （选段）\n卡尔·
+ 奥尔夫·布兰诗歌（选段）\n词：乔羽、曲：刘炽、配器：常畅·我的祖国
 URL:https://www.shoac.com.cn/#/detail?projectId=1253337944452595712
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_ba91892d409b3a8b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:2026中西经典交响音乐会——《梁祝》
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1300121401086570496
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d8f18a7c6679e22b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T114500Z
+DTEND:20261219T134500Z
+SUMMARY:指尖的哲思·葛灏钢琴独奏音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥180 - ¥580\n弗朗克·前奏曲、众赞歌与赋格\nCésar·Prélude\, Choral et Fugue\,
+  FWV 21\n李斯特·轻盈 （三首音乐会练习曲之二），S.144/2\n李斯特·帕格尼尼大练习曲第六首（a小调主题与变奏），S.141/6\n
+ 斯克里亚宾·升F大调第四钢琴奏鸣曲，Op. 30
+URL:https://www.shoac.com.cn/#/detail?projectId=1327252860344905728
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_b188c267a6819637@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:维也纳皇家交响乐团2027新年音乐会--上海站
 LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n路德维希·凡·贝多芬·第七交响曲\n乔羽、刘炽·我的祖国\n何占豪、陈钢·
- 小提琴协奏曲《梁山伯与祝英台》\n小约翰·施特劳斯·《蝙蝠》序曲\n安东·利奥波德·德沃夏克·斯拉夫舞曲 E小调 第2号
+DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n了帮上半场也 )\n1 第七交响曲路德维硕·凡:贝多分\n1 第七交响曲路
+ 德维硕·I 稍慢的引子 ' 活泼的快板\n1 第七交响曲路德维硕·工 稍快的行板\n1 第七交响曲路德维硕·亚急板 - 中段较不急
 URL:https://www.shoac.com.cn/#/detail?projectId=1273645303282028544
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_990a15004def0f88@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261225T113000Z
 DTEND:20261225T133000Z
 SUMMARY:维也纳皇家爱乐乐团新年音乐会
@@ -728,8 +134,18 @@ DESCRIPTION:维也纳皇家爱乐乐团\n¥180 - ¥1080\n约翰·施特劳斯·�
 URL:https://www.shoac.com.cn/#/detail?projectId=1268619393556226048
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_197b4dc050e1a1d7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T114500Z
+DTEND:20261225T134500Z
+SUMMARY:《坂本龙一&久石让》经典作品音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥100 - ¥300
+URL:https://www.shoac.com.cn/#/detail?projectId=1311354061426053120
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_223206253f6714aa@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261226T113000Z
 DTEND:20261226T133000Z
 SUMMARY:维也纳皇家爱乐乐团新年音乐会
@@ -739,8 +155,51 @@ DESCRIPTION:维也纳皇家爱乐乐团\n¥180 - ¥1080\n约翰·施特劳斯·�
 URL:https://www.shoac.com.cn/#/detail?projectId=1268619393556226048
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_7043ada06d31acd2@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T114500Z
+DTEND:20261226T134500Z
+SUMMARY:海上雅乐·岁末听弦一古琴二胡琵琶丝弦音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥180 - ¥320\n《梅花三弄》 自《蕉庵琴谱》 演奏：陆笑姿\n《醉渔唱晚》 秦毅 编曲 演奏：舒银 陆笑姿\n《月
+ 夜》 刘天华曲 演奏：陈春园\n《熏风曲》 丝弦胡琴重奏 演奏：陈春园 杜婧蕾 唐郡\n《虚籁》 刘天华 曲 演奏：舒银
+URL:https://www.shoac.com.cn/#/detail?projectId=1309489906832551936
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e2228af1464c8825@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T060000Z
+DTEND:20261227T080000Z
+SUMMARY:2027上海儿童新年音乐会（交响演唱版）
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480\n\\·全 疯狂动物城 ”交响乐\n\\·全 第一园舞曲 “交响乐\n\\·人@@ 春节序曲\n\\·
+ 人@@ 春之声园舞曲\n\\·人@@ 冰雪奇缘。 交响乐演唱
+URL:https://www.shoac.com.cn/#/detail?projectId=1308435158370762752
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_95c40cd0c392703f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:《笑傲江湖》 2027新年金庸武侠国风交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥180 - ¥580
+URL:https://www.shoac.com.cn/#/detail?projectId=1321779848883277824
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c5b2d3b18cf6fb6d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:黄蒙拉和朋友们冬季音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:指挥：金郁矿\n¥80 - ¥680\n王丹红·琵琶协奏曲《云想花想》\n陈钢·小提琴、琵琶协奏曲《王昭君》\n莫扎特·《第
+ 五小提琴协奏曲“土耳其”》\n格什温·钢琴协奏曲《蓝色狂想曲》
+URL:https://www.shoac.com.cn/#/detail?projectId=1327590216075751424
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_184ddb0e2a9488e3@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261231T113000Z
 DTEND:20261231T133000Z
 SUMMARY:维也纳春之声交响乐团新年音乐会-上海站
@@ -750,8 +209,18 @@ DESCRIPTION:维也纳春之声交响乐团\n¥180 - ¥1280\nJ. Strauss·蝙蝠�
 URL:https://www.shoac.com.cn/#/detail?projectId=1275851796095709184
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_f2c1ffbad68281d3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T114500Z
+DTEND:20261231T134500Z
+SUMMARY:2027上海新年音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥180 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1327952602406236160
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_0d8cb17efcdb5496@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261231T143000Z
 DTEND:20261231T163000Z
 SUMMARY:【跨年专场】2027新年音乐会·12月31日
@@ -762,7 +231,7 @@ URL:https://www.shoac.com.cn/#/detail?projectId=1291426021638946816
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_219650131603b68b@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261231T143000Z
 DTEND:20261231T163000Z
 SUMMARY:维也纳春之声交响乐团新年音乐会-上海站
@@ -772,25 +241,317 @@ DESCRIPTION:维也纳春之声交响乐团\n¥180 - ¥1280\nJ. Strauss·蝙蝠�
 URL:https://www.shoac.com.cn/#/detail?projectId=1275851796095709184
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_6955be248fb742f1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:2027上海新年音乐会
+LOCATION:上海东方艺术中心 东方演奏厅
+DESCRIPTION:¥180 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1327952602406236160
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8a9cb6394090d4c5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T063000Z
+DTEND:20270101T083000Z
+SUMMARY:“花样年华”经典国语电影专场新年音乐会-成都爱乐合唱团
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:成都爱乐合唱团\n¥100 - ¥880
+URL:https://www.shoac.com.cn/#/detail?projectId=1309177501320654848
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_78e7e527528e6116@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:“花样年华”经典国语电影专场新年音乐会-成都爱乐合唱团
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:成都爱乐合唱团\n¥100 - ¥880
+URL:https://www.shoac.com.cn/#/detail?projectId=1309177501320654848
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9ec34f545fa7c047@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270102T020000Z
+DTEND:20270102T040000Z
+SUMMARY:2027东方市民音乐会 拾光·未来——Sfuture艺术团十周年新年专场演出
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥50 - ¥80\n环游世界的音符\n赶鸭鸭\n疯狂的小鸡\n万籁归寂 （舞蹈）\n聪明的变色龙
+URL:https://www.shoac.com.cn/#/detail?projectId=1334544332122656768
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_69cb687a5ab4d82c@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270102T113000Z
 DTEND:20270102T133000Z
 SUMMARY:维也纳皇家交响乐团2027新年音乐会--上海站
 LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n路德维希·凡·贝多芬·第七交响曲\n乔羽、刘炽·我的祖国\n何占豪、陈钢·
- 小提琴协奏曲《梁山伯与祝英台》\n小约翰·施特劳斯·《蝙蝠》序曲\n安东·利奥波德·德沃夏克·斯拉夫舞曲 E小调 第2号
+DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n了帮上半场也 )\n1 第七交响曲路德维硕·凡:贝多分\n1 第七交响曲路
+ 德维硕·I 稍慢的引子 ' 活泼的快板\n1 第七交响曲路德维硕·工 稍快的行板\n1 第七交响曲路德维硕·亚急板 - 中段较不急
 URL:https://www.shoac.com.cn/#/detail?projectId=1273645303282028544
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_a1059072b6e9c5e0@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270103T113000Z
 DTEND:20270103T133000Z
 SUMMARY:维也纳皇家交响乐团2027新年音乐会--上海站
 LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n路德维希·凡·贝多芬·第七交响曲\n乔羽、刘炽·我的祖国\n何占豪、陈钢·
- 小提琴协奏曲《梁山伯与祝英台》\n小约翰·施特劳斯·《蝙蝠》序曲\n安东·利奥波德·德沃夏克·斯拉夫舞曲 E小调 第2号
+DESCRIPTION:维也纳皇家交响乐团\n¥180 - ¥1280\n了帮上半场也 )\n1 第七交响曲路德维硕·凡:贝多分\n1 第七交响曲路
+ 德维硕·I 稍慢的引子 ' 活泼的快板\n1 第七交响曲路德维硕·工 稍快的行板\n1 第七交响曲路德维硕·亚急板 - 中段较不急
 URL:https://www.shoac.com.cn/#/detail?projectId=1273645303282028544
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_054bc04d8a398815@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270106T113000Z
+DTEND:20270106T133000Z
+SUMMARY:奥地利维也纳新年之声交响乐团新年音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:奥地利维也纳新年之声交响乐团\n¥80 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1326499979072167936
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c148a2e510e18971@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270107T113000Z
+DTEND:20270107T133000Z
+SUMMARY:奥地利维也纳新年之声交响乐团新年音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:奥地利维也纳新年之声交响乐团\n¥80 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1326499979072167936
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3bc19d84e68c8992@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:《好运来》籁之音歌行合唱团流行经典歌曲新年合唱音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:籁之音歌行合唱团\n¥100 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1321771453351510016
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6b97b1f84e04a5b8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T113000Z
+DTEND:20270109T133000Z
+SUMMARY:《爱乐之城》—经典电影金曲交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480\n浪漫与激情\n01 _ Another Day of Sun\n一 选自《爱乐之城》\n02 ”Ci
+ ty of Stars\n03 Mia& Sebastian'sTheme
+URL:https://www.shoac.com.cn/#/detail?projectId=1326542439286628352
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_956f6d599122ef5a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T113000Z
+DTEND:20270110T133000Z
+SUMMARY:《后来•遇见》籁之音歌行合唱团流行经典歌曲合唱音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:籁之音歌行合唱团\n¥100 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1321778261193441280
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_90b167619f089f9e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270115T113000Z
+DTEND:20270115T133000Z
+SUMMARY:《爱乐之城》—经典电影金曲交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480\n浪漫与激情\n01 _ Another Day of Sun\n一 选自《爱乐之城》\n02 ”Ci
+ ty of Stars\n03 Mia& Sebastian'sTheme
+URL:https://www.shoac.com.cn/#/detail?projectId=1326542439286628352
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9627fe122c634602@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:《梁祝》东方经典交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥100 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1327951548678217728
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2eb667e5badfbd74@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270117T113000Z
+DTEND:20270117T133000Z
+SUMMARY:《星际穿越》超燃史诗影视交响作品音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥180 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1322918120922595328
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_61506843db3dd002@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270126T113000Z
+DTEND:20270126T133000Z
+SUMMARY:游园欢乐颂 上海东方艺术中心童声合唱团2027新年音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:游园欢乐颂 上海东方艺术中心童声合唱团\n指挥：蒋卓熹\n¥100\n《你好你好》\n《踏浪》\n《Come\, Sing 
+ a Song with Me》\n《倾听风雨》\n《予你春风》
+URL:https://www.shoac.com.cn/#/detail?projectId=1331671548094746624
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_dad98e747188e8f4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270206T113000Z
+DTEND:20270206T133000Z
+SUMMARY:维也纳圆舞曲乐团新春音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:维也纳圆舞曲乐团\n¥80 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1308824986669170688
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4be5e272612b3ffe@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270207T113000Z
+DTEND:20270207T133000Z
+SUMMARY:维也纳圆舞曲乐团新春音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:维也纳圆舞曲乐团\n¥80 - ¥680
+URL:https://www.shoac.com.cn/#/detail?projectId=1308824986669170688
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_897b9dddd246cf7c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270208T113000Z
+DTEND:20270208T133000Z
+SUMMARY:春乐华章 —2027 《春节序曲》中外名曲交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1329495414513934336
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_383641996c2a18c0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270209T060000Z
+DTEND:20270209T080000Z
+SUMMARY:2027上海儿童新春音乐会（交响演唱版）
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1327324557985783808
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ba2d8904b426f2f8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270211T113000Z
+DTEND:20270211T133000Z
+SUMMARY:丝路雅韵•《花好月圆》 新春民族管弦音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80 - ¥480
+URL:https://www.shoac.com.cn/#/detail?projectId=1334551484782514176
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8e2e850bb998c97d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T113000Z
+DTEND:20270214T133000Z
+SUMMARY:《爱乐之城》情人节专场交响音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥100 - ¥480\n乡村骑士\n出埃及记\n天鸟湖\n泰坦尼克号 (组曲)\n呈
+URL:https://www.shoac.com.cn/#/detail?projectId=1329468926267826176
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ff1bb9b39aa4b992@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T020000Z
+DTEND:20270220T040000Z
+SUMMARY:2027东方市民音乐会 乐满良宵——南传独奏家乐团元宵音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:南传独奏家乐团\n¥50 - ¥80\n江南春\n梁祝\n刘天华曲·良宵\n赵曼琴曲 王中山配箫声部·望月\n刘久暄曲·千里
+URL:https://www.shoac.com.cn/#/detail?projectId=1333027707111153664
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2ccb010b3b36fe6a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270221T113000Z
+DTEND:20270221T133000Z
+SUMMARY:古典跨界巨星大卫·葛瑞特 David Garrett “不朽之旅” 2027世界巡回演奏会·上海站
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥280 - ¥1080\n柴科夫斯基 忧伤圆舞曲（选自《六首小品》）\n克莱斯勒 马尔蒂尼风格的小行板\n弗兰切斯科·马里
+ 亚·韦拉奇尼 快板（选自A大调小提琴奏鸣曲）\n拉赫玛尼诺夫 柔板（选自E小调第二交响曲）
+URL:https://www.shoac.com.cn/#/detail?projectId=1334916501197459456
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2bd6888ada13e668@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T020000Z
+DTEND:20270307T040000Z
+SUMMARY:2027东方市民音乐会 让爱高飞——张家诚X乔峰 港剧港乐跨界音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80\n张家诚曲·钢琴哭（《爱情来的时候》主题曲）\n张家诚曲·让爱高飞（《多功能老婆》片尾曲）\n张家诚曲·手中沙（《宫
+ 心计2深宫计》片尾曲）\n张家诚曲·飞蛾扑火\n张家诚曲·女皇
+URL:https://www.shoac.com.cn/#/detail?projectId=1334523944135200768
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bcbd6c8beb14be64@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270417T020000Z
+DTEND:20270417T040000Z
+SUMMARY:2027东方市民音乐会 神奇的管风琴之旅——大卫·蒂特林顿管风琴音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥50 - ¥80\n巴赫·康塔塔序曲，作品29（改编：马塞尔·迪普雷）\n让‑巴蒂斯特·罗宾·亨德尔变奏曲，基于亨德尔萨拉
+ 班德舞曲的十二首巴洛克变奏\n舒曼·B小调第五首卡农\n舒曼·B大调第六首卡农\n巴赫·C小调帕萨卡利亚，作品582
+URL:https://www.shoac.com.cn/#/detail?projectId=1334472989410758656
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_277da6a1228418a6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270418T020000Z
+DTEND:20270418T040000Z
+SUMMARY:2027东方市民音乐会 维尼亚夫斯基国际小提琴比赛冠军 博赫丹·卢茨小提琴独奏音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥50 - ¥80\n伊萨伊·G小调第一无伴奏小提琴奏鸣曲，Op. 27\n舒曼·C大调幻想曲，Op. 131（弗里茨·克莱
+ 斯勒改编）\n普罗科菲耶夫·F小调第一小提琴与钢琴奏鸣曲，Op. 80
+URL:https://www.shoac.com.cn/#/detail?projectId=1334533068385230848
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8f602c501943ec45@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270515T020000Z
+DTEND:20270515T040000Z
+SUMMARY:2027东方市民音乐会 我们的贝多芬——纪念贝多芬逝世200周年长笛乐团音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:周年长笛乐团\n指挥：石霄鹏\n¥50 - ¥80\n贝多芬·埃格蒙特序曲，作品84（莎尔·本-梅耶改编）\n贝多芬·升C小
+ 调第十四钢琴奏鸣曲“月光”，作品27之2（第二乐章）（里克·皮尔斯改编）\n贝多芬·F大调第六交响曲“田园”，作品68（第三乐章）（安东尼·迈克唐
+ 纳改编）\n贝多芬·C小调第八钢琴奏鸣曲“悲怆”，作品13（第二乐章）（罗伯特 L.玛多斯改编）\n贝多芬·C小调第五交响曲“命运”，作品67（第
+ 二乐章）（莎尔·本-梅耶、劳拉·瓦尔特改编）
+URL:https://www.shoac.com.cn/#/detail?projectId=1334480085484118016
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_eafc920bc549ad1a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270523T020000Z
+DTEND:20270523T040000Z
+SUMMARY:2027东方市民音乐会 万水千山总是情——上海歌舞团经典名曲音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥80\n东方之珠\n陪伴\n喜欢你\n粤语金曲联唱\n万水千山总是情
+URL:https://www.shoac.com.cn/#/detail?projectId=1334517846882721792
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5e976c523860bc60@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270605T020000Z
+DTEND:20270605T040000Z
+SUMMARY:2027东方市民音乐会 献给你的钢琴曲——安德雷斯·克恩互动音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥50 - ¥80\n/故事情节\n德彪西·第一阿拉伯风格曲\n弗兰克·辛纳屈·再饮一杯上路\n肖邦·G小调第一叙事曲\n李
+ 闰珉·雨的印记
+URL:https://www.shoac.com.cn/#/detail?projectId=1334561304109551616
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e94747ed7f944fed@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270627T020000Z
+DTEND:20270627T040000Z
+SUMMARY:2027东方市民音乐会 一曲难忘——瑞安娜·安东尼与乐正大提琴钢琴重奏音乐会
+LOCATION:上海东方艺术中心 东方音乐厅
+DESCRIPTION:¥50 - ¥80\n娜迪亚·布朗热·三首大提琴与钢琴作品\n莉莉·布朗热·夜曲（大提琴改编）\n福雷·西西里舞曲，作品78
+ \n德彪西·《美丽的夜晚》（大提琴改编）\n德彪西·《雪中足迹》（钢琴独奏）
+URL:https://www.shoac.com.cn/#/detail?projectId=1334563426195546112
 END:VEVENT
 END:VCALENDAR

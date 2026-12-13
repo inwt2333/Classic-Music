@@ -159,7 +159,7 @@ export default function ChangesWorkspace() {
         <div className="change-filters" aria-label="变更记录筛选">
           <label className="change-search">
             <Search size={16} />
-            <input
+            <input type="search" aria-label="搜索变化记录"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="搜索演出、场馆或来源"
@@ -194,7 +194,9 @@ export default function ChangesWorkspace() {
           {latestOnly ? <small>最近更新 {latestIds.size} 条</small> : null}
         </div>
 
-        {error ? <p className="muted">{error}</p> : null}
+        {!changes && !error && <p role="status">正在加载变化记录…</p>}
+        {error && <div className="empty-results" role="alert"><p>{error}</p><button onClick={() => location.reload()}>重新加载</button></div>}
+        {fromDate && toDate && fromDate > toDate && <p role="alert">开始日期晚于结束日期，请调整日期范围。</p>}
         {!error && changes && !storedChanges.length ? (
           <div className="empty-results changes-empty">
             <CalendarClock size={30} />
@@ -202,7 +204,7 @@ export default function ChangesWorkspace() {
             <p>演出时间或票价发生变化后，会记录在这里。</p>
           </div>
         ) : null}
-        {!error && storedChanges.length > 0 && !filteredChanges.length ? (
+        {!error && !(fromDate && toDate && fromDate > toDate) && storedChanges.length > 0 && !filteredChanges.length ? (
           <div className="empty-results changes-empty">
             <Search size={30} />
             <h2>没有符合条件的记录</h2>

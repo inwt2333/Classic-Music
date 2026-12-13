@@ -1,3 +1,6 @@
+import polyVenues from "../sources/poly-venues.json";
+import hkInstitutions from "../sources/hk-lcsd.json";
+
 export type SourceProfileCategory = "orchestra" | "venue";
 
 export type SourceProfile = {
@@ -9,7 +12,7 @@ export type SourceProfile = {
   summary: string;
   description: string;
   details: string[];
-  coverImage: string;
+  coverImage?: string;
   coverPosition?: string;
   logoUrl?: string;
   logoAppearance?: "light";
@@ -17,6 +20,23 @@ export type SourceProfile = {
 };
 
 export const sourceProfiles: SourceProfile[] = [
+  {
+    id: "hk-sinfonietta", sourceId: "hk-sinfonietta", category: "orchestra", name: "香港小交响乐团", city: "香港",
+    summary: "乐团官网音乐会日程", description: "从乐团官网查看音乐会的场次、地点、节目单和票价。",
+    officialUrl: "https://hksl.org/zh-hant/concert/", details: [],
+  },
+  ...hkInstitutions.map(({ id, name, presenter }): SourceProfile => ({
+    id, sourceId: id, category: presenter ? "orchestra" : "venue", name, city: "香港",
+    summary: presenter ? "康文署节目表 · 主办机构" : "康文署节目表 · 演出场馆",
+    description: presenter ? `按康文署文化节目表的主办机构字段收录${name}的演出。` : `汇集康文署文化节目表中在${name}举行的古典音乐场次。`,
+    details: [],
+  })),
+  ...polyVenues.map(({ id, name, city, url }): SourceProfile => ({
+    id, sourceId: id, category: "venue", name, city, officialUrl: url,
+    summary: `${city} · 保利票务演出日历`,
+    description: `场次、演出地点和票档取自${name}的保利票务旗舰店。节目单以该店的演出详情为准。`,
+    details: [],
+  })),
   {
     id: "shanghai-symphony",
     sourceId: "shsymphony-official",
@@ -280,8 +300,26 @@ export const sourceProfiles: SourceProfile[] = [
     coverImage: "wuhan-qintai-poly.jpg",
     officialUrl: "https://whqtdjy.polyt.cn/",
   },
+  {
+    id: "hkphil-official", sourceId: "hkphil-official", category: "orchestra",
+    name: "香港管弦乐团", city: "香港", summary: "香港音乐季与客席艺术家",
+    description: "收录港乐官网列出的香港场次，可按演出日期查阅曲目、演出者和订票页面。",
+    details: [], officialUrl: "https://www.hkphil.org/sc/concert",
+  },
+  {
+    id: "hk-city-hall-lcsd", sourceId: "hk-city-hall-lcsd", category: "venue",
+    name: "香港大会堂", city: "香港", summary: "中环的音乐厅",
+    description: "本站从康文署文化节目开放数据中选取大会堂音乐厅的古典音乐场次。",
+    details: [], officialUrl: "https://www.lcsd.gov.hk/en/hkch/",
+  },
+  {
+    id: "hk-cultural-centre-lcsd", sourceId: "hk-cultural-centre-lcsd", category: "venue",
+    name: "香港文化中心", city: "香港", summary: "尖沙咀的音乐厅",
+    description: "本站从康文署文化节目开放数据中选取文化中心音乐厅的古典音乐场次，港乐官网列出的项目优先使用乐团节目单。",
+    details: [], officialUrl: "https://www.lcsd.gov.hk/en/hkcc/",
+  },
 ];
 
-export function sourceCoverUrl(file: string) {
-  return `${import.meta.env.BASE_URL}source-covers/${file}`;
+export function sourceCoverUrl(file?: string) {
+  return file ? `${import.meta.env.BASE_URL}source-covers/${file}` : `${import.meta.env.BASE_URL}images/concert-orchestra-small.webp`;
 }

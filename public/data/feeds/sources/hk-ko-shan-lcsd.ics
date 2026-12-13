@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 高山剧场（康文署）
+BEGIN:VEVENT
+UID:perf_6f7946bad8b087d5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T063000Z
+DTEND:20261213T083000Z
+SUMMARY:《第三十八屆九龍城區學校音樂匯演》
+LOCATION:高山剧场 剧院
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18945
+ 9
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 武汉琴台音乐厅（保利票务）
+BEGIN:VEVENT
+UID:perf_96054b37bb50e43e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:（非自营）武汉爱乐乐团——原创交响曲《江汉潮声》首演交响音乐会（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥50 - ¥420
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10142800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9cfcec01bdc70041@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:陈萨钢琴独奏音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥80 - ¥480
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10041900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9bd88d5d81e44c48@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:维也纳x柏林爱乐音乐家合奏团音乐会
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥80 - ¥580
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=9940400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bb0a8275c8ba54aa@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:奥地利维也纳新年之声交响乐团新年音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:奥地利维也纳新年之声交响乐团\n¥100 - ¥680
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10065000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5af9b7c1a41a2df6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261221T113000Z
+DTEND:20261221T133000Z
+SUMMARY:（非自营）武汉爱乐乐团交响组曲《江汉潮声》鉴赏音乐会（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥20 - ¥100
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10215900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f4a0481debf80662@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T113000Z
+DTEND:20261224T133000Z
+SUMMARY:（非自营）维也纳春之声交响乐团新年音乐会-武汉站（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:维也纳春之声交响乐团\n¥108 - ¥880
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=9409100
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5b8eb8679d9149ea@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T113000Z
+DTEND:20261225T133000Z
+SUMMARY:香港儿童合唱团新年音乐会·华中巡演武汉站
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:香港儿童合唱团\n¥50 - ¥200
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10142500
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_91e77734fa6404d1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:莫斯科柴可夫斯基音乐学院歌剧院交响乐团新年音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:莫斯科柴可夫斯基音乐学院歌剧院交响乐团\n¥80 - ¥1218
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10030600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_454f2e5227fb9d19@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:汉堡新爱乐交响乐团新年音乐会
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:汉堡新爱乐交响乐团\n¥80 - ¥1008
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10105300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bd6c7ee55eeb1c0e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:（非自营）维也纳皇家交响乐团2027新年音乐会—武汉站（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥108 - ¥1280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=9658100
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bfbaa4dcf4c6f8ee@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:（非自营）武汉爱乐乐团2027新年音乐会“俄罗斯之夜”交响音乐会（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥80 - ¥480
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10192200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_75965b2d23278eb4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:2027湖北新年音乐会
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥80 - ¥1280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10044100
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_445a727a581f1520@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270102T113000Z
+DTEND:20270102T133000Z
+SUMMARY:（非自营）“梁祝”东方经典交响音乐会（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥120 - ¥580
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10150200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_900207c425422950@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:英伦瑰宝一BBC威尔士国家交响乐团新年音乐会
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:英伦瑰宝一BBC威尔士国家交响乐团\n¥80 - ¥1080
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10138200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d93ac1e2852a593c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270105T113000Z
+DTEND:20270105T133000Z
+SUMMARY:(非自营）维也纳施特劳斯乐团2027新年音乐会(Z)
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:维也纳施特劳斯乐团\n¥153 - ¥1280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=9653300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_02758a7045835d2d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270107T113000Z
+DTEND:20270107T133000Z
+SUMMARY:冬天的变奏曲—武汉爱乐乐团四季系列音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥50 - ¥420
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10136800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a55f71edc73e8c09@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:格鲁吉亚国家爱乐乐团新年音乐会
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:格鲁吉亚国家爱乐乐团\n¥80 - ¥480
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10123300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4d1a3906deaf868f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T113000Z
+DTEND:20270109T133000Z
+SUMMARY:《山河赋》吕勃言2026-2027原创作品巡演音乐会（武汉站）（H）
+LOCATION:武汉琴台音乐厅 武汉琴台室内乐厅
+DESCRIPTION:¥80 - ¥280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10183200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9573bdd08af20002@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T113000Z
+DTEND:20270110T133000Z
+SUMMARY:（非自营）维也纳皇家交响乐团2027新年音乐会（Z）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥58.8 - ¥1080
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=9839300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_002f54988ec8bb27@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:福星高照 恭喜发财—李朕与武汉星河室内合唱团音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:李朕与武汉星河室内合唱团\n¥80 - ¥580
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10123000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_097ab37387daae93@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270123T113000Z
+DTEND:20270123T133000Z
+SUMMARY:汉阳门花园-2027冯翔武汉音乐地图专场音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥50 - ¥588
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10197900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9ae0f67e7e514a6d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270211T070000Z
+DTEND:20270211T090000Z
+SUMMARY:春风弦歌—武汉爱乐乐团交响合家欢音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥50 - ¥420
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10174700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_91d326ab3642b2f0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270212T070000Z
+DTEND:20270212T090000Z
+SUMMARY:卡农—世界经典名曲新春音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:¥50 - ¥280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10181700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_40d9db6a963d0b7a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T113000Z
+DTEND:20270220T133000Z
+SUMMARY:元宵节专场 梁祝·茉莉花—东方之美浪漫音乐会（H）
+LOCATION:武汉琴台音乐厅 武汉琴台室内乐厅
+DESCRIPTION:¥50 - ¥190
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10183800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d681a2e61a841736@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T113000Z
+DTEND:20270220T133000Z
+SUMMARY:春之进行曲—武汉爱乐乐团元宵节音乐会（H）
+LOCATION:武汉琴台音乐厅
+DESCRIPTION:武汉爱乐乐团\n¥50 - ¥420
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10175000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a2e2fd178573079d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270313T113000Z
+DTEND:20270313T133000Z
+SUMMARY:风弦幻梦—何枢聪&毛俊澔小提琴与巴扬手风琴二重奏音乐会（H）
+LOCATION:武汉琴台音乐厅 武汉琴台室内乐厅
+DESCRIPTION:¥50 - ¥280
+URL:https://qtconcerthall.polyt.cn/#/detail?productId=10183400
+END:VEVENT
+END:VCALENDAR

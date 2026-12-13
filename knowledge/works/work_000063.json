@@ -79,6 +79,17 @@
   "updatedAt": "2026-08-27T12:00:00.000Z",
   "sources": [
     {
+      "id": "bru-zane-pavane",
+      "title": "《帕凡舞曲》· 作品背景",
+      "url": "https://www.bruzanemediabase.com/en/exploration/works/pavane-gabriel-faure",
+      "publisher": "Bru Zane 法国浪漫音乐资料库",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "composedYears"
+      ]
+    },
+    {
       "id": "official-shsymphony-pavane",
       "title": "让-马克·路易萨达钢琴独奏会丨上海交响乐团音乐季",
       "url": "https://shsymphony.cn/symphonypc/index.html#/zh-CN/pc/musicale-detail?id=21847&supportSeat=Y",

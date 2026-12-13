@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 上环文娱中心（康文署）
+BEGIN:VEVENT
+UID:perf_e777687e64b57cc4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T111500Z
+DTEND:20270101T131500Z
+SUMMARY:2027南區少年兒童合唱團新年音樂會
+LOCATION:上环文娱中心 剧院
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19069
+ 3
+END:VEVENT
+END:VCALENDAR

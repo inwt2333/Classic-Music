@@ -7,6 +7,7 @@ export type PolytProduct = {
   category: string;
   subCategory: string;
   place: string;
+  city?: string;
   minPrice?: number;
   maxPrice?: number;
   showTimeText: string;
@@ -21,7 +22,8 @@ export function parsePolytRecommendList(raw: string): { total: number; products:
   if (parsed.code !== "200" || !parsed.data) {
     throw new Error(`保利推荐接口 ${parsed.code ?? "unknown"}：${parsed.errors?.[0] ?? "请求失败"}`);
   }
-  const records = Array.isArray(parsed.data.records) ? parsed.data.records : [];
+  if (!Array.isArray(parsed.data.records)) throw new Error("保利演出目录缺少 records");
+  const records = parsed.data.records;
   const products = records
     .map((record) => ({
       productId: String(record.productId ?? record.id ?? ""),
@@ -30,12 +32,44 @@ export function parsePolytRecommendList(raw: string): { total: number; products:
       category: String(record.categoryName ?? ""),
       subCategory: String(record.subCategoryName ?? ""),
       place: String(record.placeCname ?? ""),
+      city: String(record.cityName ?? "").trim(),
       minPrice: Number(record.minPrice) || undefined,
       maxPrice: Number(record.maxPrice) || undefined,
       showTimeText: String(record.productShowTime ?? ""),
     }))
     .filter((product) => product.productId);
   return { total: Number(parsed.data.total ?? products.length), products };
+}
+
+export function isPolytClassicalConcert(product: Pick<PolytProduct, "name" | "category" | "subCategory">) {
+  if (/影视|电影|动画|动漫|游戏音乐|流行|演唱会|歌友会|轻音乐|克莱德曼/.test(product.name)) return false;
+  if (product.category === "歌剧") return true;
+  if (!["音乐会", "其他", "艺术活动"].includes(product.category)) return false;
+  if (/脱口秀|摇滚|电音派对|爵士|久石让|宫崎骏|烛光|大师班|工作坊/.test(product.name)) return false;
+  return (product.category === "音乐会" && /交响乐|管弦乐|室内乐|合唱/.test(product.subCategory))
+    || (product.category === "音乐会" && /(?:钢琴|小提琴|大提琴)(?:音乐会|演奏会)/.test(product.name))
+    || /交响|管弦|爱乐乐团|室内乐|独奏|协奏曲|四重奏|三重奏|艺术歌曲|合唱团|管风琴|新年音乐会|古典音乐|贝多芬|莫扎特|巴赫|肖邦|柴可夫斯基/.test(product.name);
+}
+
+export function mapPolytLocation(
+  product: Pick<PolytProduct, "name" | "place" | "city">,
+  show: Pick<PolytShow, "venueName">,
+  source: { city: string; venue: string },
+) {
+  const showVenue = show.venueName?.trim() || "";
+  const productPlace = product.place.trim();
+  const cityInShow = /^([\u4e00-\u9fff]{2,8}?)市/.exec(showVenue)?.[1];
+  const cityInVenue = cityInShow || /^([\u4e00-\u9fff]{2,8}?)市/.exec(productPlace)?.[1];
+  const usesSpecificVenue = Boolean(cityInShow && cityInShow !== source.city && !showVenue.startsWith(productPlace));
+  const city = product.city && !/^(城中|滨海新|浑南|市辖区|市区)$/.test(product.city)
+    ? product.city
+    : cityInVenue || /(?:【|\[)([^】\]]{2,8})(?:站|场)(?:】|\])/.exec(product.name)?.[1] || source.city;
+
+  return {
+    city,
+    venue: usesSpecificVenue ? showVenue : productPlace || source.venue,
+    hall: usesSpecificVenue || !showVenue || showVenue === productPlace ? undefined : showVenue,
+  };
 }
 
 export type PolytShow = {
@@ -80,11 +114,15 @@ export function mapPolytTicketStatus(show: Pick<PolytShow, "showStatusName">): C
   return undefined;
 }
 
-export function extractPolytProgram(detail: { introduces?: unknown }): ProgramItem[] {
+export function extractPolytProgram(detail: { introduces?: unknown; projectDesp?: unknown }): ProgramItem[] {
   const sections = Array.isArray(detail.introduces) ? (detail.introduces as Array<Record<string, any>>) : [];
   const html = sections
     .map((section) => String(section?.introduceContent ?? section?.content ?? section?.text ?? ""))
     .join("\n");
-  if (!html.trim()) return [];
-  return parseHarbinMaitixProgram(sliceProgramSection(extractLines(html)));
+  if (html.trim()) return parseHarbinMaitixProgram(sliceProgramSection(extractLines(html)));
+  if (typeof detail.projectDesp !== "string") return [];
+  const lines = extractLines(detail.projectDesp);
+  const section = sliceProgramSection(lines);
+  // Full descriptions can also include biographies and sales policies.
+  return section === lines ? [] : parseHarbinMaitixProgram(section);
 }

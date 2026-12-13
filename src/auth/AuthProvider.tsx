@@ -4,12 +4,13 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from "react";
 import type { Session, User } from "@supabase/supabase-js";
 import { withAuthNetworkRetry } from "./auth-request";
-import { getSupabase, supabaseConfigured } from "./supabase";
+import { getSupabase, needsSessionRestore, supabaseConfigured } from "./supabase";
 
 export type AppRole = "user" | "admin";
 
@@ -55,34 +56,35 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
-  const [loading, setLoading] = useState(supabaseConfigured);
+  const [authActive, setAuthActive] = useState(needsSessionRestore);
+  const [loading, setLoading] = useState(authActive);
   const [authError, setAuthError] = useState(consumeAuthCallbackError);
-  const [profile, setProfile] = useState<AccountProfile | null>(null);
+  const [account, setAccount] = useState<(AccountProfile & { userId: string }) | null>(null);
+  const profile = account && account.userId === session?.user.id ? account : null;
+  const profileRequest = useRef(0);
   const [profileLoading, setProfileLoading] = useState(false);
   const [profileError, setProfileError] = useState("");
   const [passwordRecovery, setPasswordRecovery] = useState(false);
   const [signInRequest, setSignInRequest] = useState<SignInRequest | null>(null);
 
   useEffect(() => {
-    if (!supabaseConfigured) {
-      setLoading(false);
-      return undefined;
+    if (!authActive) {
+      const restore = () => { if (needsSessionRestore()) setAuthActive(true); };
+      window.addEventListener("storage", restore);
+      restore();
+      return () => window.removeEventListener("storage", restore);
     }
 
     let active = true;
     let unsubscribe: (() => void) | undefined;
-    getSupabase().then(async (client) => {
+    getSupabase().then((client) => {
       if (!active || !client) return;
-      const { data, error } = await client.auth.getSession();
-      if (!active) return;
-      if (error) setAuthError(error.message);
-      setSession(data.session);
-      setLoading(false);
-
+      // Subscribe before initialization completes so PASSWORD_RECOVERY is observed.
       const { data: { subscription } } = client.auth.onAuthStateChange((event, nextSession) => {
         if (!active) return;
         setSession(nextSession);
         if (event === "PASSWORD_RECOVERY") setPasswordRecovery(true);
+        if (!nextSession) setPasswordRecovery(false);
         if (nextSession) {
           setAuthError("");
           setSignInRequest(null);
@@ -100,48 +102,55 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       active = false;
       unsubscribe?.();
     };
-  }, []);
+  }, [authActive]);
 
   const loadProfile = useCallback(async () => {
+    const request = ++profileRequest.current;
     if (!session?.user) {
-      setProfile(null);
+      setAccount(null);
       setProfileError("");
+      setProfileLoading(false);
       return;
     }
-
-    const client = await getSupabase();
-    if (!client) return;
     setProfileLoading(true);
     setProfileError("");
-    const [{ data: profileRow, error: profileLoadError }, { data: roleRow, error: roleLoadError }] = await Promise.all([
-      client.from("profiles").select("display_name").eq("id", session.user.id).maybeSingle(),
-      client.from("user_roles").select("role").eq("user_id", session.user.id).maybeSingle(),
-    ]);
-
-    const loadError = profileLoadError ?? roleLoadError;
-    if (loadError) {
-      setProfileError(
-        loadError.code === "PGRST205" || loadError.code === "42P01"
-          ? "账号数据表尚未初始化"
-          : loadError.message,
-      );
+    try {
+      const client = await getSupabase();
+      if (!client) return;
+      const { data, error } = await client.rpc("current_account").maybeSingle<{ display_name: string; role: string }>();
+      let row = data;
+      // Also support deployments where the new migration has not run yet.
+      if (error?.code === "PGRST202" || error?.code === "42883") {
+        const [identity, membership] = await Promise.all([
+          client.from("profiles").select("display_name").eq("id", session.user.id).maybeSingle(),
+          client.from("user_roles").select("role").eq("user_id", session.user.id).maybeSingle(),
+        ]);
+        if (identity.error || membership.error) throw identity.error || membership.error;
+        row = { display_name: identity.data?.display_name, role: membership.data?.role };
+      } else if (error) throw error;
+      if (request !== profileRequest.current) return;
+      setAccount({
+        userId: session.user.id,
+        displayName: row?.display_name?.trim() || session.user.email?.split("@")[0] || "用户",
+        role: row?.role === "admin" ? "admin" : "user",
+      });
+    } catch (error) {
+      if (request === profileRequest.current) {
+        setAccount(null);
+        setProfileError("账号资料暂时无法加载，请稍后重试。");
+      }
+    } finally {
+      if (request === profileRequest.current) setProfileLoading(false);
     }
-
-    setProfile({
-      displayName: profileRow?.display_name?.trim()
-        || session.user.user_metadata?.display_name?.trim()
-        || session.user.email?.split("@")[0]
-        || "用户",
-      role: roleRow?.role === "admin" ? "admin" : "user",
-    });
-    setProfileLoading(false);
   }, [session?.user]);
 
   useEffect(() => {
     void loadProfile();
+    return () => { profileRequest.current += 1; };
   }, [loadProfile]);
 
   const signInWithPassword = useCallback(async (email: string, password: string) => {
+    setAuthActive(true);
     setAuthError("");
     const client = await getSupabase();
     if (!client) throw new Error("Supabase 尚未配置");
@@ -153,17 +162,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const signUp = useCallback(async (displayName: string, email: string, password: string) => {
+    setAuthActive(true);
     setAuthError("");
     const client = await getSupabase();
     if (!client) throw new Error("Supabase 尚未配置");
-    const { data, error } = await withAuthNetworkRetry(() => client.auth.signUp({
+    const { data, error } = await client.auth.signUp({
       email: normalizeEmail(email),
       password,
       options: {
         data: { display_name: displayName.trim() },
         emailRedirectTo: getAuthRedirectUrl(),
       },
-    }));
+    });
     if (error) throw error;
     return { requiresEmailConfirmation: !data.session };
   }, []);
@@ -204,7 +214,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!client) return;
     const { error } = await client.auth.signOut({ scope: "local" });
     if (error) throw error;
-    setProfile(null);
+    setAccount(null);
     setAuthError("");
     setProfileError("");
     setPasswordRecovery(false);
@@ -263,7 +273,7 @@ function normalizeEmail(email: string) {
 }
 
 function getAuthRedirectUrl() {
-  return new URL(import.meta.env.BASE_URL, window.location.origin).toString();
+  return new URL(import.meta.env.BASE_URL, window.location.href).toString();
 }
 
 function consumeAuthCallbackError() {

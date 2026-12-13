@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 赣州
+BEGIN:VEVENT
+UID:perf_8fe3b0e21382c0ee@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:岁末经典大戏·《梁祝卡农浪漫国风经典名曲音乐会》
+LOCATION:赣州大剧院 大剧场
+DESCRIPTION:¥48 - ¥220
+URL:https://gzbldjy.polyt.cn/#/detail?productId=10036700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d3c1e0c9d2505b3d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T113000Z
+DTEND:20261224T133000Z
+SUMMARY:岁末经典大戏·《汉堡新爱乐交响乐团新年音乐会》
+LOCATION:赣州大剧院 大剧场
+DESCRIPTION:汉堡新爱乐交响乐团\n¥80 - ¥588\n选自歌剧·玛格丽特 （又名《浮士德》）—— 浮士德圆舞曲** —— 夏尔・古诺
+URL:https://gzbldjy.polyt.cn/#/detail?productId=10127900
+END:VEVENT
+END:VCALENDAR

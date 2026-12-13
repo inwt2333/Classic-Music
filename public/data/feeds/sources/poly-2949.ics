@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 福州保利旗山湖剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_37af8d97285bcbe3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:12月27日儿童剧《奇妙萌可之魔法歌舞节》（合作）
+LOCATION:福州大学城文化艺术中心 大剧场
+DESCRIPTION:¥70 - ¥480
+URL:https://fzdxcwhyszx.polyt.cn/#/detail?productId=10023400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c9763912f92fc3f8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:12月30日《维也纳节日交响乐团新年音乐会》
+LOCATION:福州大学城文化艺术中心 大剧场
+DESCRIPTION:维也纳节日交响乐团\n¥80 - ¥380
+URL:https://fzdxcwhyszx.polyt.cn/#/detail?productId=10025900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_77c4fd9bf2bb9c41@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270211T113000Z
+DTEND:20270211T133000Z
+SUMMARY:2月11日《新春浪漫之夜 经典名曲音乐会》
+LOCATION:福州大学城文化艺术中心 大剧场
+DESCRIPTION:¥50 - ¥66
+URL:https://fzdxcwhyszx.polyt.cn/#/detail?productId=10195600
+END:VEVENT
+END:VCALENDAR

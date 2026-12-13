@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 常熟大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_c8e5ca6bd1b0fa1d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+SUMMARY:“你在我心上”心桥合唱新年音乐会【租场】
+LOCATION:常熟大剧院 大剧场
+DESCRIPTION:¥80 - ¥500
+URL:https://csdjy.polyt.cn/#/detail?productId=10167900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ae42941eb199fa36@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:“时光·回响”江南爱乐5周年专场暨2027新年合唱音乐会
+LOCATION:常熟大剧院 大剧场
+DESCRIPTION:¥19.9 - ¥100
+URL:https://csdjy.polyt.cn/#/detail?productId=10201400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_96d845b18ab430ab@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:罗马尼亚交响乐团新年音乐会 【艺彩江南·保利江苏大区名家名剧演出季】 【“琴川有戏”文化艺术季】
+LOCATION:常熟大剧院 大剧场
+DESCRIPTION:罗马尼亚交响乐团\n¥52 - ¥580\n巴托克·罗马尼亚民间舞曲\n小约翰·施特劳斯·蝙蝠序曲\n小约翰·施特劳斯·皇帝
+ 圆舞曲\n小约翰·施特劳斯·春之声圆舞曲\n埃内斯库·D大调罗马尼亚狂想曲第二首
+URL:https://csdjy.polyt.cn/#/detail?productId=10200000
+END:VEVENT
+END:VCALENDAR

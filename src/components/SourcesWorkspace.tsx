@@ -1,47 +1,70 @@
-import { ArrowLeft, Building2, CalendarPlus, CircleAlert, ExternalLink, MapPin, Music, Rss } from "lucide-react";
+import { ArrowLeft, BookOpenText, Building2, CalendarPlus, CircleAlert, ExternalLink, MapPin, Music, Rss } from "lucide-react";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import BrandLogo from "./BrandLogo";
-import { loadEventIndex } from "../data";
+import { loadEventIndex, loadSourceStats, loadFeedIndex, type SourceStats, type FeedIndex } from "../data";
 import { sourceCoverUrl, sourceProfiles, type SourceProfile } from "../source-profiles";
-import type { ConcertIndexDataset } from "../types";
-
-type SourceStatus = ConcertIndexDataset["sources"][number];
-
-type DatasetStats = {
-  generatedAt: string;
-  events: { total: number; byCity: Record<string, number>; byQuality: Record<string, number> };
-  sources: Array<{ id: string; name: string; ok: boolean; normalizedCount?: number; message?: string }>;
-  knowledge: {
-    publishedWorks: number;
-    publishedComposers: number;
-    automation?: { statusCounts: Record<string, number>; lastUpdatedAt?: string };
-  };
-};
+type SourceStatus = SourceStats["sources"][number];
+const references = [
+  { title: "Bach Digital", label: "第三勃兰登堡协奏曲 · 作品编号与配器", work: "work_000007" },
+  { title: "波恩贝多芬故居", label: "第九交响曲 · 创作年代与作品档案", work: "work_000002" },
+  { title: "新莫扎特全集", label: "第四十交响曲 · 总谱与乐章目录", work: "work_000004" },
+  { title: "Köchel 作品目录", label: "第三十九交响曲 · 作品身份与创作年代", work: "work_mozart_k543" },
+  { title: "洛杉矶爱乐作品导赏", label: "《波莱罗》· 配器与创作背景", work: "work_000022" },
+  { title: "德沃夏克作品目录", label: "第三弦乐五重奏 · B.180", work: "work_auto_6d4dbac5b0715b89" },
+  { title: "马勒基金会", label: "第一交响曲 · 乐章与版本", work: "work_000038" },
+  { title: "Boosey & Hawkes 出版目录", label: "乐队协奏曲 · 时长与配器", work: "work_000039" },
+  { title: "Tchaikovsky Research", label: "第六交响曲 · 编号与结构", work: "work_000041" },
+  { title: "Bru Zane 法国浪漫音乐资料库", label: "《帕凡舞曲》· 作品背景", work: "work_000063" },
+  { title: "Bach.de 作品目录", label: "《哥德堡变奏曲》· 作品编号与初版", work: "work_000008" },
+  { title: "Tchaikovsky Research", label: "第一钢琴协奏曲 · 创作、修订与配器", work: "work_000017" },
+  { title: "洛杉矶爱乐作品导赏", label: "拉赫玛尼诺夫第二交响曲 · 创作与主题", work: "work_000021" },
+  { title: "吕贝克音乐学院布拉姆斯研究所", label: "第一交响曲 · 手稿和作品档案", work: "work_000025" },
+  { title: "洛杉矶爱乐作品导赏", label: "西贝柳斯小提琴协奏曲 · 创作与乐章", work: "work_000044" },
+];
 
 export default function SourcesWorkspace() {
-  const [dataset, setDataset] = useState<ConcertIndexDataset>();
-  const [stats, setStats] = useState<DatasetStats>();
+  const [feeds, setFeeds] = useState<FeedIndex>();
+  const [snapshot, setSnapshot] = useState<SourceStats>();
+  const [index, setIndex] = useState<Awaited<ReturnType<typeof loadEventIndex>>>();
+  const [now, setNow] = useState(Date.now);
+  const stats = useMemo(() => {
+    if (!snapshot || !index || !index.events.every((event) => event.sourceIds?.length)) return snapshot;
+    const counts = new Map<string, number>();
+    let total = 0;
+    for (const event of index.events) {
+      if (Date.parse(event.startTime) < now) continue;
+      total++;
+      for (const id of new Set(event.sourceIds)) counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+    return {
+      ...snapshot,
+      events: { ...snapshot.events, total },
+      sources: snapshot.sources.map((source) => ({ ...source, upcomingCount: counts.get(source.id) ?? 0 })),
+    };
+  }, [snapshot, index, now]);
   const [error, setError] = useState("");
+  const [feedError, setFeedError] = useState(false);
   const profileId = new URLSearchParams(window.location.search).get("sources");
-  const activeProfile = profileId && !["1", "orchestras", "venues"].includes(profileId)
-    ? sourceProfiles.find((profile) => profile.id === profileId)
-    : undefined;
-  const activeCategory: SourceProfile["category"] = profileId === "venues" ? "venue" : "orchestra";
+  const activeProfile = sourceProfiles.find((profile) => profile.id === profileId);
+  const activeCategory = profileId === "knowledge" ? "knowledge" : profileId === "venues" ? "venue" : "orchestra";
 
   useEffect(() => {
-    loadEventIndex().then(setDataset).catch((loadError) => {
-      console.error("Unable to load source directory", loadError);
-      setError("页面暂时无法载入，请稍后重试。");
-    });
-    fetch(`${import.meta.env.BASE_URL}data/stats.json`)
-      .then((response) => (response.ok ? response.json() : Promise.reject(new Error("no stats"))))
-      .then(setStats)
-      .catch(() => setStats(undefined));
-  }, []);
+    if (profileId === "knowledge") return;
+    const refresh = () => setNow(Date.now());
+    const timer = window.setInterval(refresh, 60_000);
+    window.addEventListener("focus", refresh);
+    loadEventIndex().then(setIndex).catch(() => setError("实时场数暂时无法更新，显示最近采集结果。"));
+    loadSourceStats().then(setSnapshot).catch(() => setError("收录统计暂时无法载入。"));
+    loadFeedIndex().then(setFeeds).catch(() => setFeedError(true));
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("focus", refresh);
+    };
+  }, [profileId]);
 
   const statuses = useMemo(
-    () => new Map((dataset?.sources || []).map((source) => [source.id, source])),
-    [dataset],
+    () => new Map((stats?.sources || []).map((source) => [source.id, source])),
+    [stats],
   );
   return (
     <main className="source-workspace">
@@ -50,19 +73,21 @@ export default function SourcesWorkspace() {
           <BrandLogo />
           <div><strong>古典乐演出日历</strong><span>数据来源</span></div>
         </div>
-        <a className="header-link" href={activeProfile ? `?sources=${activeProfile.category === "venue" ? "venues" : "orchestras"}` : import.meta.env.BASE_URL} title={activeProfile ? "返回数据来源" : "返回演出日历"}>
+        <a className="header-link" href={activeProfile ? directoryUrl(activeProfile.category === "venue" ? "venues" : "orchestras") : import.meta.env.BASE_URL} title={activeProfile ? "返回数据来源" : "返回演出日历"}>
           <ArrowLeft size={15} />
           {activeProfile ? "返回数据来源" : "返回演出日历"}
         </a>
       </header>
 
       <section className="source-page">
+        {(error || feedError) && activeCategory !== "knowledge" && <div className="source-page-error" role="alert">
+          <CircleAlert size={18} />{error || "日历订阅暂时无法加载。"}<button onClick={() => location.reload()}>重新加载</button>
+        </div>}
         {activeProfile ? (
-          <SourceProfileDetail profile={activeProfile} source={statuses.get(activeProfile.sourceId)} loading={!dataset && !error} />
+          <SourceProfileDetail profile={activeProfile} source={statuses.get(activeProfile.sourceId)} feedPath={feeds?.sources[activeProfile.sourceId]?.path} loading={!stats && !error} />
         ) : (
           <SourceDirectory
-            dataset={dataset}
-            error={error}
+            feeds={feeds}
             statuses={statuses}
             stats={stats}
             activeCategory={activeCategory}
@@ -74,49 +99,41 @@ export default function SourcesWorkspace() {
 }
 
 function SourceDirectory({
-  dataset,
-  error,
+  feeds,
   statuses,
   stats,
   activeCategory,
 }: {
-  dataset?: ConcertIndexDataset;
-  error: string;
+  feeds?: FeedIndex;
   statuses: Map<string, SourceStatus>;
-  stats?: DatasetStats;
-  activeCategory: SourceProfile["category"];
+  stats?: SourceStats;
+  activeCategory: SourceProfile["category"] | "knowledge";
 }) {
   const activeProfiles = sourceProfiles.filter((profile) => profile.category === activeCategory);
-  const activeSourceIds = new Set(activeProfiles.map((profile) => profile.sourceId));
-  const activeEventCount = dataset?.sources.reduce(
-    (total, source) => total + (activeSourceIds.has(source.id) ? source.normalizedCount ?? source.eventCount : 0),
-    0,
-  ) ?? 0;
-
+  const [calendarCity, setCalendarCity] = useState("");
   return (
     <>
       <header className="source-page-intro">
         <div>
           <h1>数据来源</h1>
-          <p>从乐团和场馆出发，了解本站收录范围与相关机构。</p>
         </div>
-        {dataset ? (
+        {stats && activeCategory !== "knowledge" ? (
           <dl>
-            <div><dt>信息来源</dt><dd>{dataset.sources.length}</dd></div>
+            <div><dt>信息来源</dt><dd>{stats.sources.length}</dd></div>
             <div><dt>本页机构</dt><dd>{activeProfiles.length}</dd></div>
-            <div><dt>相关演出</dt><dd>{activeEventCount}</dd></div>
+            <div><dt>全国待演</dt><dd>{stats.events.total}</dd></div>
           </dl>
         ) : null}
       </header>
 
-      {stats ? (
-        <aside className="source-stats-card" aria-label="运行状态">
-          <span><small>数据更新</small><strong>{formatTimestamp(stats.generatedAt)}</strong></span>
-          <span><small>采集来源</small><strong>{stats.sources.filter((source) => source.ok).length}/{stats.sources.length} 正常</strong></span>
-          <span><small>收录演出</small><strong>{stats.events.total} 场</strong></span>
-          <span><small>待人工确认</small><strong>{stats.events.byQuality["needs-review"] ?? 0} 场</strong></span>
+      {stats && activeCategory !== "knowledge" ? (
+        <details className="snapshot-status">
+          <summary>数据更新于 {formatTimestamp(stats.generatedAt)} · {stats.sources.filter((source) => source.ok).length}/{stats.sources.length} 正常</summary>
+          <aside className="source-stats-card" aria-label="运行状态">
+          <span><small>上次采集待确认</small><strong>{stats.events.byQuality["needs-review"] ?? 0} 场</strong></span>
           <span><small>知识库</small><strong>{stats.knowledge.publishedWorks} 部作品 · {stats.knowledge.publishedComposers} 位作曲家</strong></span>
-        </aside>
+          </aside>
+        </details>
       ) : null}
 
       <nav className="source-directory-tabs" aria-label="数据来源类型">
@@ -128,37 +145,39 @@ function SourceDirectory({
           <Building2 size={17} />
           <span><strong>场馆</strong><small>{sourceProfiles.filter((profile) => profile.category === "venue").length} 个来源</small></span>
         </a>
+        <a className={activeCategory === "knowledge" ? "active" : ""} href="?sources=knowledge">
+          <BookOpenText size={17} /><span><strong>知识库</strong><small>{references.length} 条资料</small></span>
+        </a>
       </nav>
 
-      <aside className="source-subscribe-card">
-        <div>
-          <h2>订阅演出日历</h2>
-          <p>把即将上演的音乐会加入你的日历软件（Apple 日历、Google 日历、Outlook 等），数据随官网每 8 小时更新。</p>
-        </div>
+      {feeds && activeCategory !== "knowledge" && <details className="directory-feeds">
+        <summary><CalendarPlus size={16} />订阅演出日历</summary>
         <div className="source-subscribe-links">
           <a href={`${import.meta.env.BASE_URL}data/feeds/all.ics`}><CalendarPlus size={15} />全部城市日历</a>
-          {dataset ? [...new Set(dataset.events.map((event) => event.city))].slice(0, 8).map((city) => (
-            <a key={city} href={`${import.meta.env.BASE_URL}data/feeds/cities/${city === "上海" ? "shanghai" : city === "北京" ? "beijing" : city === "苏州" ? "suzhou" : city === "广州" ? "guangzhou" : city === "深圳" ? "shenzhen" : city === "杭州" ? "hangzhou" : city === "西安" ? "xian" : city === "哈尔滨" ? "harbin" : encodeURIComponent(city)}.ics`}><CalendarPlus size={15} />{city}</a>
-          )) : null}
+          <select aria-label="选择订阅城市" value={calendarCity} onChange={(event) => setCalendarCity(event.target.value)}>
+            <option value="">选择城市</option>
+            {Object.keys(feeds.cities).sort((a,b) => a.localeCompare(b,"zh-CN")).map((city) => <option key={city}>{city}</option>)}
+          </select>
+          {calendarCity && <a href={feedUrl(feeds.cities[calendarCity])}><CalendarPlus size={15} />订阅{calendarCity}日历</a>}
           <a href={`${import.meta.env.BASE_URL}data/feeds/changes.rss.xml`} target="_blank" rel="noreferrer"><Rss size={15} />数据变更 RSS</a>
         </div>
-      </aside>
+      </details>}
 
-      {error ? (
-        <div className="source-page-error"><CircleAlert size={18} />{error}</div>
-      ) : dataset ? (
-        <>
-          <SourceGroup
-            title={activeCategory === "orchestra" ? "乐团" : "场馆"}
-            icon={activeCategory === "orchestra" ? <Music size={18} /> : <Building2 size={18} />}
-            category={activeCategory}
-            statuses={statuses}
-          />
-          <p className="source-updated">数据更新时间：{formatTimestamp(dataset.generatedAt)}</p>
-        </>
+      {activeCategory === "knowledge" ? (
+        <section className="reference-grid" aria-label="知识库资料来源">
+          {references.map((reference) => (
+            <a key={reference.work} href={`?work=${reference.work}`}>
+              <BookOpenText size={20} /><strong>{reference.title}</strong>
+              <span>{reference.label}</span><small>查看作品与原始出处 →</small>
+            </a>
+          ))}
+        </section>
       ) : (
-        <div className="source-page-loading">正在加载数据来源</div>
+        <SourceGroup title={activeCategory === "orchestra" ? "乐团" : "场馆"}
+          icon={activeCategory === "orchestra" ? <Music size={18} /> : <Building2 size={18} />}
+          category={activeCategory} statuses={statuses} />
       )}
+
     </>
   );
 }
@@ -170,28 +189,47 @@ function SourceGroup({ title, icon, category, statuses }: {
   statuses: Map<string, SourceStatus>;
 }) {
   const profiles = sourceProfiles.filter((profile) => profile.category === category);
+  const [query, setQuery] = useState(() => new URLSearchParams(location.search).get("find") ?? "");
+  const [upcomingOnly, setUpcomingOnly] = useState(() => new URLSearchParams(location.search).has("live"));
+  const filterParams = new URLSearchParams();
+  if (query) filterParams.set("find", query);
+  if (upcomingOnly) filterParams.set("live", "1");
+  const search = filterParams.toString();
+  useEffect(() => {
+    const url = new URL(location.href);
+    const params = new URLSearchParams(search);
+    params.set("sources", url.searchParams.get("sources") || "1");
+    url.search = params.toString();
+    history.replaceState(history.state, "", url);
+  }, [search]);
+  const term = query.trim().toLocaleLowerCase();
+  const matches = profiles.filter((profile) => {
+    const status = statuses.get(profile.sourceId);
+    return (!upcomingOnly || Boolean(status?.upcomingCount)) &&
+      term.split(/\s+/).every((part) => (profile.city + profile.name + (status?.name ?? "")).toLocaleLowerCase().includes(part));
+  }).sort((a, b) => a.city.localeCompare(b.city, "zh-CN") || a.name.localeCompare(b.name, "zh-CN"));
   return (
     <section className={`source-group ${category}`}>
-      <header><span>{icon}</span><div><h2>{title}</h2><small>{profiles.length} 个已接入机构</small></div></header>
+      <header><span>{icon}</span><div><h2>{title}</h2><small>{matches.length} / {profiles.length} 家机构</small></div></header>
+      <div className="directory-tools"><input className="source-directory-search" type="search" aria-label="查找来源" placeholder="按城市或机构名称查找" value={query} onChange={(event) => setQuery(event.target.value)} />
+        <label><input type="checkbox" checked={upcomingOnly} onChange={(event) => setUpcomingOnly(event.target.checked)} />只看有演出的机构</label>
+      </div>
       <div className="source-card-list">
-        {profiles.map((profile) => <SourceCard key={profile.id} profile={profile} source={statuses.get(profile.sourceId)} />)}
+        {matches.map((profile) => <SourceCard key={profile.id} profile={profile} search={search} source={statuses.get(profile.sourceId)} />)}
+        {!matches.length && <p role="status">没有匹配的机构。<button onClick={() => { setQuery(""); setUpcomingOnly(false); }}>清除条件</button></p>}
       </div>
     </section>
   );
 }
 
-function SourceCard({ profile, source }: { profile: SourceProfile; source?: SourceStatus }) {
-  const displayedCount = source?.normalizedCount ?? source?.eventCount ?? 0;
+function SourceCard({ profile, source, search }: { profile: SourceProfile; source?: SourceStatus; search: string }) {
+  const displayedCount = source?.upcomingCount ?? source?.normalizedCount ?? source?.eventCount ?? "—";
   return (
     <article className="source-card">
-      <a href={`?sources=${encodeURIComponent(profile.id)}`} aria-label={`查看${profile.name}介绍`}>
-        <div className="source-card-cover" style={{ backgroundImage: `url("${sourceCoverUrl(profile.coverImage)}")`, backgroundPosition: profile.coverPosition }}>
-          {profile.logoUrl
-            ? <img className={profile.logoAppearance === "light" ? "source-logo-light" : undefined} data-source-logo={profile.id} src={profile.logoUrl} alt="" loading="lazy" onError={(event) => { event.currentTarget.hidden = true; }} />
-            : <span className="source-card-mark">{sourceMark(profile.name)}</span>}
-        </div>
+      <a href={`?sources=${encodeURIComponent(profile.id)}${search ? `&${search}` : ""}`} aria-label={`查看${profile.name}介绍`}>
+        {profile.coverImage && <div className="source-card-cover" aria-hidden="true" style={{ backgroundImage: `url("${sourceCoverUrl(profile.coverImage)}")`, backgroundPosition: profile.coverPosition }} />}
         <div className="source-card-body">
-          <div><small>{profile.city}</small><h3>{profile.name}</h3><p>{profile.summary}</p></div>
+          <div><small>{profile.city}</small><h3>{profile.name}</h3></div>
           <strong>
             {displayedCount}<small>场</small>
           </strong>
@@ -201,7 +239,7 @@ function SourceCard({ profile, source }: { profile: SourceProfile; source?: Sour
   );
 }
 
-function SourceProfileDetail({ profile, source, loading }: { profile: SourceProfile; source?: SourceStatus; loading: boolean }) {
+function SourceProfileDetail({ profile, source, loading, feedPath }: { profile: SourceProfile; source?: SourceStatus; loading: boolean; feedPath?: string }) {
   const officialUrl = profile.officialUrl || source?.url;
   return (
     <article className="source-profile">
@@ -210,7 +248,7 @@ function SourceProfileDetail({ profile, source, loading }: { profile: SourceProf
           {profile.logoUrl
             ? <img className={profile.logoAppearance === "light" ? "source-logo-light" : undefined} data-source-logo={profile.id} src={profile.logoUrl} alt="" onError={(event) => { event.currentTarget.hidden = true; }} />
             : <strong className="source-profile-mark">{sourceMark(profile.name)}</strong>}
-          <span>{profile.category === "orchestra" ? "交响乐团" : "演出场馆"}</span>
+          <span>{profile.category === "orchestra" ? "乐团与主办机构" : "演出场馆"}</span>
           <h1>{profile.name}</h1>
           <p><MapPin size={14} />{profile.city}</p>
         </div>
@@ -223,19 +261,32 @@ function SourceProfileDetail({ profile, source, loading }: { profile: SourceProf
           </div>
         </section>
         <dl className="source-profile-stats">
-          <div><dt>当前收录</dt><dd>{loading ? "…" : `${source?.normalizedCount ?? source?.eventCount ?? 0} 场`}</dd></div>
+          <div><dt>当前收录</dt><dd>{loading ? "…" : source ? `${source.upcomingCount ?? source.normalizedCount ?? source.eventCount} 场` : "暂无统计"}</dd></div>
           <div><dt>所在城市</dt><dd>{profile.city}</dd></div>
         </dl>
       </div>
-      {officialUrl ? <a className="source-official-link" href={officialUrl} target="_blank" rel="noreferrer"><ExternalLink size={16} />进入官方网站</a> : null}
-      <a
+      {source?.upcomingCount === 0 && <p role="status">目前没有收录近期演出。</p>}
+      {Boolean(source?.upcomingCount) && <a className="source-official-link" href={`?source=${encodeURIComponent(profile.sourceId)}`}><Music size={16} />查看近期演出</a>}
+      {officialUrl ? <a className="source-official-link" href={officialUrl} target="_blank" rel="noreferrer"><ExternalLink size={16} />{profile.id.startsWith("poly-") ? "保利票务" : profile.id.endsWith("-lcsd") ? "康文署节目表" : "进入官方网站"}</a> : null}
+      {feedPath && <a
         className="source-official-link"
-        href={`${import.meta.env.BASE_URL}data/feeds/sources/${profile.sourceId}.ics`}
+        href={feedUrl(feedPath)}
       >
         <CalendarPlus size={16} />订阅该来源的演出日历
-      </a>
+      </a>}
     </article>
   );
+}
+
+function directoryUrl(destination: string) {
+  const params = new URLSearchParams(location.search);
+  params.set("sources", destination);
+  return "?" + params.toString();
+}
+
+function feedUrl(path: string) {
+  // Some published filenames contain literal percent escapes.
+  return import.meta.env.BASE_URL + "data/" + path.split("/").map(encodeURIComponent).join("/");
 }
 
 function formatTimestamp(value: string | null) {

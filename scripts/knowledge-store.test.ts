@@ -27,6 +27,15 @@ const mapped = mapProgramItemToKnowledge(official, registry);
 assert.equal(mapped.knowledgeWorkId, "work_000001");
 assert.equal(mapped.knowledgeMapping?.ruleId, "mapping_beethoven_5_zh");
 
+assert.equal(mapProgramItemToKnowledge({ ...official, title: "第五交响曲，Op. 67", opus: undefined }, registry).knowledgeWorkId, "work_000001");
+for (const [title, opus] of [
+  ["第五交响曲", "Op. 42"],
+  ["第五交响曲，Op. 42", undefined],
+  ["第五交响曲，Op. 42", "Op. 67"],
+] as const) {
+  assert.deepEqual(mapProgramItemToKnowledge({ ...official, title, opus }, registry), {});
+}
+
 assert.equal(mapProgramItemToKnowledge({
   composer: "Ludwig van Beethoven",
   title: "Symphony No. 5 in C Minor",

@@ -96,6 +96,21 @@
   "updatedAt": "2026-08-27T12:00:00.000Z",
   "sources": [
     {
+      "id": "laphil-sibelius-violin-concerto",
+      "title": "西贝柳斯小提琴协奏曲 · 曲目导赏",
+      "url": "https://www.laphil.com/works/violin-concerto-in-d-minor-op-47",
+      "publisher": "洛杉矶爱乐",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "opus",
+        "key",
+        "composedYears",
+        "summary",
+        "movements"
+      ]
+    },
+    {
       "id": "official-cpo-sibelius",
       "title": "纪念西贝柳斯诞辰160周年：音生共情——阿卜杜拉与五明佳廉演绎西贝柳斯与柴可夫斯基",
       "url": "http://www.cpolive.com/art/2026/3/27/art_1701_409.html",

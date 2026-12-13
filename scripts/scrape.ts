@@ -1,4 +1,7 @@
 import "dotenv/config";
+import polyVenues from "../sources/poly-venues.json";
+import hkInstitutions from "../sources/hk-lcsd.json";
+import { parseHongKongPhil, parseLcsdVenues, readLcsdConcerts, selectLcsdConcerts, parseSinfoniettaDetail, sinfoniettaProjects } from "./adapters/hong-kong";
 import * as cheerio from "cheerio";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -114,9 +117,11 @@ import {
 } from "./adapters/guangzhou-grand-theatre";
 import {
   extractPolytProgram,
+  mapPolytLocation,
   mapPolytTicketStatus,
   parsePolytRecommendList,
   parsePolytShowList,
+  isPolytClassicalConcert,
   type PolytProduct,
 } from "./adapters/poly-theatre";
 
@@ -124,6 +129,15 @@ const sourceConfigSchema = z.object({
   city: z.string(),
   sources: z.array(
     z.discriminatedUnion("adapter", [
+      z.object({
+        id: z.string(), name: z.string(), adapter: z.enum(["hkphil-season", "hksl-season"]),
+        url: z.string().url(), city: z.string(), venue: z.string(),
+      }),
+      z.object({
+        id: z.string(), name: z.string(), adapter: z.literal("lcsd-concert-hall"),
+        url: z.string().url(), feedUrl: z.string().url(), venueIds: z.array(z.string()).optional(), presenter: z.string().optional(),
+        city: z.string(), venue: z.string(), allowEmpty: z.boolean().default(true),
+      }),
       z.object({
         id: z.string(),
         name: z.string(),
@@ -262,6 +276,7 @@ const sourceConfigSchema = z.object({
         url: z.string().url(), apiBase: z.string().url(),
         city: z.string(), venue: z.string(),
         pageSize: z.number().int().positive().max(100).default(100),
+        allowEmpty: z.boolean().default(true),
       }),
     ]),
   ),
@@ -361,9 +376,25 @@ const composerMap = [
   ["久石让", "久石让"],
 ];
 
+export async function loadSourceConfig() {
+  const config = JSON.parse(await readFile(sourceConfigPath, "utf8"));
+  return sourceConfigSchema.parse({ ...config, sources: [
+    ...config.sources,
+    ...hkInstitutions.map(({ id, name, venueIds, presenter }) => ({
+      id, name: `${name}（康文署）`, city: "香港", venue: name, venueIds, presenter,
+      url: "https://www.lcsd.gov.hk/clpss/tc/search/culture/GeneralSearchForm.do",
+      feedUrl: "https://www.lcsd.gov.hk/datagovhk/event/events.xml", adapter: "lcsd-concert-hall",
+    })),
+    ...polyVenues.map(({ id, name, city, url }) => ({
+      id, name: `${name}（保利票务）`, city, url, venue: name,
+      adapter: "polyt-pc-api", apiBase: new URL("platform-backend", url).href,
+    })),
+  ] });
+}
+
 async function main() {
   const startedAt = new Date().toISOString();
-  const parsedConfig = sourceConfigSchema.parse(JSON.parse(await readFile(sourceConfigPath, "utf8")));
+  const parsedConfig = await loadSourceConfig();
   const sourceFilter = sourceFilterIds ?? (probeMode ? new Set(parsedConfig.sources.map((source) => source.id)) : null);
   const config = {
     ...parsedConfig,
@@ -372,7 +403,7 @@ async function main() {
       : parsedConfig.sources,
   };
   if (sourceFilterIds && !config.sources.length) {
-    throw new Error(`--source=${sourceFilterArg} 未匹配到任何来源，可用 id 见 sources/shanghai.sources.json`);
+    throw new Error(`--source=${sourceFilterArg} 未匹配到任何来源，可用 id 见 sources/ 下的来源配置`);
   }
   const dataset: ConcertDataset = {
     generatedAt: startedAt,
@@ -512,8 +543,12 @@ async function reviewProgramsWithAi(events: ConcertEvent[], config: NonNullable<
   return enhanced;
 }
 
-function scrapeSource(source: SourceConfig, scrapedAt: string) {
+export function scrapeSource(source: SourceConfig, scrapedAt: string) {
   switch (source.adapter) {
+    case "hksl-season":
+    case "hkphil-season":
+    case "lcsd-concert-hall":
+      return scrapeHongKong(source, scrapedAt);
     case "shsymphony-api":
       return scrapeShanghaiSymphony(source, scrapedAt);
     case "shoac-api":
@@ -555,6 +590,40 @@ function scrapeSource(source: SourceConfig, scrapedAt: string) {
     case "polyt-pc-api":
       return scrapePolyTheatre(source, scrapedAt);
   }
+}
+
+const lcsdVenueNames = new Map(hkInstitutions.flatMap((source) => (source.venueIds ?? []).map((id) => [id, source.name] as const)));
+for (const id of ["87510008", "87510009", "87510010"]) lcsdVenueNames.set(id, "香港大会堂");
+for (const id of ["50110014", "50110016"]) lcsdVenueNames.set(id, "香港文化中心");
+let lcsdRun: Promise<ReturnType<typeof readLcsdConcerts>> | undefined;
+
+async function scrapeHongKong(
+  source: Extract<SourceConfig, { adapter: "hksl-season" | "hkphil-season" | "lcsd-concert-hall" }>, scrapedAt: string,
+) {
+  let listings;
+  if (source.adapter === "lcsd-concert-hall") {
+    // All venue and presenter calendars share one daily feed and one venue dictionary.
+    lcsdRun ??= Promise.all([fetchText(source.feedUrl), fetchText(new URL("venues.xml", source.feedUrl).href)])
+      .then(([events, places]) => readLcsdConcerts(events, parseLcsdVenues(places, lcsdVenueNames)));
+    listings = selectLcsdConcerts(await lcsdRun, source);
+  } else if (source.adapter === "hksl-season") {
+    const projects = sinfoniettaProjects(await fetchText(source.url), source.url);
+    const events = [];
+    for (const project of projects) events.push(...parseSinfoniettaDetail(await fetchText(project), project));
+    listings = { rawCount: projects.length, events };
+  } else {
+    listings = parseHongKongPhil(await fetchText(source.url), source.url);
+  }
+  const terms: Record<string, string> = {
+    "交響": "交响", "鋼琴": "钢琴", "室樂": "室内乐", "獨奏": "独奏", "歌劇": "歌剧",
+    "管風琴": "管风琴", "音樂會": "音乐会", "樂團": "乐团",
+  };
+  const events = listings.events.map((item) => {
+    const event = createSimpleEvent({ ...item, source, scrapedAt });
+    const aliases = Object.entries(terms).filter(([term]) => item.title.includes(term)).map(([, alias]) => alias);
+    return { ...event, price: item.price, tags: uniqueStrings([...event.tags, ...aliases]) };
+  });
+  return { rawCount: listings.rawCount, events };
 }
 
 async function scrapeShanghaiSymphony(
@@ -1453,11 +1522,7 @@ async function scrapePolyTheatre(
     if (!pageData.products.length || products.length >= pageData.total) break;
   }
 
-  const classicalProducts = products.filter((product) => {
-    // 保利把流行演唱会/音乐节也归入「音乐会」大类，先按子分类排除再走古典关键词。
-    if (/音乐节|演唱会/.test(product.subCategory)) return false;
-    return product.category === "音乐会" || isClassicalish(product.name);
-  });
+  const classicalProducts = products.filter(isPolytClassicalConcert);
   await writeFile(
     resolve(snapshotDir, `${source.id}.list.json`),
     JSON.stringify(classicalProducts, null, 2),
@@ -1467,18 +1532,9 @@ async function scrapePolyTheatre(
   const events: ConcertEvent[] = [];
   for (const product of classicalProducts) {
     await new Promise((resolveDelay) => setTimeout(resolveDelay, 300));
-    let detail: Record<string, any> | null = null;
-    let showsRaw: Record<string, any> | null = null;
-    try {
-      detail = (await fetchPolytJson(source, `/good/project/detail/${product.productId}`)).data ?? null;
-      await new Promise((resolveDelay) => setTimeout(resolveDelay, 200));
-      showsRaw = await fetchPolytJson(source, `/good/shows/${product.productId}`);
-    } catch (error) {
-      console.warn(
-        `[source] ${source.name}: 项目 ${product.productId} 请求失败，跳过：${error instanceof Error ? error.message : String(error)}`,
-      );
-      continue;
-    }
+    const detail = (await fetchPolytJson(source, `/good/project/detail/${product.productId}`)).data;
+    await new Promise((resolveDelay) => setTimeout(resolveDelay, 200));
+    const showsRaw = await fetchPolytJson(source, `/good/shows/${product.productId}`);
     await writeFile(resolve(snapshotDir, `${source.id}.${product.productId}.json`), JSON.stringify({ detail, shows: showsRaw?.data ?? null }, null, 2), "utf8");
 
     const program = detail ? extractPolytProgram(detail) : [];
@@ -1487,16 +1543,16 @@ async function scrapePolyTheatre(
     const detailUrl = `${source.url.replace(/\/$/, "")}/#/detail?productId=${product.productId}`;
 
     for (const show of shows) {
-      if (show.happenAt.getTime() <= Date.now()) continue;
+      const location = mapPolytLocation(product, show, source);
       const event = createSimpleEvent({
-        source,
+        source: { ...source, city: location.city },
         scrapedAt,
         sourceRecordId: show.showId,
         projectId: product.productId,
         title: product.name,
         start: show.happenAt,
-        venue: product.place || source.venue,
-        hall: show.venueName,
+        venue: location.venue,
+        hall: location.hall,
         priceTiers: show.priceTiers,
         description,
         program,
@@ -2708,7 +2764,7 @@ function stableId(input: string) {
   return `evt_${Math.abs(hash).toString(36)}`;
 }
 
-main().catch((error) => {
+if (require.main === module) main().catch((error) => {
   console.error(error);
   process.exit(1);
 });

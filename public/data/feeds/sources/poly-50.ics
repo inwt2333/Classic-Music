@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 北京保利剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_732acc5a276caf4b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:维也纳约翰施特劳斯管弦乐团2027北京新年音乐会
+LOCATION:北京保利剧院 保利剧院
+DESCRIPTION:维也纳约翰施特劳斯管弦乐团\n¥180 - ¥1280
+URL:https://blpw.polyt.cn/#/detail?productId=10090100
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 武汉临空港大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_f2b95d017c7104c8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270102T113000Z
+DTEND:20270102T133000Z
+SUMMARY:《新西伯利亚爱乐乐团新年音乐会》
+LOCATION:武汉临空港大剧院 临空港大剧院
+DESCRIPTION:新西伯利亚爱乐乐团\n¥80 - ¥480
+URL:https://whlkgdjy.polyt.cn/#/detail?productId=10175300
+END:VEVENT
+END:VCALENDAR

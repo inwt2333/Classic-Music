@@ -3,16 +3,187 @@ VERSION:2.0
 PRODID:-//Classic-Music//Concert Calendar//ZH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:古典音乐演出日历 · 上海东方艺术中心官网
+X-WR-CALNAME:古典音乐演出日历 · 上海爱乐乐团官网
 BEGIN:VEVENT
-UID:perf_4d6abef4805ad402@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260906T113000Z
-DTEND:20260906T133000Z
-SUMMARY:上海爱乐乐团2026-2027音乐季 开幕音乐会
-LOCATION:上海东方艺术中心 东方音乐厅
-DESCRIPTION:上海爱乐乐团\n指挥：张艺\n¥50 - ¥480\n德米特里·肖斯塔科维奇·交响合唱《阳光照耀着我们的祖国》，作品90（中
- 国首演）\n德米特里·肖斯塔科维奇·芭蕾组曲《螺栓》，作品27a\n德米特里·肖斯塔科维奇·清唱剧《森林之歌》，作品81
-URL:https://www.shoac.com.cn/#/detail?projectId=1287373359820890112
+UID:perf_22bf833fade45b17@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:上海爱乐乐团2027新年音乐会
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张艺\n￥50-￥522\n赫罗尼莫·吉梅内斯·间奏曲——选自歌剧阿隆索的婚礼\n乔治·格什温·F大调
+ 钢琴协奏曲\n米哈伊尔·格林卡·歌剧鲁斯兰与柳德米拉序曲\n杨帆·舞剧永不消逝的电波组曲（1.序曲 2.渔光曲 3.旗袍店）\n格奥尔基·斯维里多
+ 夫·圆舞曲——选自暴风雪
+URL:http://shphilharmonic.com/activity/6aa244d4dcb04307465774e7?no=1&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_22bf833fade45b17@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:上海爱乐乐团2027新年音乐会
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张艺\n￥50-￥522\n赫罗尼莫·吉梅内斯·间奏曲——选自歌剧阿隆索的婚礼\n乔治·格什温·F大调
+ 钢琴协奏曲\n米哈伊尔·格林卡·歌剧鲁斯兰与柳德米拉序曲\n杨帆·舞剧永不消逝的电波组曲（1.序曲 2.渔光曲 3.旗袍店）\n格奥尔基·斯维里多
+ 夫·圆舞曲——选自暴风雪
+URL:http://shphilharmonic.com/activity/6aa244d4dcb04307465774e7?no=1&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_edaee61f27b63d11@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:2027上海新春音乐会 歌剧《风流寡妇》(音乐会版)
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张亮\n￥50-￥480\n弗朗兹·雷哈尔·歌剧《风流寡妇》(音乐会版)
+URL:http://shphilharmonic.com/activity/6aa2484ddcb04307465774ed?no=2&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f31333a699542734@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270228T113000Z
+DTEND:20270228T133000Z
+SUMMARY:中外爱情神话
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：卞祖善\n￥50-￥480\n艾克托尔·柏辽兹·爱情场景——选自戏剧交响曲罗密欧与朱丽叶，作品17\n
+ 何占豪、陈钢·小提琴协奏曲梁山伯与祝英台\n彼得·伊里奇·柴科夫斯基·幻想序曲罗密欧与朱丽叶(1880最终版)\n谢尔盖·普罗科菲耶夫·罗密欧与朱
+ 丽叶第二组曲选段，作品64ter
+URL:http://shphilharmonic.com/activity/6aa24d6bdcb0430746577501?no=0&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a823595fc102cd02@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270312T113000Z
+DTEND:20270312T133000Z
+SUMMARY:从亚平宁到好莱坞
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n￥50-￥280\n约翰·威廉姆斯·奥林匹克号角与主题曲（改编：德梅特里奥·邦韦基奥）\n列昂卡瓦洛、邓察、
+ 卡普阿·激情意大利（改编：德梅特里奥·邦韦基奥）\n朱塞佩·威尔第·凯旋进行曲——选自歌剧阿依达（改编：加布里埃莱·德尔菲诺）\n埃尼奥·莫里康内
+ ·浪漫串烧——选自电影美国往事海上钢琴师天堂电影院（改编：德梅特里奥·邦韦基奥）\n约翰·威廉姆斯·电影音乐串烧（改编：加布里埃莱·德尔菲诺）
+URL:http://shphilharmonic.com/activity/6aa25445dcb043074657750d?no=1&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8d80ac2746045ae0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270319T113000Z
+DTEND:20270319T133000Z
+SUMMARY:探索俄罗斯
+LOCATION:上海东方艺术中心
+DESCRIPTION:回声节日合唱团\n指挥：张艺\n￥50-￥480\n谢尔盖·拉赫玛尼诺夫·G小调第四钢琴协奏曲，作品40\n亚历山大·尼古拉
+ 耶维奇·斯克里亚宾·宇宙——选自天启秘境(中国首演)
+URL:http://shphilharmonic.com/activity/6aa8e1fddcb043074657753a?no=2&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4d96cfb5c354d5ac@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270410T113000Z
+DTEND:20270410T133000Z
+SUMMARY:瓦尔加与上海爱乐乐团
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：吉尔伯特·瓦尔加\n￥50-￥480\n阿诺德·勋伯格·升华之夜，作品4\n约翰内斯·勃拉姆斯·D大调
+ 第二交响曲，作品73
+URL:http://shphilharmonic.com/activity/6aa8e56cdcb0430746577546?no=3&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b6b6e712b2e965b5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:布鲁克纳《第七交响曲》
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张亮\n￥50-￥380\n安东·布鲁克纳·E大调第七交响曲，作品107
+URL:http://shphilharmonic.com/activity/6aa8e782dcb0430746577552?no=0&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_555a753d4625c4ed@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270514T113000Z
+DTEND:20270514T133000Z
+SUMMARY:中外音乐对话
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张艺\n￥50-￥480\n保罗·杜卡·魔法师的弟子\n奥利维尔·梅西安·四重协奏曲\n陈其钢·钢琴协
+ 奏曲二黄\n陈其钢·失乐园
+URL:http://shphilharmonic.com/activity/6aa8eafddcb043074657755e?no=1&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9b93879020401b6f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270528T113000Z
+DTEND:20270528T133000Z
+SUMMARY:张国勇与上海爱乐乐团
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张国勇\n￥50-￥480\n约翰内斯·勃拉姆斯·学院节日序曲，作品80\n约翰内斯·勃拉姆斯·A小调
+ 小提琴与大提琴双协奏曲，作品102\n约翰内斯·勃拉姆斯·F大调第三交响曲，作品90
+URL:http://shphilharmonic.com/activity/6aa8eee7dcb043074657756a?no=2&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9d741e6ff5968c83@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270612T113000Z
+DTEND:20270612T133000Z
+SUMMARY:苏丹特与上海爱乐乐团
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：休伯特·苏丹特\n￥50-￥480\n沃尔夫冈·阿玛迪乌斯·莫扎特·歌剧费加罗的婚礼序曲，作品492\
+ n沃尔夫冈·阿玛迪乌斯·莫扎特·A大调第二十三钢琴协奏曲，作品488\n安东·布鲁克纳·降E大调第四交响曲“浪漫”，作品104（1878/80版）
+URL:http://shphilharmonic.com/activity/6aa8f462dcb0430746577577?no=3&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e7903ee2051d0060@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270626T113000Z
+DTEND:20270626T133000Z
+SUMMARY:爱与命运
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张艺\n￥50-￥480\n路德维希·凡·贝多芬·D大调小提琴协奏曲，作品61\n路德维希·凡·贝多芬
+ ·C小调第五交响曲，作品67
+URL:http://shphilharmonic.com/activity/6aa8f6aadcb0430746577585?no=0&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_308bbff99bbe7041@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270703T113000Z
+DTEND:20270703T133000Z
+SUMMARY:弦上的地理志
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：周杰\n￥50-￥280\n陈其钢·走西口\n爱德华·格里格·霍尔堡组曲，作品40\n德米特里·肖斯塔
+ 科维奇·C小调室内交响曲，作品110a（改编：鲁道夫·巴塞尔）
+URL:http://shphilharmonic.com/activity/6aa8f9e1dcb0430746577591?no=1&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4cd202ff6555a935@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270709T113000Z
+DTEND:20270709T133000Z
+SUMMARY:行星组曲
+LOCATION:上海东方艺术中心
+DESCRIPTION:华东师范大学音乐学院华韵合唱团\n指挥：张亮\n￥50-￥480\n古斯塔夫·霍尔斯特·圣保罗组曲，作品29之二\n古斯塔夫
+ ·霍尔斯特·行星组曲，作品32
+URL:http://shphilharmonic.com/activity/6aa8fe6adcb043074657759d?no=2&out=t
+ rue
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e03ed7e83c9c660a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270724T113000Z
+DTEND:20270724T133000Z
+SUMMARY:上海爱乐乐团2026-2027音乐季闭幕音乐会
+LOCATION:上海东方艺术中心
+DESCRIPTION:上海爱乐乐团\n指挥：张艺\n￥50-￥480\n马克斯·布鲁赫·G小调第一小提琴协奏曲，作品26\n安东·布鲁克纳·D小调
+ 第九交响曲，作品109
+URL:http://shphilharmonic.com/activity/6aa902b9dcb04307465775ab?no=3&out=t
+ rue
 END:VEVENT
 END:VCALENDAR

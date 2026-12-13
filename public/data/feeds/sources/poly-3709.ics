@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 天津茱莉亚学院（保利票务）
+BEGIN:VEVENT
+UID:perf_e5b1af798bf34892@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:天津茱莉亚管弦乐团音乐会
+LOCATION:天津茱莉亚学院 音乐厅
+DESCRIPTION:天津茱莉亚管弦乐团\n¥80 - ¥180\n火鸟 组曲（1919版）\nⅡ. 谐谑曲·活泼的快板-第一三重奏-第二三重奏
+URL:https://tianjinjuilliard.polyt.cn/#/detail?productId=10172400
+END:VEVENT
+END:VCALENDAR

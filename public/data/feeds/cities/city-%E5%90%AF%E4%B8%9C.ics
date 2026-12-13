@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 启东
+BEGIN:VEVENT
+UID:perf_70d76f0ac1f7a821@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T113000Z
+DTEND:20261225T133000Z
+SUMMARY:《迷你古典—乐享即兴木管五重奏》
+LOCATION:启东保利大剧院 大剧场
+DESCRIPTION:¥50 - ¥150
+URL:https://qdpolytheatre.polyt.cn/#/detail?productId=10125900
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0591529787aeb23a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:《汉堡新爱乐交响乐团新年音乐会》
+LOCATION:启东保利大剧院 大剧场
+DESCRIPTION:汉堡新爱乐交响乐团\n¥11.1 - ¥580
+URL:https://qdpolytheatre.polyt.cn/#/detail?productId=10126500
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a81d4bf14743e4b3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270130T110000Z
+DTEND:20270130T130000Z
+SUMMARY:“听启东的声音”合唱展演音乐会暨启东保利新世纪合唱团新年公益音乐会（虚拟场次）
+LOCATION:启东保利大剧院 大剧场
+DESCRIPTION:合唱展演音乐会暨启东保利新世纪合唱团
+URL:https://qdpolytheatre.polyt.cn/#/detail?productId=10218700
+END:VEVENT
+END:VCALENDAR

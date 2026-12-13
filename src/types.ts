@@ -120,6 +120,7 @@ export type ConcertEventSummary = {
   programPreview: Array<Pick<ProgramItem, "workId" | "knowledgeWorkId" | "composer" | "title" | "alternateTitles" | "opus" | "credits">>;
   searchText: string;
   sourceCount: number;
+  sourceIds?: string[];
 };
 
 export type EntityRecord = {
@@ -189,6 +190,7 @@ export type ConcertDataset = {
 export type ConcertIndexDataset = Omit<ConcertDataset, "events"> & {
   schemaVersion: 2;
   events: ConcertEventSummary[];
+  latestChanges?: Record<string, Pick<DatasetChange, "detectedAt" | "type">>;
 };
 
 export type ManualReviewDecision = {

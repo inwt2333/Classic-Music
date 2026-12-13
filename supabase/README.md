@@ -3,8 +3,9 @@
 The browser only uses `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
 Never expose a secret or service-role key through a `VITE_` variable.
 
-The static SPA uses email/password authentication. Email confirmation is
-disabled so registration creates a session immediately.
+The static SPA uses email/password authentication. With email confirmation
+enabled, signup prompts the user to confirm their address and offers a resend.
+With confirmation disabled, signup creates a session immediately.
 Password recovery still sends a reset link and uses Supabase's implicit browser
 flow so the JavaScript client can consume and persist the returned session on a
 static GitHub Pages site.
@@ -15,10 +16,16 @@ Open the Supabase SQL Editor and run these files in order:
 
 1. `migrations/202608100001_user_identity.sql`
 2. `migrations/202608100002_personal_events.sql`
+3. `migrations/202608270001_remote_review_queue.sql`
+4. `migrations/202612110001_current_account.sql`
 
-Both migrations are idempotent and can be run again when policies or triggers
+The migrations are idempotent and can be run again when policies or triggers
 are updated. The second migration depends on the shared `set_updated_at`
 function created by the first migration.
+
+The final migration exposes the signed-in user's name and role in one RLS-scoped
+request through `current_account()`. Older databases use the two table reads
+until this migration is applied.
 
 The migration creates:
 
@@ -50,11 +57,9 @@ The check confirms that email Auth is enabled, all identity and personal-data
 tables exist, anonymous reads are denied or return no rows, anonymous inserts
 fail, and the administrator RPC cannot be called anonymously.
 
-In **Authentication > Providers > Email**, keep email/password sign-up enabled
-and turn **Confirm email** off. Users choose a display name during
-registration and receive a session immediately. Daily sign-in uses email and
-password without sending an email. Password recovery still requires a custom
-SMTP provider before delivery to ordinary external addresses is reliable.
+Enable email/password signup in **Authentication > Providers > Email**.
+Choose **Confirm email** according to the project's signup policy. Configure
+SMTP for confirmation and recovery emails sent to external addresses.
 
 ## Promote the first administrator
 

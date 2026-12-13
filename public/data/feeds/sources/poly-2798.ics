@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 昆山当代昆剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_fa82bccf6f4b7999@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T111500Z
+DTEND:20270109T131500Z
+SUMMARY:“昆山有戏”—“蔓语轻扬”解馥蔓扬琴独奏音乐会
+LOCATION:昆山梁辰鱼昆曲剧场 梁辰鱼昆曲剧场
+DESCRIPTION:¥88 - ¥108
+URL:https://ksddkjy.polyt.cn/#/detail?productId=10211900
+END:VEVENT
+END:VCALENDAR

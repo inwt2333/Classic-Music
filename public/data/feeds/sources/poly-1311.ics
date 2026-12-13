@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 南京保利大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_2457711db64bd124@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:（非自营）且听天命《黑神话:悟空》全球音乐会
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥180 - ¥880
+URL:https://njbldjy.polyt.cn/#/detail?productId=9909400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f59b614bc4b84205@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:（非自营）南京市文旅消费政府补贴剧目·2026 马克西姆“边界II”古典跨界钢琴演奏会·南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥266 - ¥955
+URL:https://njbldjy.polyt.cn/#/detail?productId=9681600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3f41e260b7f80467@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:（非自营）南京市文旅消费政府补贴剧目·2026 马克西姆“边界II”古典跨界钢琴演奏会·南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥266 - ¥955
+URL:https://njbldjy.polyt.cn/#/detail?productId=9681600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_52646c9d2d656cb1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:文润建邺·艺美生活·2026·保利周末音乐会·《古典圆桌派pro音乐会》
+LOCATION:南京保利大剧院 金色音乐厅
+DESCRIPTION:¥180 - ¥380
+URL:https://njbldjy.polyt.cn/#/detail?productId=10107400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7f8c3303da30e001@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:维也纳皇家爱乐乐团新年音乐会
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:维也纳皇家爱乐乐团\n¥144 - ¥880
+URL:https://njbldjy.polyt.cn/#/detail?productId=9781800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c598e36b5e42653f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:2027保利新年音乐会·维也纳春之声交响乐团新年音乐会——南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:保利新年音乐会·维也纳春之声交响乐团\n¥180 - ¥680
+URL:https://njbldjy.polyt.cn/#/detail?productId=9689000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_97d38a212d3fa110@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270209T113000Z
+DTEND:20270209T133000Z
+SUMMARY:文润建邺·艺美生活·2027·保利周末音乐会·迎新春·盼芳菲新春音乐会
+LOCATION:南京保利大剧院 金色音乐厅
+DESCRIPTION:¥180 - ¥380\n4.致敬中国艺术歌曲·5.花之圆舞曲 （柴可夫斯基作曲）
+URL:https://njbldjy.polyt.cn/#/detail?productId=10184600
+END:VEVENT
+END:VCALENDAR

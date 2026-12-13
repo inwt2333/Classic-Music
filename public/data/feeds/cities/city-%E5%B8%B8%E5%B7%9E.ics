@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 常州
+BEGIN:VEVENT
+UID:perf_2dc84c6a099b39ef@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:【租场代售】2026 马克西姆“边界II”古典跨界钢琴演奏会·常州站
+LOCATION:常州大剧院 大剧场
+DESCRIPTION:¥180 - ¥880
+URL:https://czpoly.polyt.cn/#/detail?productId=9982000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2f17dc7868cb2c64@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:《白俄罗斯国家大剧院交响乐团2027新年音乐会》—常州站
+LOCATION:常州大剧院 大剧场
+DESCRIPTION:白俄罗斯国家大剧院交响乐团\n¥80 - ¥580\n第二圆舞曲（选自·第二爵士组曲 ） 【俄】肖斯塔科维奇
+URL:https://czpoly.polyt.cn/#/detail?productId=10136200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_18920c253781319a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:【租场代售】维也纳皇家爱乐乐团新年音乐会—常州站
+LOCATION:常州大剧院 大剧场
+DESCRIPTION:维也纳皇家爱乐乐团\n¥80 - ¥880
+URL:https://czpoly.polyt.cn/#/detail?productId=9787800
+END:VEVENT
+END:VCALENDAR

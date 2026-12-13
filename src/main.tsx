@@ -3,6 +3,7 @@ import {
   memo,
   Suspense,
   useDeferredValue,
+  useCallback,
   useEffect,
   useMemo,
   useRef,
@@ -27,7 +28,7 @@ import {
   MapPin,
   MoreHorizontal,
   Music,
-  Piano,
+  Link as LinkIcon,
   Search,
   SlidersHorizontal,
   Star,
@@ -39,17 +40,10 @@ import {
 import EventDetail from "./components/EventDetail";
 import BrandLogo from "./components/BrandLogo";
 import AccountControl from "./components/AccountControl";
-import ComposerPage from "./knowledge/components/ComposerPage";
-import KnowledgeLibraryPage from "./knowledge/components/KnowledgeLibraryPage";
-import WorkPage from "./knowledge/components/WorkPage";
 import NotificationCenter from "./components/NotificationCenter";
-import PersonalWorkspace from "./components/PersonalWorkspace";
 import SavedFilterMenu from "./components/SavedFilterMenu";
-import ChangesWorkspace from "./components/ChangesWorkspace";
-import ReviewWorkspace from "./components/ReviewWorkspace";
 import ReviewAccessGate from "./components/ReviewAccessGate";
-import SourcesWorkspace from "./components/SourcesWorkspace";
-import UpdatesWorkspace from "./components/UpdatesWorkspace";
+import UpdateBanner from "./components/UpdateBanner";
 import { AuthProvider, useAuth } from "./auth/AuthProvider";
 import {
   loadChanges,
@@ -90,6 +84,7 @@ import {
 import { usePersonalEvents } from "./use-personal-events";
 import { useUserPreferences } from "./use-user-preferences";
 import "./styles.css";
+import "./browse.css";
 import type {
   ConcertEvent,
   ConcertEventSummary,
@@ -108,6 +103,14 @@ import {
   normalizeVenueName,
 } from "./utils";
 
+const ComposerPage = lazy(() => import("./knowledge/components/ComposerPage"));
+const KnowledgeLibraryPage = lazy(() => import("./knowledge/components/KnowledgeLibraryPage"));
+const WorkPage = lazy(() => import("./knowledge/components/WorkPage"));
+const PersonalWorkspace = lazy(() => import("./components/PersonalWorkspace"));
+const ChangesWorkspace = lazy(() => import("./components/ChangesWorkspace"));
+const ReviewWorkspace = lazy(() => import("./components/ReviewWorkspace"));
+const SourcesWorkspace = lazy(() => import("./components/SourcesWorkspace"));
+const UpdatesWorkspace = lazy(() => import("./components/UpdatesWorkspace"));
 const CalendarView = lazy(() => import("./components/CalendarView"));
 
 declare global {
@@ -134,25 +137,19 @@ const coverSlides = [
     src: `${import.meta.env.BASE_URL}images/concert-orchestra.webp`,
     smallSrc: `${import.meta.env.BASE_URL}images/concert-orchestra-small.webp`,
     position: "center 46%",
-    eyebrow: "全国古典乐演出日历",
-    title: "今夜，去听一场音乐会",
-    caption: "从乐团、场馆与曲目出发，发现下一次现场聆听。",
+    label: "管弦乐现场",
   },
   {
     src: `${import.meta.env.BASE_URL}images/concert-violin.webp`,
     smallSrc: `${import.meta.env.BASE_URL}images/concert-violin-small.webp`,
     position: "center 58%",
-    eyebrow: "独奏与室内乐",
-    title: "靠近舞台，也靠近音乐",
-    caption: "按日期梳理演出，让值得期待的现场不再错过。",
+    label: "弦乐现场",
   },
   {
     src: `${import.meta.env.BASE_URL}images/concert-piano-hall.webp`,
     smallSrc: `${import.meta.env.BASE_URL}images/concert-piano-hall-small.webp`,
     position: "center 55%",
-    eyebrow: "音乐厅现场",
-    title: "在城市里，留一段时间给音乐",
-    caption: "查看曲目、音乐家与场馆信息，再决定今晚去哪里。",
+    label: "音乐厅现场",
   },
 ] as const;
 
@@ -168,20 +165,28 @@ function App() {
   const [city, setCity] = useState(() => {
     const fromUrl = initialParams.get("city");
     if (fromUrl) return fromUrl;
+    if (initialParams.has("event") || initialParams.has("source") || initialParams.has("venuePage") || initialParams.has("entity")) return "全部城市";
     try {
       return window.localStorage.getItem("classic-music.city") ?? "全部城市";
     } catch {
       return "全部城市";
     }
   });
-  useEffect(() => {
+  const chooseCity = (value: string) => {
+    setCity(value);
+    setVenue("全部场馆");
+    setActiveVenue("");
+    const localEvents = dataset.events.filter((event) => value === "全部城市" || event.city === value);
+    if (!localEvents.some((event) => event.sourceIds?.includes(sourceId))) setSourceId("");
+    if (!localEvents.some((event) => normalizeEnsembleLabel(event.ensemble) === ensemble)) setEnsemble("全部乐团");
     try {
-      if (city === "全部城市") window.localStorage.removeItem("classic-music.city");
-      else window.localStorage.setItem("classic-music.city", city);
+      if (value === "全部城市") window.localStorage.removeItem("classic-music.city");
+      else window.localStorage.setItem("classic-music.city", value);
     } catch {
-      // 隐私模式下 localStorage 不可用，忽略即可。
+      // The current selection still works when storage is disabled.
     }
-  }, [city]);
+  };
+  const [sourceId, setSourceId] = useState(initialParams.get("source") ?? "");
   const [venue, setVenue] = useState(initialParams.get("venue") ?? "全部场馆");
   const [ensemble, setEnsemble] = useState(initialParams.get("ensemble") ?? "全部乐团");
   const [genre, setGenre] = useState(initialParams.get("genre") ?? "全部类型");
@@ -196,6 +201,8 @@ function App() {
   const [selectedId, setSelectedId] = useState(initialParams.get("event") ?? "");
   const [selectedDetail, setSelectedDetail] = useState<ConcertEvent | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
+  const [detailError, setDetailError] = useState("");
+  const [detailAttempt, setDetailAttempt] = useState(0);
   const [detailOpen, setDetailOpen] = useState(Boolean(initialParams.get("event")));
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [visibleCount, setVisibleCount] = useState(pageSize);
@@ -222,8 +229,6 @@ function App() {
   const [composerError, setComposerError] = useState("");
   const [calendarMonth, setCalendarMonth] = useState(() => new Date());
   const [coverIndex, setCoverIndex] = useState(0);
-  const [loadedCoverIndexes, setLoadedCoverIndexes] = useState(() => new Set([0]));
-  const [coverPaused, setCoverPaused] = useState(false);
   const personalEventStore = usePersonalEvents(auth.user?.id);
   const personalEvents = personalEventStore.events;
   const resolvedPersonalEvents = useMemo(() => {
@@ -272,45 +277,8 @@ function App() {
   useEffect(() => {
     const userId = auth.user?.id;
     setNotificationOpen(false);
-    if (!userId) setPersonalFilter("all");
-  }, [auth.user?.id]);
-
-  useEffect(() => {
-    if (coverPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-    const timer = window.setInterval(
-      () => setCoverIndex((current) => (current + 1) % coverSlides.length),
-      7000,
-    );
-    return () => window.clearInterval(timer);
-  }, [coverPaused]);
-
-  useEffect(() => {
-    const nextIndex = (coverIndex + 1) % coverSlides.length;
-    if (loadedCoverIndexes.has(nextIndex)) return;
-
-    let image: HTMLImageElement | null = null;
-    const timer = window.setTimeout(() => {
-      image = new Image();
-      image.srcset = `${coverSlides[nextIndex].smallSrc} 960w, ${coverSlides[nextIndex].src} 2000w`;
-      image.sizes = "100vw";
-      image.onload = () => {
-        setLoadedCoverIndexes((current) => {
-          if (current.has(nextIndex)) return current;
-          const next = new Set(current);
-          next.add(nextIndex);
-          return next;
-        });
-      };
-      image.src = coverSlides[nextIndex].src;
-    }, 1800);
-
-    return () => {
-      window.clearTimeout(timer);
-      if (image) image.onload = null;
-    };
-  }, [coverIndex, loadedCoverIndexes]);
+    if (!auth.loading && !userId) setPersonalFilter("all");
+  }, [auth.loading, auth.user?.id]);
 
   useEffect(() => {
     if (!filterModalActive) return;
@@ -364,47 +332,19 @@ function App() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key !== "Escape") return;
       if (filterModalActive) setFiltersOpen(false);
-      else if (detailModalActive) closeDetail();
+      else if (detailOpen && !document.querySelector(".modal-layer, .ocr-evidence-lightbox")) closeDetail();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [detailModalActive, filterModalActive]);
+  }, [detailOpen, filterModalActive]);
 
   useEffect(() => {
     let cancelled = false;
-    let supplementalTimer = 0;
-
-    const loadSupplementalData = async () => {
-      const loadEntityData = () => loadEntities()
-        .then((data) => {
-          if (!cancelled) setEntities(data);
-        })
-        .catch(() => {
-          if (!cancelled) setEntities(emptyEntities);
-        });
-      const loadChangeData = () => loadChanges()
-        .then((data) => {
-          if (!cancelled) setChanges(data);
-        })
-        .catch(() => {
-          if (!cancelled) setChanges(null);
-        });
-
-      if (activeEntityId) {
-        await loadEntityData();
-        await loadChangeData();
-      } else {
-        await loadChangeData();
-        await loadEntityData();
-      }
-    };
-
     loadEventIndex()
       .then((data) => {
         if (cancelled) return;
         setDataset(data);
         setCalendarMonth(getInitialCalendarMonth(data.events));
-        supplementalTimer = window.setTimeout(() => void loadSupplementalData(), 200);
       })
       .catch((error) => {
         if (!cancelled) setLoadState("演出数据暂时无法载入");
@@ -415,9 +355,20 @@ function App() {
 
     return () => {
       cancelled = true;
-      window.clearTimeout(supplementalTimer);
     };
   }, []);
+
+  const needsEntities = Boolean(activeEntityId || selectedId);
+  useEffect(() => {
+    if (needsEntities) loadEntities().then(setEntities).catch(() => undefined);
+  }, [needsEntities]);
+
+  useEffect(() => {
+    // Older index files do not contain the small change summaries.
+    if (!dataset.generatedAt || (dataset.latestChanges && !auth.user)) return;
+    const timer = window.setTimeout(() => loadChanges().then(setChanges).catch(() => undefined), 350);
+    return () => window.clearTimeout(timer);
+  }, [auth.user, dataset.generatedAt, dataset.latestChanges]);
 
   useEffect(() => {
     const restoreFromUrl = () => {
@@ -425,6 +376,7 @@ function App() {
       setQuery(params.get("q") ?? "");
       setDatePreset((params.get("date") as DatePreset) || "all");
       setCity(params.get("city") ?? "全部城市");
+      setSourceId(params.get("source") ?? "");
       setVenue(params.get("venue") ?? "全部场馆");
       setEnsemble(params.get("ensemble") ?? "全部乐团");
       setGenre(params.get("genre") ?? "全部类型");
@@ -466,8 +418,11 @@ function App() {
   );
 
   useEffect(() => {
+    setDetailError("");
+    if (detailPanelRef.current) detailPanelRef.current.scrollTop = 0;
     if (!selectedSummary) {
       setSelectedDetail(null);
+      setDetailLoading(false);
       return;
     }
     if (detailIsModal && !detailOpen) {
@@ -481,7 +436,10 @@ function App() {
         if (!cancelled) setSelectedDetail(event);
       })
       .catch(() => {
-        if (!cancelled) setSelectedDetail(null);
+        if (!cancelled) {
+          setSelectedDetail(null);
+          setDetailError("演出详情暂时无法加载");
+        }
       })
       .finally(() => {
         if (!cancelled) setDetailLoading(false);
@@ -489,7 +447,7 @@ function App() {
     return () => {
       cancelled = true;
     };
-  }, [detailIsModal, detailOpen, selectedSummary]);
+  }, [detailAttempt, detailIsModal, detailOpen, selectedSummary]);
 
   useEffect(() => {
     if (!activeWorkId) {
@@ -559,19 +517,44 @@ function App() {
     };
   }, [activeComposerId, activeWorkId, knowledgeIndex, knowledgeLibraryOpen, selectedDetail]);
 
-  const cities = useMemo(
-    () => ["全部城市", ...Array.from(new Set(dataset.events.map((event) => event.city))).sort()],
-    [dataset.events],
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const refresh = () => setNow(Date.now());
+    const timer = window.setInterval(refresh, 60_000);
+    window.addEventListener("focus", refresh);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("focus", refresh);
+    };
+  }, []);
+  const upcoming = useMemo(
+    () => dataset.events.filter((event) => Date.parse(event.startTime) >= now),
+    [dataset.events, now],
   );
-  const venues = useMemo(
-    () => [
-      "全部场馆",
-      ...Array.from(
-        new Set(dataset.events.filter((event) => city === "全部城市" || event.city === city).map((event) => normalizeVenueName(event.venue))),
-      ).sort(),
-    ],
-    [city, dataset.events],
+  const cityEvents = useMemo(
+    () => city === "全部城市" ? upcoming : upcoming.filter((event) => event.city === city),
+    [upcoming, city],
   );
+  const localSources = useMemo(() => {
+    const ids = new Set(cityEvents.flatMap((event) => event.sourceIds ?? []));
+    return dataset.sources.filter((source) => ids.has(source.id) || source.id === sourceId)
+      .sort((a, b) => a.name.localeCompare(b.name, "zh-CN"));
+  }, [cityEvents, dataset.sources, sourceId]);
+  const cities = useMemo(() => {
+    const names = new Set(upcoming.map((event) => event.city));
+    if (city !== "全部城市") names.add(city);
+    return ["全部城市", ...[...names].sort((a, b) => a.localeCompare(b, "zh-CN"))];
+  }, [upcoming, city]);
+  const venues = useMemo(() => {
+    const names = new Set(cityEvents.map((event) => normalizeVenueName(event.venue)));
+    if (venue !== "全部场馆") names.add(venue);
+    return ["全部场馆", ...[...names].sort((a, b) => a.localeCompare(b, "zh-CN"))];
+  }, [cityEvents, venue]);
+  const localEnsembles = useMemo(() => {
+    const names = new Set(cityEvents.map((event) => normalizeEnsembleLabel(event.ensemble)).filter(Boolean) as string[]);
+    if (ensemble !== "全部乐团") names.add(ensemble);
+    return ["全部乐团", ...[...names].sort((a, b) => a.localeCompare(b, "zh-CN"))];
+  }, [cityEvents, ensemble]);
   const ensembles = useMemo(
     () => [
       "全部乐团",
@@ -609,15 +592,12 @@ function App() {
     () => activeEntity ? new Set(activeEntity.eventIds) : null,
     [activeEntity],
   );
-  const expandedQueries = useMemo(() => expandSearchQuery(query), [query]);
+  const expandedQueries = useMemo(() => expandSearchQuery(deferredQuery), [deferredQuery]);
 
   const filteredEvents = useMemo(() => {
-    const now = Date.now();
-    return dataset.events.filter((event) => {
-      const eventTime = new Date(event.startTime).getTime();
-      if (eventTime < now) return false;
+    return cityEvents.filter((event) => {
       if (!dateMatchesPreset(event.startTime, datePreset)) return false;
-      if (city !== "全部城市" && event.city !== city) return false;
+      if (sourceId && !event.sourceIds?.includes(sourceId)) return false;
       if (venue !== "全部场馆" && normalizeVenueName(event.venue) !== venue) return false;
       if (ensemble !== "全部乐团" && normalizeEnsembleLabel(event.ensemble) !== ensemble) return false;
       if (genre !== "全部类型" && !event.genres.includes(genre)) return false;
@@ -625,13 +605,12 @@ function App() {
       if (personalFilter !== "all" && resolvedPersonalEvents[event.id] !== personalFilter) return false;
       if (activeEntityEvents && !activeEntityEvents.has(event.id)) return false;
       if (activeVenue && normalizeVenueName(event.venue) !== activeVenue) return false;
-      return !deferredQuery || matchesExpandedSearch(event.searchText, expandedQueries);
+      return !deferredQuery || matchesExpandedSearch(`${event.city} ${event.searchText}`, expandedQueries);
     });
   }, [
     activeEntityEvents,
     activeVenue,
-    city,
-    dataset.events,
+    cityEvents,
     datePreset,
     deferredQuery,
     ensemble,
@@ -639,12 +618,15 @@ function App() {
     hasProgram,
     personalEvents,
     resolvedPersonalEvents,
+    sourceId,
     personalFilter,
     venue,
     expandedQueries,
   ]);
 
-  const changesByEvent = useMemo(() => latestChangesByEvent(changes), [changes]);
+  const changesByEvent = useMemo(() => dataset.latestChanges
+    ? new Map(Object.entries(dataset.latestChanges))
+    : latestChangesByEvent(changes), [dataset.latestChanges, changes]);
   const relatedEvents = useMemo(() => {
     if (!selectedDetail) return [];
     const workIds = new Set(selectedDetail.program.map((item) => item.knowledgeWorkId).filter(Boolean) as string[]);
@@ -698,18 +680,15 @@ function App() {
   }, [auth.user, notificationHistory, notifications, updateNotificationHistory]);
   useEffect(() => {
     setVisibleCount(pageSize);
-  }, [activeEntityId, activeVenue, city, datePreset, deferredQuery, ensemble, genre, hasProgram, personalFilter, sortMode, venue]);
+  }, [activeEntityId, activeVenue, city, datePreset, deferredQuery, ensemble, genre, hasProgram, personalFilter, sortMode, sourceId, venue]);
 
   useEffect(() => {
-    if (!detailOpen || !selectedId || !filteredEvents.length) return;
-    if (!filteredEvents.some((event) => event.id === selectedId)) setSelectedId(filteredEvents[0].id);
-  }, [detailOpen, filteredEvents, selectedId]);
-
-  useEffect(() => {
+    if (auth.loading && (window.location.hash || initialParams.has("code"))) return;
     const params = new URLSearchParams();
     if (query) params.set("q", query);
     if (datePreset !== "all") params.set("date", datePreset);
     if (city !== "全部城市") params.set("city", city);
+    if (sourceId) params.set("source", sourceId);
     if (venue !== "全部场馆") params.set("venue", venue);
     if (ensemble !== "全部乐团") params.set("ensemble", ensemble);
     if (genre !== "全部类型") params.set("genre", genre);
@@ -728,7 +707,7 @@ function App() {
     }
     if (activeComposerId) params.set("composer", activeComposerId);
     window.history.replaceState(null, "", `${window.location.pathname}${params.size ? `?${params}` : ""}`);
-  }, [activeComposerId, activeEntityId, activeVenue, activeWorkId, city, datePreset, detailOpen, ensemble, genre, hasProgram, knowledgeCollectionKey, knowledgeLibraryOpen, knowledgeLibraryView, personalFilter, query, selectedId, sortMode, venue, viewMode]);
+  }, [auth.loading, initialParams, activeComposerId, activeEntityId, activeVenue, activeWorkId, city, datePreset, detailOpen, ensemble, genre, hasProgram, knowledgeCollectionKey, knowledgeLibraryOpen, knowledgeLibraryView, personalFilter, query, selectedId, sortMode, sourceId, venue, viewMode]);
 
   const entitiesByKey = useMemo(() => {
     const map = new Map<string, EntityRecord>();
@@ -752,19 +731,22 @@ function App() {
     [knowledgeIndex],
   );
 
-  const activeFilterCount = [
-    datePreset !== "all",
-    city !== "全部城市",
-    venue !== "全部场馆",
-    ensemble !== "全部乐团",
-    genre !== "全部类型",
-    hasProgram,
-    personalFilter !== "all",
-  ].filter(Boolean).length;
+  const appliedFilters = [
+    { label: dataset.sources.find((item) => item.id === sourceId)?.name || sourceId, clear: () => setSourceId("") },
+    { label: venue === "全部场馆" ? "" : venue, clear: () => setVenue("全部场馆") },
+    { label: ensemble === "全部乐团" ? "" : ensemble, clear: () => setEnsemble("全部乐团") },
+    { label: genre === "全部类型" ? "" : genre, clear: () => setGenre("全部类型") },
+    { label: hasProgram ? "有节目单" : "", clear: () => setHasProgram(false) },
+  ].filter((filter) => filter.label);
+
+  const hasFilters = appliedFilters.length > 0 || datePreset !== "all" || city !== "全部城市" ||
+    personalFilter !== "all" || Boolean(activeEntityId || activeVenue || query);
 
   const resetFilters = () => {
+    setSourceId("");
+    setQuery("");
     setDatePreset("all");
-    setCity("全部城市");
+    chooseCity("全部城市");
     setVenue("全部场馆");
     setEnsemble("全部乐团");
     setGenre("全部类型");
@@ -786,8 +768,12 @@ function App() {
   };
 
   const copySelectedEvent = async (event: ConcertEvent) => {
-    await navigator.clipboard.writeText(copyEventText(event));
-    setCopyState("已复制演出信息");
+    try {
+      await navigator.clipboard.writeText(copyEventText(event));
+      setCopyState("已复制演出信息");
+    } catch {
+      setCopyState("无法访问剪贴板，请在浏览器中允许复制。");
+    }
     window.setTimeout(() => setCopyState(""), 1800);
   };
 
@@ -831,16 +817,18 @@ function App() {
 
   const saveCurrentFilter = () => {
     if (!requireAccount("登录后才能保存和管理筛选方案。")) return;
-    const state: SavedFilterState = { query, datePreset, city, venue, ensemble, genre, hasProgram, sortMode };
-    updateSavedFilters((current) => saveFilter(current, state, buildSavedFilterName(state)));
+    const state: SavedFilterState = { sourceId: sourceId || undefined, query, datePreset, city, venue, ensemble, genre, hasProgram, sortMode };
+    updateSavedFilters((current) => saveFilter(current, state, buildSavedFilterName(state, dataset.sources.find((source) => source.id === sourceId)?.name)));
     setCopyState("筛选方案已保存");
     window.setTimeout(() => setCopyState(""), 1800);
   };
 
   const applySavedFilter = (filter: SavedFilter) => {
+    setPersonalFilter("all");
     setQuery(filter.query);
     setDatePreset(filter.datePreset);
     setCity(filter.city);
+    setSourceId(filter.sourceId ?? "");
     setVenue(filter.venue);
     setEnsemble(filter.ensemble);
     setGenre(filter.genre);
@@ -853,7 +841,7 @@ function App() {
   const shareSelectedEvent = async (event: ConcertEvent) => {
     try {
       const { createEventShareCard } = await import("./share-card");
-      const eventUrl = new URL(import.meta.env.BASE_URL, window.location.origin);
+      const eventUrl = new URL(import.meta.env.BASE_URL, window.location.href);
       eventUrl.searchParams.set("event", event.id);
       const blob = await createEventShareCard(event, eventUrl.toString());
       const filename = `${event.dateLabel.replace("/", "")}-${event.title.slice(0, 24)}.png`;
@@ -886,13 +874,13 @@ function App() {
     }
   };
 
-  const selectEvent = (event: ConcertEventSummary) => {
+  const selectEvent = useCallback((event: ConcertEventSummary) => {
     detailReturnWorkIdRef.current = "";
     detailTriggerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     pushHistoryValue("event", event.id);
     setSelectedId(event.id);
     setDetailOpen(true);
-  };
+  }, []);
 
   const exploreWork = (workId: string) => {
     workTriggerRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
@@ -1050,6 +1038,7 @@ function App() {
   const closeDetail = () => {
     const returnWorkId = detailReturnWorkIdRef.current;
     if (!returnWorkId) {
+      setSelectedId("");
       setDetailOpen(false);
       return;
     }
@@ -1117,7 +1106,7 @@ function App() {
       <header className="app-header" data-app-background>
         <div className="brand-block">
           <BrandLogo />
-          <div><strong>古典乐演出日历</strong><span>全国演出 · 持续更新</span></div>
+          <a className="brand-home" href={import.meta.env.BASE_URL}><strong>古典乐演出日历</strong></a>
         </div>
         <div className="header-status">
           <button className="header-link" type="button" onClick={openKnowledgeLibrary} title="作品库" aria-label="作品库">
@@ -1152,15 +1141,6 @@ function App() {
               <a href="?updates=1"><History size={15} />更新日志</a>
             </nav>
           </details>
-          <span>
-            <Check size={14} />
-            {dataset.generatedAt
-              ? `数据更新时间：${formatDatasetTimestamp(dataset.generatedAt)}`
-              : loadState}
-          </span>
-          <small>
-            {dataset.events.length} 场 · {dataset.sources.length} 个来源
-          </small>
         </div>
       </header>
 
@@ -1212,46 +1192,19 @@ function App() {
         />
       ) : (
         <>
-      <section
-        className="cover-banner"
-        data-app-background
-        aria-label="古典音乐现场图片轮播"
-        aria-roledescription="轮播"
-        onMouseEnter={() => setCoverPaused(true)}
-        onMouseLeave={() => setCoverPaused(false)}
-        onFocusCapture={() => setCoverPaused(true)}
-        onBlurCapture={() => setCoverPaused(false)}
-      >
-        <div className="cover-images" aria-hidden="true">
-          {coverSlides.map((slide, index) => loadedCoverIndexes.has(index) || index === coverIndex ? (
-            <img
-              key={slide.src}
-              className={index === coverIndex ? "active" : ""}
-              src={slide.src}
-              srcSet={`${slide.smallSrc} 960w, ${slide.src} 2000w`}
-              sizes="100vw"
-              style={{ objectPosition: slide.position }}
-              alt=""
-              loading={index === coverIndex ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : "low"}
-              decoding="async"
-            />
-          ) : null)}
+      <section className="season-cover" aria-label="音乐会日历" data-app-background>
+        <div className="season-copy">
+          <span className="season-date">{new Intl.DateTimeFormat("zh-CN", { year: "numeric", month: "long", timeZone: "Asia/Shanghai" }).format(new Date(now))}</span>
+          <h1>{city === "全部城市" ? "音乐会日历" : `${city}音乐会`}</h1>
+          <p>{dataset.generatedAt
+            ? <>{cities.length - 1} 座城市<span> / </span>{dataset.sources.length} 个演出来源</>
+            : loadState}</p>
+          {dataset.generatedAt && <small>数据更新于 <time dateTime={dataset.generatedAt}>{formatDatasetTimestamp(dataset.generatedAt)}</time></small>}
         </div>
-        <div className="cover-shade" aria-hidden="true" />
-        <div className="cover-musical-motif" aria-hidden="true">
-          <span className="motif-ring motif-ring-outer" />
-          <span className="motif-ring motif-ring-middle" />
-          <span className="motif-ring motif-ring-inner" />
-          <span className="motif-staff" />
-          <Piano className="motif-instrument" size={44} strokeWidth={1.25} />
-          <span className="motif-note">♪</span>
-        </div>
-        <div className="cover-copy">
-          <span>{coverSlides[coverIndex].eyebrow}</span>
-          <strong>{coverSlides[coverIndex].title}</strong>
-          <small>{coverSlides[coverIndex].caption}</small>
-        </div>
+        <div className="season-photo" aria-label="古典音乐现场图集">
+          <img src={coverSlides[coverIndex].src} srcSet={`${coverSlides[coverIndex].smallSrc} 960w, ${coverSlides[coverIndex].src} 2000w`}
+            sizes="100vw" style={{ objectPosition: coverSlides[coverIndex].position }}
+            alt={coverSlides[coverIndex].label} fetchPriority="high" />
         <div className="cover-controls">
           <button
             type="button"
@@ -1283,28 +1236,57 @@ function App() {
             <ChevronRight size={18} />
           </button>
         </div>
+        </div>
       </section>
 
       <section className="command-bar" data-app-background>
+        <label className="city-picker">
+          <MapPin size={17} />
+          <select aria-label="城市" value={city} onChange={(event) => chooseCity(event.target.value)}>
+            {cities.map((name) => <option key={name}>{name}</option>)}
+          </select>
+        </label>
         <label className="global-search">
           <Search size={19} />
-          <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索曲目、作曲家、音乐家、乐团或场馆" />
+          <input type="search" aria-label="搜索演出" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={filterIsModal ? "搜索演出" : "搜索作品、音乐家、场馆"} />
           {query ? <button onClick={() => setQuery("")} aria-label="清空搜索"><X size={16} /></button> : null}
         </label>
         <button ref={filterButtonRef} className="mobile-filter-button" onClick={() => setFiltersOpen(true)}>
-          <Filter size={17} />筛选{activeFilterCount ? ` ${activeFilterCount}` : ""}
+          <Filter size={17} />筛选{appliedFilters.length ? ` ${appliedFilters.length}` : ""}
         </button>
       </section>
 
       <nav className="view-bar" aria-label="浏览方式" data-app-background>
-        <div className="view-tabs" role="tablist">
-          <button className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")}>
+        <div className="view-tabs" role="group" aria-label="显示方式">
+          <button aria-pressed={viewMode === "list"} className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")}>
             <ListIcon size={16} />列表
           </button>
-          <button className={viewMode === "calendar" ? "active" : ""} onClick={() => setViewMode("calendar")}>
+          <button aria-pressed={viewMode === "calendar"} className={viewMode === "calendar" ? "active" : ""} onClick={() => {
+            if (viewMode !== "calendar") setCalendarMonth(getInitialCalendarMonth(filteredEvents));
+            setViewMode("calendar");
+          }}>
             <CalendarDays size={16} />日历
           </button>
         </div>
+          <FilterGroup label="日期">
+            <div className="date-presets">
+              {([
+                ["all", "全部日期"],
+                ["week", "本周"],
+                ["weekend", "本周末"],
+                ["month", "本月"],
+              ] as Array<[DatePreset, string]>).map(([value, label]) => (
+                <button
+                  key={value}
+                  aria-pressed={datePreset === value}
+                  className={datePreset === value ? "active" : ""}
+                  onClick={() => setDatePreset(datePreset === value && value !== "all" ? "all" : value)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </FilterGroup>
         <div className="view-summary">
           <label className="sort-control">
             <span>排序</span>
@@ -1315,17 +1297,25 @@ function App() {
               <option value="program">节目单完整度</option>
             </select>
           </label>
-          <span>{filteredEvents.length} 场匹配</span>
+          <span role="status">{dataset.generatedAt ? `${filteredEvents.length} 场` : "加载中"}</span>
         </div>
       </nav>
 
+      {appliedFilters.length > 0 && <div className="chosen-filters" aria-label="已选条件" data-app-background>
+        {appliedFilters.map(({ label, clear }, index) => (
+          <button key={index} type="button" aria-label={`移除${label}`} onClick={clear}>{label}<X size={14} /></button>
+        ))}
+        <button type="button" onClick={resetFilters}>清除全部</button>
+      </div>}
+
       <section className="quick-actions" data-app-background aria-label="快捷操作">
         <button type="button" onClick={downloadFilteredIcs} disabled={!filteredEvents.length}>
-          <Download size={15} />导出当前结果
+          <Download size={15} />{filterIsModal ? "导出日历" : "导出当前结果"}
         </button>
         <button
           type="button"
           className={personalFilter === "interested" ? "active" : ""}
+          aria-pressed={personalFilter === "interested"}
           onClick={() => {
             if (requireAccount("登录后才能查看想去的演出。")) setPersonalFilter(personalFilter === "interested" ? "all" : "interested");
           }}
@@ -1335,12 +1325,30 @@ function App() {
         <button
           type="button"
           className={personalFilter === "attended" ? "active" : ""}
+          aria-pressed={personalFilter === "attended"}
           onClick={() => {
             if (requireAccount("登录后才能查看已购的演出。")) setPersonalFilter(personalFilter === "attended" ? "all" : "attended");
           }}
         >
           <Check size={15} />已购 {Object.values(personalEvents).filter((status) => status === "attended").length}
         </button>
+        <button type="button" onClick={async () => {
+          const link = new URL(window.location.href);
+          link.search = "";
+          link.hash = "";
+          const current = new URLSearchParams(window.location.search);
+          for (const key of ["q", "date", "city", "venue", "ensemble", "genre", "program", "sort", "view", "entity", "venuePage", "source"]) {
+            const value = current.get(key);
+            if (value) link.searchParams.set(key, value);
+          }
+          try {
+            await navigator.clipboard.writeText(link.toString());
+            setCopyState("已复制当前筛选链接");
+          } catch {
+            setCopyState("请从浏览器地址栏复制链接。");
+          }
+          window.setTimeout(() => setCopyState(""), 2200);
+        }}><LinkIcon size={15} />分享筛选</button>
         <SavedFilterMenu
           filters={savedFilters}
           authenticated={Boolean(auth.user)}
@@ -1349,7 +1357,7 @@ function App() {
           onRemove={(id) => updateSavedFilters((current) => removeSavedFilter(current, id))}
           onRequireLogin={() => auth.requestSignIn("登录后才能保存和管理筛选方案。")}
         />
-        {copyState ? <span role="status">{copyState}</span> : null}
+
         {personalEventStore.syncError || userPreferencesSyncError ? <span role="alert">{personalEventStore.syncError || userPreferencesSyncError}</span> : null}
       </section>
 
@@ -1391,7 +1399,7 @@ function App() {
         </section>
       ) : null}
 
-      <section className={`workspace ${viewMode === "calendar" ? "calendar-mode" : ""}`}>
+      <section className={`workspace ${detailOpen ? "" : "browse-only"} ${viewMode === "calendar" ? "calendar-mode" : ""}`}>
         <aside
           ref={filterPanelRef}
           className={`control-panel ${filtersOpen ? "open" : ""}`}
@@ -1404,32 +1412,14 @@ function App() {
             <span><SlidersHorizontal size={17} />筛选</span>
             <button ref={filterCloseRef} className="filter-close" onClick={() => setFiltersOpen(false)} aria-label="关闭筛选"><X size={19} /></button>
           </header>
-
-          <FilterGroup label="日期">
-            <div className="date-presets">
-              {([
-                ["all", "全部未来"],
-                ["week", "本周"],
-                ["weekend", "周末"],
-                ["month", "本月"],
-              ] as Array<[DatePreset, string]>).map(([value, label]) => (
-                <button
-                  key={value}
-                  className={datePreset === value ? "active" : ""}
-                  onClick={() => setDatePreset(datePreset === value && value !== "all" ? "all" : value)}
-                >
-                  {label}
-                </button>
-              ))}
-            </div>
-          </FilterGroup>
-
-          <SelectFilter label="城市" value={city} options={cities} onChange={(value) => {
-            setCity(value);
-            setVenue("全部场馆");
-          }} />
+          <label className="filter-group"><span>数据来源</span>
+            <select value={sourceId} onChange={(event) => setSourceId(event.target.value)}>
+              <option value="">全部来源</option>
+              {localSources.map((source) => <option key={source.id} value={source.id}>{source.name}</option>)}
+            </select>
+          </label>
           <SelectFilter label="场馆" value={venue} options={venues} onChange={setVenue} />
-          <SelectFilter label="乐团" value={ensemble} options={ensembles} onChange={setEnsemble} />
+          <SelectFilter label="乐团" value={ensemble} options={localEnsembles} onChange={setEnsemble} />
           <SelectFilter label="类型" value={genre} options={genreOptions} onChange={setGenre} />
 
           <label className="check-filter">
@@ -1437,8 +1427,11 @@ function App() {
             <span><Check size={14} />只看有节目单</span>
           </label>
 
-          <button className="reset-button" onClick={resetFilters} disabled={!activeFilterCount && !activeEntity}>
+          <button className="reset-button" onClick={resetFilters} disabled={!hasFilters}>
             清除筛选
+          </button>
+          <button type="button" className="show-results" onClick={() => setFiltersOpen(false)}>
+            查看 {filteredEvents.length} 场演出
           </button>
         </aside>
 
@@ -1480,7 +1473,7 @@ function App() {
             )}
           </section>
         ) : (
-          <section data-app-background>
+          <section className="calendar-column" data-app-background>
             {!dataset.generatedAt && loadState === "正在加载演出" ? (
               <div className="empty-results loading-state" aria-live="polite">
                 <LoaderCircle className="spin" size={28} /><h2>正在加载演出</h2><p>请稍候。</p>
@@ -1493,7 +1486,9 @@ function App() {
             ) :
             <Suspense fallback={<section className="calendar-panel loading">正在加载日历</section>}>
               <CalendarView
+                key={JSON.stringify([query, city, datePreset, sourceId, venue, ensemble, genre, hasProgram, personalFilter, activeEntityId, activeVenue])}
                 events={displayedEvents}
+                onReset={resetFilters}
                 selectedId={selectedId}
                 month={calendarMonth}
                 onMonthChange={setCalendarMonth}
@@ -1506,6 +1501,8 @@ function App() {
         <EventDetail
           event={selectedDetail}
           loading={detailLoading}
+          error={detailError || (detailOpen && dataset.generatedAt && !selectedSummary ? "该场演出已不在当前日历中" : "")}
+          onRetry={detailError ? () => setDetailAttempt((attempt) => attempt + 1) : undefined}
           open={detailOpen}
           modal={detailModalActive}
           entitiesByKey={entitiesByKey}
@@ -1533,6 +1530,7 @@ function App() {
         </>
       )}
 
+      {copyState && <div className="browse-toast" role="status">{copyState}</div>}
       {auth.user ? (
         <NotificationCenter
           open={notificationOpen}
@@ -1600,7 +1598,7 @@ const EventListRow = memo(function EventListRow({
             <ChevronRight size={18} />
           </div>
           <div className="event-meta">
-            <span><MapPin size={14} />{formatEventVenue(event)}</span>
+            <span><MapPin size={14} />{event.city} · {formatEventVenue(event)}</span>
             {event.price ? <span><Ticket size={14} />{event.price}</span> : null}
             {mainPerson ? <span><UserRound size={14} />{mainPerson}</span> : null}
           </div>
@@ -1694,4 +1692,4 @@ function AppRouter() {
   return <App />;
 }
 
-appRoot.render(<AuthProvider><AppRouter /></AuthProvider>);
+appRoot.render(<AuthProvider><UpdateBanner /><Suspense fallback={<main className="page-loading" role="status">正在加载页面…</main>}><AppRouter /></Suspense></AuthProvider>);

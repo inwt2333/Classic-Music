@@ -137,7 +137,7 @@ ${items}
 
 export function buildFeedIndex(dataset: ConcertDataset) {
   const cities = [...new Set(dataset.events.map((event) => event.city))];
-  const sourceIndex = new Map<string, string>();
+  const sourceIndex = new Map(dataset.sources.map((source) => [source.id, source.name]));
   for (const event of dataset.events) {
     for (const source of event.sources ?? []) {
       if (!sourceIndex.has(source.sourceId)) sourceIndex.set(source.sourceId, source.sourceName);

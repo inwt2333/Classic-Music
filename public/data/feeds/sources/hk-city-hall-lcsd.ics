@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 香港大会堂（康文署）
+BEGIN:VEVENT
+UID:perf_b2cf164a8c75847f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T053000Z
+DTEND:20261227T073000Z
+SUMMARY:2026 鋼琴奇妙音樂會
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$160
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18956
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_90767a8311a83f95@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T113000Z
+DTEND:20270122T133000Z
+SUMMARY:66|125 — 玩到返屋企二重奏音樂會
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$250
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19146
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_955573adca665589@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:草田合唱團68周年音樂會
+LOCATION:香港大会堂 剧院
+DESCRIPTION:HK$180
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19058
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6d1c0f023230f065@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T113000Z
+DTEND:20270122T133000Z
+SUMMARY:飛躍新星：蔡珂宜小提琴獨奏會 鋼琴，朱利安·昆汀
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$880\, HK$680\, HK$380\, HK$280
+URL:https://www.pphk.org/zh-hant/event/chloe-chua/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_46ca3139352a5c8f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b30772a16f760fd3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6c21dbc4de61c820@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T063000Z
+DTEND:20261213T083000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_100959488db8f732@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270111T120000Z
+DTEND:20270111T140000Z
+SUMMARY:楊習禮鋼琴演奏會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$350\, HK$260\, HK$180
+URL:https://www.rhapsoarts.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_39782ff4eb9fb2d6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Stanley Wong 鋼琴演奏會：虛構的擁抱 — 遺憾五線譜 x 潛意識解構下的命運藍圖
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$580\, HK$320
+URL:https://www.monafestival.com/calendar/signatureswhk
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_44a57ccdd55e8c03@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270308T121500Z
+DTEND:20270308T141500Z
+SUMMARY:第五十五屆香港藝術節：史蒂芬・伊瑟利斯大提琴獨奏會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$880\, HK$760\, HK$640\, HK$500\, HK$380
+URL:https://www.hk.artsfestival.org/tc/programme/Steven-Isserlis-Cello-Rec
+ ital
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2d4d0da85995f216@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T120000Z
+DTEND:20270220T140000Z
+SUMMARY:第五十五屆香港藝術節：傑登・伊積—祖高的鋼琴前奏曲
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$300\, HK$220\, HK$140
+URL:https://www.hk.artsfestival.org/tc/programme/Jaeden-Izik-Dzurko-Piano-
+ Recital
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c5ef64ffe78c6f68@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270228T070000Z
+DTEND:20270228T090000Z
+SUMMARY:第五十五屆香港藝術節：曾韻 X 韋子健——圓號與鋼琴的童話歷險記
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$320\, HK$260\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Horn-and-Piano-Fairytale-
+ Adventure
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_647e4ba34496de9e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270227T120000Z
+DTEND:20270227T140000Z
+SUMMARY:第五十五屆香港藝術節：曾韻 X 韋子健——圓號及鋼琴音樂會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$320\, HK$260\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Yun-Zeng-and-Zijian-Wei-H
+ orn-and-Piano-Recital
+END:VEVENT
+END:VCALENDAR

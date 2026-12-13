@@ -37,7 +37,7 @@ async function fetchJsonWithRetry<T>(path: string) {
   let lastError: unknown;
   for (let attempt = 0; attempt < 2; attempt += 1) {
     try {
-      const response = await fetch(dataUrl(path));
+      const response = await fetch(dataUrl(path), { cache: "no-cache" });
       if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
       return await response.json() as T;
     } catch (error) {
@@ -102,4 +102,24 @@ export async function loadKnowledgeComposer(id: string) {
   const composer = await fetchJson<PublishedKnowledgeComposer>(`knowledge/composers/${id}.json`);
   knowledgeComposerCache.set(id, composer);
   return composer;
+}
+
+export type SourceStats = {
+  generatedAt: string;
+  events: { total: number; byCity: Record<string, number>; byQuality: Record<string, number> };
+  sources: Array<Omit<ConcertIndexDataset["sources"][number], "url"> & { url?: string; upcomingCount?: number }>;
+  knowledge: { publishedWorks: number; publishedComposers: number };
+};
+
+export type FeedIndex = {
+  cities: Record<string, string>;
+  sources: Record<string, { name: string; path: string }>;
+};
+
+export function loadSourceStats() {
+  return fetchJson<SourceStats>("stats.json");
+}
+
+export function loadFeedIndex() {
+  return fetchJson<FeedIndex>("feeds/index.json");
 }

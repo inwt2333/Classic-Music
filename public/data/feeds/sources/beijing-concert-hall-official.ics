@@ -5,122 +5,113 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:古典音乐演出日历 · 北京音乐厅官网
 BEGIN:VEVENT
-UID:perf_18f69f5dd8b787c3@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260904T113000Z
-DTEND:20260904T133000Z
-SUMMARY:克里斯蒂安·布莱克肖钢琴独奏音乐会
+UID:perf_2785be71fad46e46@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:“不朽之爱”陈美安与中国交响乐团音乐会“Immortal Love”Mei-Ann Chen and the China Natio
+ nal Symphony Orchestra Concert
 LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥499\n莫扎特·b小调柔板，K.540\n舒曼·交响练习曲，作品13（含遗作练习曲）\n舒伯特·第21号降B
- 大调钢琴奏鸣曲，D.960
+DESCRIPTION:中国交响乐团\n指挥：陈美安\n¥80 - ¥380\n瓦格纳·前奏曲与“爱之死”选自歌剧《特里斯坦与伊索尔德》\n柴科夫斯
+ 基·《罗密欧与朱丽叶》幻想序曲\n里姆斯基-科萨科夫·《天方夜谭》
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238155004&eventId=268194099
+ =241529012&eventId=293559100
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_94cc295c37d93531@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260905T113000Z
-DTEND:20260905T133000Z
-SUMMARY:乐见古典一一琥珀四重奏与陈萨专场音乐会
+UID:perf_bd411c0c82eab626@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:乐见古典·盛原演绎勃拉姆斯晚期钢琴作品独奏音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥499\n柴可夫斯基·如歌的行板，D大调第一弦乐四重奏第二乐章，作品11号\n施尼特凯·第三弦乐四重奏\n肖斯
- 塔科维奇·G小调钢琴五重奏，作品57号
+DESCRIPTION:¥99 - ¥499\n勃拉姆斯·：\n勃拉姆斯·7 Fantasias\, Op. 116\n勃拉姆斯·3 Interme
+ zzi\, Op. 117\n勃拉姆斯·6 首小品，作品 118 号\n勃拉姆斯·6 Pieces\, Op. 118
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238821019&eventId=276786150
+ =240317065&eventId=287387570
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_b36e7c32fc3eb9ea@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260912T023000Z
-DTEND:20260912T043000Z
-SUMMARY:“和鸣”—中国交响乐团室内乐音乐会
+UID:perf_935bdc11b2448328@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:中国交响乐团2026/27音乐季 中国交响乐团2027新年音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:中国交响乐团\n¥69 - ¥299\n格里格·霍尔堡组曲选段\n柴可夫斯基·C大调弦乐小夜曲\n聂耳曲 杨帆改编·金蛇狂舞
- \n何占豪、陈钢·黄凯然改编梁祝选段\n约翰・庞德・奥德威曲 杨帆改编·送别
+DESCRIPTION:中国交响乐团\n¥280 - ¥880\n亨德尔·《皇家焰火音乐》序曲\n韦伯·《邀舞》\n圣-桑·《引子与回旋随想曲》\n
+ 小约翰·施特劳斯·《安娜波尔卡》\n小约翰·施特劳斯·《闲聊波尔卡》
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238886091&eventId=277833794
+ =241567017&eventId=292556369
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_41e12e1b2e0df554@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260913T113000Z
-DTEND:20260913T133000Z
-SUMMARY:打开音乐之门·百年之澜一一民国女子音乐肖像
+UID:perf_cf61ea2b88c99618@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:“音乐嘉年华”·《拉德斯基进行时》北京音乐厅新年音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥399\n阳关三叠\n梅花三弄\n任光·渔光曲\n刘天华·烛影摇红\n黄自·花非花
+DESCRIPTION:¥180 - ¥2027\n李焕之·春节序曲\n肖斯塔科维奇·金色年华圆舞曲\n小约翰·施特劳斯·春之声圆舞曲\n柴可夫斯基
+ ·胡桃夹子组曲\n疯狂莫扎特（莫扎特主题改编） 改编·勒鲁瓦‑安德森
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238837025&eventId=276830090
+ =240870038&eventId=290868340
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_3c7ad3c4a68395be@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260918T113000Z
-DTEND:20260918T133000Z
-SUMMARY:乐见古典一一克里斯托夫·巴拉蒂小提琴独奏音乐会
+UID:perf_eb3ed83de4558996@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T155900Z
+SUMMARY:“音乐嘉年华”·迎钟声·《凯旋之夜》北京音乐厅新年音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥299\n巴赫·E大调第三号帕蒂塔，BWV1006\n巴赫·G大调第一号奏鸣曲，BWV1001\n巴赫·A小调
- 第二号奏鸣曲，BWV1003\n巴赫·D小调第二号帕蒂塔，BWV\,1004
+DESCRIPTION:¥180 - ¥2027\n小约翰·施特劳斯·蝙蝠序曲\n肖斯塔科维奇·金色年华圆舞曲\n柴可夫斯基·花之圆舞曲\n弗朗茨·
+ 冯·苏佩·诗人与农夫序曲\n小约翰·施特劳斯·春之声圆舞曲
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238823022&eventId=276787210
+ =240947001&eventId=290841445
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_492990f5a332c57b@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260919T113000Z
-DTEND:20260919T133000Z
-SUMMARY:2026年国家艺术院团演出演播季 中国交响乐团2026/27音乐季《长征组歌》中国交响乐团交响音乐会
+UID:perf_c9529294394e6948@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:音乐嘉年华·维也纳美泉宫交响乐团2027新年音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:年国家艺术院团演出演播季 中国交响乐团\n¥80 - ¥380\n吕其明·交响序曲《红旗颂》\n田丰·《渔家傲·反第一次大“
- 围剿”》\n田丰·《忆秦娥·娄山关》\n田丰·《清平乐·六盘山》\n沈亚威·《七律·人民解放军占领南京》
+DESCRIPTION:音乐嘉年华·维也纳美泉宫交响乐团\n¥280 - ¥2027\n祖国进行曲小约翰·施特劳斯·/ 约瑟夫·施特劳斯\n春之声圆
+ 舞曲，作品410小约翰·施特劳斯\n快活波尔卡，作品319小约翰·施特劳斯\n红心皇后法兰西波尔卡，作品445 小约翰·施特劳斯\n闲聊波尔卡，作
+ 品214 小约翰·施特劳斯
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =239094014&eventId=280311102
+ =240317015&eventId=286913351
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_11f7384fa620d09c@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261001T113000Z
-DTEND:20261001T133000Z
-SUMMARY:音乐嘉年华·万里山河同心曲 爱乐男声合唱团 十·一 献礼大型主题合唱音乐会
+UID:perf_b8c3ac3519305ff0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270102T113000Z
+DTEND:20270102T133000Z
+SUMMARY:音乐嘉年华·维也纳美泉宫交响乐团2027新年音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:音乐嘉年华·万里山河同心曲 爱乐男声合唱团\n¥99 - ¥599\n刘帜·我的祖国\n李劫夫·我们走在大路上\n羊鸣·我爱
- 祖国的蓝天\n施光南·在希望的田野上\n铁源、徐锡宜·十五的月亮
+DESCRIPTION:音乐嘉年华·维也纳美泉宫交响乐团\n¥280 - ¥2027\n莫扎特·剧院经理，K.486 序曲 沃尔夫冈·阿玛多伊斯·莫
+ 扎特\n莫扎特·降E大调第39号交响曲，K.543 沃尔夫冈·阿玛多伊斯·莫扎特\nIII. 小步舞曲·小快板 - 三声中部\nIV. 终曲·快板
+ \n贝多芬·F大调第二号小提琴与管弦乐浪漫曲，作品50 路德维希·凡·贝多芬
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238930038&eventId=277808569
+ =242035004&eventId=295207004
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_04a28eed4f7644ec@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261003T113000Z
-DTEND:20261003T133000Z
-SUMMARY:音乐嘉年华“江山如此多娇”红色经典交响音乐会
+UID:perf_0a67aaa7b1f4e4ab@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270111T113000Z
+DTEND:20270111T133000Z
+SUMMARY:“打开音乐之门”·⟪魔笛响起时⟫本音青少年歌剧2027新年GALA
 LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥499\n吕其明·红旗颂\n茉莉花\n茅源、刘铁山·瑶族舞曲\n沂蒙山民歌主题狂想曲\n梨花颂(选自京剧《大唐
- 贵妃》)
+DESCRIPTION:¥120
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238814024&eventId=276779196
+ =242194021&eventId=295745108
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_3f7ff4d4a3b8d820@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261016T113000Z
-DTEND:20261016T133000Z
-SUMMARY:中国交响乐团2026/27音乐季 纪念肖斯塔科维奇诞辰120周年“老张的老肖”交响音乐会
+UID:perf_02bf97bf5e702fa1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:“乐见古典”巴黎回响:诗意与锋芒一一迈克尔·巴伦博伊姆小提琴奏鸣曲音乐会
 LOCATION:北京音乐厅
-DESCRIPTION:中国交响乐团\n¥80 - ¥380\n王西麟·《火把节》\n柴科夫斯基·降b小调第一钢琴协奏曲\,作品23号\n肖斯塔科维
- 奇·b小调第六交响曲\,作品54号
+DESCRIPTION:¥99 - ¥499\n莫里斯·拉威尔·A小调第一小提琴奏鸣曲（遗作）\n加布里埃尔·福雷·A大调第一小提琴奏鸣曲，作品13
+ \n克劳德·德彪西·G小调小提琴奏鸣曲，L. 140\n莫里斯·拉威尔·G大调第二小提琴奏鸣曲
 URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =239913006&eventId=283642193
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_b9a02dbcb2aa12ab@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261025T113000Z
-DTEND:20261025T133000Z
-SUMMARY:乐见古典·孤弦之歌——无伴奏小提琴的独白与狂想：黄滨小提琴独奏音乐会
-LOCATION:北京音乐厅
-DESCRIPTION:¥99 - ¥399\n巴赫·E大调第三无伴奏小提琴组曲，BWV1006\n伊萨伊·A小调第二无伴奏小提琴奏鸣曲，Op.27
- No.2\n帕格尼尼·“磨坊女”主题变奏曲\n恩斯特·“夏日最后的玫瑰”变奏曲\n恩斯特·“魔王”大随想曲，Op.26
-URL:https://www.bjconcerthall.cn/bjyyt/ycgp/ycgpxq.shtml?type=pc&projectId
- =238593004&eventId=274162006
+ =242022004&eventId=295179030
 END:VEVENT
 END:VCALENDAR

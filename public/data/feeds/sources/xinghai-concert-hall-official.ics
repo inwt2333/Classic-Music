@@ -5,69 +5,308 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:古典音乐演出日历 · 星海音乐厅官网
 BEGIN:VEVENT
-UID:perf_49b8f1b97f0326f5@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260829T113000Z
-DTEND:20260829T133000Z
-SUMMARY:星弧之路·启程 广州星弧合唱团 5 周年音乐会
+UID:perf_35ffd14103f6abfb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T120000Z
+DTEND:20261211T150000Z
+SUMMARY:黑白键上的舞蹈——扬·利谢茨基钢琴独奏音乐会
 LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:星弧之路·启程 广州星弧合唱团\n指挥：鲍泽云\n¥80 - ¥480\n凭着爱\n那些年\n女神\n我们都是这样长大的\n
- 梨花又开放
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5063
+DESCRIPTION:¥80 - ¥480\n舒伯特·16首德国舞曲， 作品D. 783\n巴托克·罗马尼亚民间舞蹈， 作品Sz. 56\n肖邦·
+ 降E大调华丽辉煌圆舞曲， 作品Op. 18\n皮亚佐拉·自由探戈\n肖邦·降A大调波罗乃兹舞曲， 作品Op. 53
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22017
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_0b57d92f465e0f67@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260920T060000Z
-DTEND:20260920T080000Z
-SUMMARY:2026管风琴艺术季 午后音乐会（1）音乐之声
+UID:perf_d00410b6c6f89472@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T120000Z
+DTEND:20261212T150000Z
+SUMMARY:“心中的日月”国风合唱音乐会
 LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:¥1 - ¥60\n莫扎特·F 小调幻想曲，K.608\nJ. S. 巴赫·G弦上的咏叹调（陈进谦 改编）\n罗杰斯·音乐之
- 声组曲（陈进谦 改编）\n肖邦·降 E 大调夜曲，Op.9 No.2（陈进谦 改编）\n巴特·霍华德·带我飞向月球（陈进谦 改编）
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5076
+DESCRIPTION:指挥：常清\n¥100 - ¥580\n光亮 词：苏轼、苟璘 曲：钱雷\n庐州月 词曲：许嵩\n越人歌 词：佚名 曲：刘青\
+ n青玉案·元夕 词：辛弃疾 曲：李砚\n知否知否 词：李清照、张靖怡 曲：刘炫豆
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21989
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_dc705d65397fbb29@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260924T120000Z
-DTEND:20260924T140000Z
-SUMMARY:钢琴名家系列 浪漫王者 基里尔·格斯坦钢琴独奏会
-LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:¥80 - ¥480\n李斯特·弗朗茨·李斯特\n彼得拉克十四行诗三首，S.158\n但丁幻想奏鸣曲，选自钢琴组曲·旅行岁月
- II，S. 161，No. 7\n匈牙利快速进行曲，S. 233\nE大调第二波罗乃兹舞曲，选自·两首波罗乃兹舞曲，S. 223
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5064
+UID:perf_0a4c35a2181f1fba@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261216T120000Z
+DTEND:20261216T150000Z
+SUMMARY:粤奏乐青春（4）非琴不是筝·初闻满座惊——王尊毅阮咸独奏音乐会
+LOCATION:星海音乐厅 室内乐演奏厅
+DESCRIPTION:¥99\n酒狂 / 出水莲 / 天高云淡 / 北方民族生活素描·赛马 -内蒙古、驯鹿 -鄂温克、渔歌 -赫哲族、冬猎 -鄂伦
+ 春 / 百万雄师过大江
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22047
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_910d0007c4ac5b4a@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261021T120000Z
-DTEND:20261021T140000Z
-SUMMARY:汉努·林图 × 蔡珂宜 新加坡交响乐团 2026 广州音乐会
+UID:perf_7f089cab1a448d9f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T120000Z
+DTEND:20261218T140000Z
+SUMMARY:黄屹×蒂博戴 法式璀璨浪漫夜
 LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:蔡珂宜 新加坡交响乐团\n指挥：汉努·林图 Hannu Lintu\n¥180 - ¥680\n王辰威·姐妹岛\n门德尔松·
- E小调小提琴协奏曲，作品64\n马勒·D大调第一交响曲 “巨人”
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5051
+DESCRIPTION:指挥：黄屹\n¥80 - ¥380\n拉威尔·悼念公主的帕凡舞曲\n圣-桑·F大调第五钢琴协奏曲，作品103\n柏辽兹·幻想
+ 交响曲，作品14
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21943
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_ede1233175efb435@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261106T120000Z
-DTEND:20261106T140000Z
-SUMMARY:畅响湾区 大师神韵——香港中乐团经典国风音乐会
+UID:perf_ac1712f6b8a04b80@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T060000Z
+DTEND:20261220T090000Z
+SUMMARY:午后音乐会（3）爱的回响
 LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:香港中乐团\n指挥：阎惠昌\n¥180 - ¥680\n赵季平曲·民族管弦乐国风\n贾达群曲·随想曲·梨园竹调，选自大型民族
- 器乐协奏套曲梨园\n王立平曲，黄学杨、李垂谊编曲·王立平之红楼梦大提琴随想曲\n阎惠昌曲·民族管弦乐线狂
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5061
+DESCRIPTION:¥60\n亨德尔·帕萨卡利亚，HWV 432\n巴赫·D小调协奏曲，BWV 596\n李斯特·爱之梦（第三首）\n柴科夫斯基
+ ·睡美人圆舞曲\n巴赫·你若同在，BWV 508
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21959
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_b4511f5351415e40@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261113T120000Z
-DTEND:20261113T140000Z
-SUMMARY:年度音乐大赏 巴洛克瑰宝 法比奥·比昂迪 × 欧洲嘉兰古乐团《四季》
+UID:perf_6643fdd9892b89c6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T120000Z
+DTEND:20261224T140000Z
+SUMMARY:余隆的柴科夫斯基协奏曲之夜
 LOCATION:星海音乐厅 交响乐演奏大厅
-DESCRIPTION:欧洲嘉兰古乐团\n¥80 - ¥580\n阿尔坎杰罗·科雷利·D大调第四大协奏曲，作品6之4\n弗朗切斯科·杰米尼亚尼·D小
- 调大协奏曲，作品5之12“福利亚舞曲”\n彼得罗·洛卡泰利·六首剧场序奏，作品4之1、4\n安东尼奥·维瓦尔第·四季
-URL:https://www.concerthall.com.cn/events/neweventdetail.php?id=5074
+DESCRIPTION:指挥：余隆\n¥80 - ¥680\n柴科夫斯基·D大调小提琴协奏曲，作品35\n柴科夫斯基·G大调第二钢琴协奏曲，作品44
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21936
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0aa4a67d3de93796@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T120000Z
+DTEND:20261226T150000Z
+SUMMARY:维也纳圆舞曲乐团2027新年音乐会
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:维也纳圆舞曲乐团\n指挥：陈雷 Lui Chan\n¥180 - ¥580\n罗伯特・施托尔茨·维也纳的祝福进行曲\n弗兰茨
+ ・莱哈尔·轻歌剧“卢森堡伯爵”二重唱\n小约翰・施特劳斯·爱之歌圆舞曲\n爱德华・施特劳斯·火车开路快速波尔卡\n莫扎特·让我们携手同行 选自歌剧
+ “唐.乔万尼” 二重唱
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21972
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8264b6f7e99c0a54@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T120000Z
+DTEND:20261229T150000Z
+SUMMARY:尼古拉•阿列克谢耶夫与圣彼得堡爱乐乐团2027新年音乐会
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:阿列克谢耶夫与圣彼得堡爱乐乐团\n指挥：尼古拉·阿列克谢耶夫 Nikolay Alexeev\n¥280 - ¥1280\n
+ 施特劳斯·轻歌剧蝙蝠序曲\n克莱斯勒·爱之忧伤\n博泰西尼·为小提琴与低音提琴而作的大二重奏协奏曲\n古尔达·爵士风格的为大提琴和管乐团而作的协奏
+ 曲第五乐章\n谢德林·阿尔贝尼兹的探戈
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22090
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0435f53e4cfaed42@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T120000Z
+DTEND:20261230T150000Z
+SUMMARY:鎏音新章・中外交响名曲 2027 新年音乐会
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：刘宇\n¥180 - ¥680\n春节序曲 李焕之\n茉莉花 中国民歌\n春之声圆舞曲 小约翰·施特劳斯\n花好月圆 
+ 陈燮阳\n金银圆舞曲 弗朗茨・莱哈尔
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22057
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_aa356bceb9e97609@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T120000Z
+DTEND:20261231T140000Z
+SUMMARY:“经典维也纳 奥地利回响” 维也纳古典七重奏室内乐与欧文•奥特纳合唱新年音乐会
+LOCATION:星海音乐厅 室内乐演奏厅
+DESCRIPTION:¥180 - ¥580
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22094
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_1542fae6ba93a067@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T120000Z
+DTEND:20270101T150000Z
+SUMMARY:2027（第35届）广州新年音乐会
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：叶詠诗\n¥480 - ¥1680\n彼得·伊里奇·柴科夫斯基·圆舞曲，选自C大调弦乐小夜曲，作品48\n巴勃罗·德·
+ 萨拉萨蒂·流浪者之歌，作品20\n安东尼奥·维瓦尔第·A小调双小提琴协奏曲，作品3之8 第三乐章\n彼得·伊里奇·柴科夫斯基·波兰舞曲，选自歌剧叶
+ 甫盖尼·奥涅金\n小约翰·施特劳斯·春之声圆舞曲，作品410
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22096
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_643fbddff1cf8759@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270106T120000Z
+DTEND:20270106T150000Z
+SUMMARY:维也纳施特劳斯乐团2027新年音乐会
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:维也纳施特劳斯乐团\n指挥：雷纳·罗斯RAINER ROO\n¥180 - ¥1280\n入场进行曲\n一步之遥\n波莱罗舞
+ 曲\n埃及进行曲\n骑士波尔卡
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21971
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f4525617bf81eeb2@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T060000Z
+DTEND:20270109T080000Z
+SUMMARY:午后音乐会（4）巴赫与他的时代
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:¥60\n布克斯特胡德·D小调托卡塔，BuxWV 155\n格奥尔格・伯姆·众赞歌前奏曲\n巴赫·众望喜悦，BWV 147\
+ n巴赫·G小调幻想曲与赋格，BWV 542\n巴赫·D小调协奏曲第一乐章，BWV 596
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21960
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8e440c6968a0fd71@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:丁嘉滢携手长笛之王帕胡德
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：丁嘉滢\n¥80 - ¥680\n柴科夫斯基·罗密欧与朱丽叶幻想序曲\n莫扎特·歌剧魔笛序曲，K.620\n莫扎特·魔
+ 笛主题幻想曲，为长笛与管弦乐队而作\n柴科夫斯基·连斯基咏叹调，选自歌剧叶甫盖尼·奥涅金，为长笛与管弦乐队而作\n柴科夫斯基·哈姆雷特幻想序曲，作
+ 品67
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21937
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_47fa7628292e9d82@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270113T120000Z
+DTEND:20270113T150000Z
+SUMMARY:粤奏乐青春（5）欢欣鼓舞——陈仕杰打击乐独奏音乐会
+LOCATION:星海音乐厅 室内乐演奏厅
+DESCRIPTION:¥99\n源流 / 花板鼓 / 锦鸡出山 / 五木幻想曲 / MIRA / 冥想2号 / 三头兽 / 马林巴圣曲
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22048
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3c4261dde257d77e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270116T080000Z
+DTEND:20270116T110000Z
+SUMMARY:贝托祺 × 香港管弦乐团 布鲁克纳第七交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:香港管弦乐团\n指挥：贝托祺 Tarmo Peltokoski\n¥180 - ¥880\n理查·施特劳斯·最后四首歌\n安
+ 东·布鲁克纳·E大调第七交响曲，WAB 107
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/22104
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_37888983e4978b02@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T120000Z
+DTEND:20270306T140000Z
+SUMMARY:德彪西与拉威尔的梦幻交响
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：西尔万·康布勒兰 Sylvain Cambreling\n¥80 - ¥380\n德彪西·牧神午后前奏曲\n拉威尔·D
+ 大调左手钢琴协奏曲\n德彪西·为管弦乐而作的意象集\, L.122
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21948
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b4675c7a40f7e04e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270314T120000Z
+DTEND:20270314T140000Z
+SUMMARY:黄屹携手卡瓦科斯
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：黄屹\n¥80 - ¥380\n巴托克·第二小提琴协奏曲，BB 117\n巴托克·乐队协奏曲，BB 123
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21949
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_28e21fff1c7325da@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270327T120000Z
+DTEND:20270327T140000Z
+SUMMARY:拉赫林的马勒第一交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：朱利安·拉赫林 Julian Rachlin\n¥80 - ¥380\n沃尔顿·中提琴协奏曲\n马勒·D大调第一交响曲
+ “巨人”
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21950
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_46d37b7f5c923b5c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270402T120000Z
+DTEND:20270402T140000Z
+SUMMARY:余隆的柴科夫斯基第六交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：余隆\n¥80 - ¥680\n马勒·亡儿之歌\n柴科夫斯基·B小调第六交响曲“悲怆”，作品74
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21938
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_966bda3ecdf46372@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270417T120000Z
+DTEND:20270417T140000Z
+SUMMARY:彼得·弗洛的布鲁克纳第四交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：克劳斯·彼得·弗洛 Claus Peter Flor\n¥80 - ¥680\n贝多芬·C小调第三钢琴协奏曲，作品37
+ \n布鲁克纳·降E大调第四交响曲“浪漫”，WAB 104
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21939
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0040f40317bdf8be@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270423T120000Z
+DTEND:20270423T140000Z
+SUMMARY:交响巴赫
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：汉斯约尔格·阿尔布雷希特 Hansjörg Albrecht\n¥80 - ¥380\n约翰·塞巴斯蒂安·巴赫·D小调
+ 托卡塔与赋格，BWV 565\n约翰·塞巴斯蒂安·巴赫·D大调前奏曲与赋格，BWV 532\n约翰·塞巴斯蒂安·巴赫·D小调键盘协奏曲，BWV 1
+ 052\n约翰·塞巴斯蒂安·巴赫·G小调幻想曲与赋格，BWV 542\n约翰·塞巴斯蒂安·巴赫·D小调恰空，BWV 1004
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21951
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4ec202bbc039e814@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270505T120000Z
+DTEND:20270505T140000Z
+SUMMARY:黄屹×戈埃内×音乐永恒合唱团演绎肖斯塔科维奇第十三交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:音乐永恒合唱团\n指挥：黄屹\n¥80 - ¥680\n德米特里·肖斯塔科维奇·降B小调第十三交响曲，作品113
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21940
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_987b289c17ef3552@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270514T120000Z
+DTEND:20270514T140000Z
+SUMMARY:阿尔班·格哈特演绎舒曼大提琴协奏曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：金郁矿\n¥80 - ¥380\n柴科夫斯基·风暴序曲，作品76\n舒曼·A小调大提琴协奏曲， 作品129\n柴科夫斯
+ 基·C小调第二交响曲“小俄罗斯”， 作品17
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21952
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f4af98dea8de89a3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270606T120000Z
+DTEND:20270606T140000Z
+SUMMARY:安德里斯·波嘉演绎柴科夫斯基
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：安德里斯·波嘉 Andris Poga\n¥80 - ¥380\n理查·施特劳斯·降E大调第一圆号协奏曲，作品11\n
+ 普罗科菲耶夫·C大调第三钢琴协奏曲，作品26\n柴科夫斯基·F小调第四交响曲，作品36
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21953
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4d0f9ac3f997c8d0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270611T120000Z
+DTEND:20270611T140000Z
+SUMMARY:柴科夫斯基与肖邦
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：亚历山大·布里格 Alexander Briger\n¥80 - ¥380\n柴科夫斯基·G小调第一交响曲“冬日梦幻”
+ ，作品13\n肖邦·E小调第一钢琴协奏曲，作品11
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21954
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c730daec0f072949@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270709T120000Z
+DTEND:20270709T140000Z
+SUMMARY:黄屹×张昊辰×上海四重奏
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：黄屹\n¥80 - ¥680\n约翰·亚当斯·绝对创造\n柴科夫斯基·降B小调第一钢琴协奏曲，作品23
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21941
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_884332d859e466f5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270716T120000Z
+DTEND:20270716T140000Z
+SUMMARY:闭幕音乐会 余隆的马勒第五交响曲
+LOCATION:星海音乐厅 交响乐演奏大厅
+DESCRIPTION:指挥：余隆\n¥80 - ¥680\n莫扎特·降E大调交响协奏曲，K.364\n马勒·升C小调第五交响曲
+URL:https://www.concerthall.com.cn/xinghaiconcert/#/ticket/detail/21942
 END:VEVENT
 END:VCALENDAR

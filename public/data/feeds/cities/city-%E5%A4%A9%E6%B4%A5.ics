@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 天津
+BEGIN:VEVENT
+UID:perf_e5b1af798bf34892@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:天津茱莉亚管弦乐团音乐会
+LOCATION:天津茱莉亚学院 音乐厅
+DESCRIPTION:天津茱莉亚管弦乐团\n¥80 - ¥180\n火鸟 组曲（1919版）\nⅡ. 谐谑曲·活泼的快板-第一三重奏-第二三重奏
+URL:https://tianjinjuilliard.polyt.cn/#/detail?productId=10172400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f77c0a3d6a5a05f7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:全套勃拉姆斯交响曲音乐会 一
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:¥70 - ¥300\n弗里德巴尔德・格雷费·降 B 大调长号协奏曲，为独奏长号与弦乐团而作\n约翰内斯・勃拉姆斯·F 大调
+ 第三交响曲，作品 90
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=10142300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_193cdba74efe8c79@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:《神州音画》管弦乐组曲音乐会
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:¥50 - ¥280\n序 曲·诗与远方幻想曲
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=10120200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_91597b6dec9752f3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261215T113000Z
+DTEND:20261215T133000Z
+SUMMARY:奥地利维也纳新年之声交响乐团《新年音乐会》
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:奥地利维也纳新年之声交响乐团\n¥100 - ¥680
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=10163400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0f04b04016580d85@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:维也纳皇家爱乐乐团新年音乐会
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:维也纳皇家爱乐乐团\n¥180 - ¥880
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=9617000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bb5f0afc26aadd95@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:维也纳皇家交响乐团2027新年音乐会-天津站
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥108 - ¥1280
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=9671700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_adf7d4c44e21441a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T133000Z
+SUMMARY:维也纳施特劳斯乐团2027新年音乐会
+LOCATION:天津大剧院 音乐厅
+DESCRIPTION:维也纳施特劳斯乐团\n¥180 - ¥1280
+URL:https://tjpolytheatre.polyt.cn/#/detail?productId=9530600
+END:VEVENT
+END:VCALENDAR

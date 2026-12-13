@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 连云港大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_48af4e0e2f8435ee@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:（合作）《梁祝》《四大名著》传承经典名曲新年交响音乐会
+LOCATION:连云港大剧院 大剧场
+DESCRIPTION:¥68 - ¥236
+URL:https://lygpolytheatre.polyt.cn/#/detail?productId=10148100
+END:VEVENT
+END:VCALENDAR

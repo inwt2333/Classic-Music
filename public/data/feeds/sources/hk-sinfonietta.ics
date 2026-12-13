@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 香港小交响乐团官网
+BEGIN:VEVENT
+UID:perf_aa48f100c0c9d167@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c36562904d93ebf0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T063000Z
+DTEND:20261212T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e4f5dcbca4aeeb25@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_501a401a299826c1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d121fcc5f1ee8c08@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4f918f8ad1ddbb24@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e883aae69c216dc6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T063000Z
+DTEND:20261219T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f1b04f98ca321d3a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_740633c533726843@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T063000Z
+DTEND:20261220T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a658bf3d2bdbd2d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3f5146f067da0ba7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261222T113000Z
+DTEND:20261222T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c109a9fa27922896@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T113000Z
+DTEND:20261223T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d86928822d274165@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T063000Z
+DTEND:20261224T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a6c5f311d7727860@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T113000Z
+DTEND:20261224T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_49bc1b7512311a72@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T063000Z
+DTEND:20261225T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_34b80c0a1df9bbb7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T113000Z
+DTEND:20261225T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a17c04c5840084cf@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T063000Z
+DTEND:20261226T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_13f736dc0c706524@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_468ac4677b5f14df@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T063000Z
+DTEND:20261227T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ba94977e6ed96831@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ab0f5d648ebc2359@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T113000Z
+DTEND:20270109T133000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_62b5fad6354a126b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T070000Z
+DTEND:20270110T090000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_62cb15b688f721eb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270201T044000Z
+DTEND:20270201T064000Z
+SUMMARY:Panasonic Proudly Sponsors Good Music This Lunch 午間室樂音樂會
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:免費入場 (毋須登記，屆時請於音樂會前台領取門票，憑票對號入座)\n羅賓遜·巴松管三重奏小組曲（2014） 巴松管：廖冬保、
+ 田口美奈子、歐啟詩 *\n博特西尼·《羅西尼幻想曲》 大提琴：朴詩媛 低音大提琴：永井雅美 鋼琴：查海倫 *\n嘉蘿普·《小片段》（2000） 小
+ 提琴：羅莎莉 大提琴：葉俊禧 * 單簧管：陳秋媛 鋼琴：羅乃新 *\n李察‧史特勞斯·弦樂六重奏（自《隨想曲》，作品85） 小提琴：蔡君賢、潘迦薇
+  中提琴：龍君蔚、陳敏聰 大提琴：葉俊禧 *、何國芝 *\n哈察圖良·單簧管、小提琴及鋼琴三重奏 單簧管：禹希秀 小提琴：陳倬朗 鋼琴：李嘉齡（駐
+ 團藝術家 2010-2011）*
+URL:https://hksl.org/zh-hant/concert/good-music-this-lunch-1-feb/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bb2f0d2cc7e0d0da@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270213T063000Z
+DTEND:20270213T083000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a7a46038890ef95e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270213T090000Z
+DTEND:20270213T110000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6e342e8f2b755d51@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T063000Z
+DTEND:20270214T083000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d78be3ed434ba4dd@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T090000Z
+DTEND:20270214T110000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ff988853c0c8eb16@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270217T120000Z
+DTEND:20270217T140000Z
+SUMMARY:雙簧管法式狂想
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$580\, HK$380\, HK$240\n佛瑞·《佩利亞與梅麗桑德》組曲，作品80\n德布西/斯維斯特里尼編·雙簧
+ 管及英國管狂想曲\n巴克里·雙簧管及弦樂隊夜曲（2001）（亞洲首演）\n比才·C大調第一交響曲
+URL:https://hksl.org/zh-hant/concert/francoix-leleux-french-delights/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_1f862efb998c8b40@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270226T113000Z
+DTEND:20270226T133000Z
+SUMMARY:Chamber Gems by Hong Kong Sinfonietta
+LOCATION:香港中文大学 利希慎音樂廳
+DESCRIPTION:免費入場，需預先登記 (詳情容後公布)
+URL:https://hksl.org/zh-hant/concert/chamber-gems-by-hong-kong-sinfonietta
+ -26-feb/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a8d37a7df7e80d08@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270303T044000Z
+DTEND:20270303T064000Z
+SUMMARY:Panasonic Proudly Sponsors Good Music This Lunch 午間室樂音樂會
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:免費入場 (毋須登記，屆時請於音樂會前台領取門票，憑票對號入座)\n哈爾沃森·帕薩卡利亞舞曲（根據韓德爾主題而作） 小提琴：
+ 楊淇煜 中提琴：龍君蔚\n鮑雲·C小調圓號及弦樂五重奏，作品85 圓號：包文慶 小提琴：周業瑋 *、周止善 中提琴：陳敏聰 大提琴：葉俊禧 *\n
+ 盧托斯瓦夫斯基·雙簧管、單簧管及巴松管三重奏 雙簧管：徐智雨 單簧管：禹希秀 巴松管：廖冬保\n格拉祖諾夫·A大調弦樂五重奏，作品39：第一樂章 
+ 小提琴：陳倬朗、潘迦薇 中提琴：龍君蔚 大提琴：何國芝、葉俊禧 *
+URL:https://hksl.org/zh-hant/concert/good-music-this-lunch-3-mar/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_25d3e40895ea905f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T070000Z
+DTEND:20270306T090000Z
+SUMMARY:聽見芭蕾
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:HK$400\, HK$280
+URL:https://hksl.org/zh-hant/concert/lets-listen-music-for-the-ballet/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_db133dac3e34ed1d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T070000Z
+DTEND:20270307T090000Z
+SUMMARY:聽見芭蕾
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:HK$400\, HK$280
+URL:https://hksl.org/zh-hant/concert/lets-listen-music-for-the-ballet/
+END:VEVENT
+END:VCALENDAR

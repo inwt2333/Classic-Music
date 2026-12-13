@@ -101,6 +101,17 @@
   "updatedAt": "2026-08-27T12:00:00.000Z",
   "sources": [
     {
+      "id": "mahler-foundation-first",
+      "title": "第一交响曲 · 乐章与版本",
+      "url": "https://mahlerfoundation.org/mahler/compositions/symphony-no-1/",
+      "publisher": "马勒基金会",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "movements"
+      ]
+    },
+    {
       "id": "official-szsorch-mahler-1",
       "title": "巨人的肖像——许忠与苏州交响乐团音乐会",
       "url": "https://www.szsorch.com/2026-27-Music-Season/2088141283425861632.html",

@@ -145,3 +145,14 @@ export function imslpSearchUrl(keyword: string) {
 export function musicBrainzWorkSearchUrl(keyword: string) {
   return `https://musicbrainz.org/search?query=${encodeURIComponent(keyword)}&type=work&method=indexed`;
 }
+
+// HK listings can include dates, group sizes and comma-separated thousands.
+// Only amounts marked with the currency symbol are ticket prices in that text.
+export function lowestTicketPrice(price?: string) {
+  if (!price) return Number.POSITIVE_INFINITY;
+  if (/免费|免費/.test(price)) return 0;
+  const amounts = /HK\$/i.test(price)
+    ? [...price.matchAll(/HK\$\s*(\d+(?:,\d{3})*(?:\.\d+)?)/gi)].map((match) => Number(match[1].replace(/,/g, "")))
+    : [...price.matchAll(/\d+(?:\.\d+)?/g)].map((match) => Number(match[0]));
+  return amounts.length ? Math.min(...amounts) : Number.POSITIVE_INFINITY;
+}

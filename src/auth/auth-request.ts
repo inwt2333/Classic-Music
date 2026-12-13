@@ -1,4 +1,4 @@
-export const authNetworkErrorMessage = "暂时无法连接账号服务，请检查网络后重试。若多次出现，当前网络可能无法访问账号服务。";
+export const authNetworkErrorMessage = "暂时无法连接账号服务，请稍后重试。你仍可浏览演出和作品库。";
 
 export function isAuthNetworkError(reason: unknown) {
   const message = reason instanceof Error ? reason.message : String(reason ?? "");

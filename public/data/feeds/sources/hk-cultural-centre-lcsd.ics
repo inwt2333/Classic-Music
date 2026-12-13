@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 香港文化中心（康文署）
+BEGIN:VEVENT
+UID:perf_c7246084ecfb2233@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270305T120000Z
+DTEND:20270305T140000Z
+SUMMARY:香港文化中心場地伙伴計劃：中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$550\, HK$450\, HK$350\, HK$250
+URL:https://www.hkco.org/tc/Concerts/The-Flower-Princess.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ad738ba526525e9c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T114500Z
+DTEND:20270110T134500Z
+SUMMARY:新年合唱音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$200\, HK$160\, HK$120
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19051
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_327e1638a2bf45b6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T070000Z
+DTEND:20270103T090000Z
+SUMMARY:2027 香港青年交響樂團周年音樂會「巨匠經典 · 交響共鳴—天鵝湖 與 巴松管」
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$130\, HK$100\, HK$80
+URL:https://www.lcsd.gov.hk/tc/mo/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a9ffdc78459d33a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:香港文化中心「樂器之王」- 管風琴教育系列2026 學員總結音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:免費節目
+URL:https://www.art-mate.net/tc/doc/102338
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7932a8e9b79fb758@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:Pro Arte 聖誕音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$150
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18942
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_38dd073cc74b6f62@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270316T120000Z
+DTEND:20270316T140000Z
+SUMMARY:第五十五屆香港藝術節：柳愛莎小提琴與張昊辰鋼琴演奏會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$480\, HK$380\, HK$280\, HK$180
+URL:https://www.hk.artsfestival.org/tc/programme/Esther-Yoo-Haochen-Zhang-
+ Duo-Recital?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_49fe73fdf316d9df@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270320T120000Z
+DTEND:20270320T140000Z
+SUMMARY:第五十五屆香港藝術節：管中萬象：陳瑋亮與林芍彬管風琴演奏會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$380\, HK$300\, HK$220\, HK$160
+URL:https://www.hk.artsfestival.org/tc/programme/Ryan-Chan-and-Anne-Lam-Or
+ gan-Recital?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_84eb6be06536e78d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270314T070000Z
+DTEND:20270314T090000Z
+SUMMARY:第五十五屆香港藝術節：韓經arte愛樂樂團 X SM Classics：K-pop音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$1\,380\, HK$1\,180\, HK$880\, HK$680
+URL:https://www.hk.artsfestival.org/tc/programme/Hankyung-arte-Philharmoni
+ c-X-SM-Classics-K-pop-Concert?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2a4f5d02f717f4d8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270219T120000Z
+DTEND:20270219T140000Z
+SUMMARY:第五十五屆香港藝術節：傑登．伊積 — 祖高與蒙特利爾交響樂團
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$620\, HK$520\, HK$440\, HK$360\, HK$280\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Jaeden-Izik-Dzurko-with-t
+ he-Orchestre-Symphonique-de-Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b59ffd3380e90b53@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T114500Z
+DTEND:20270306T134500Z
+SUMMARY:第五十五屆香港藝術節：雷奈．雅各斯、巴．羅克樂團與蘇黎世合唱學院 — 巴赫 《聖約翰受難曲》
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$680\, HK$600\, HK$520\, HK$440\, HK$360\, HK$280
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19066
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7670f96176b4aed4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270218T120000Z
+DTEND:20270218T140000Z
+SUMMARY:第五十五屆香港藝術節：香港賽馬會藝粹系列：劉曉禹與蒙特利爾交響樂團
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$820\, HK$720\, HK$620\, HK$520\, HK$420\, HK$320
+URL:https://www.hk.artsfestival.org/tc/programme/Bruce-Liu-with-the-Orches
+ tre-symphonique-de-Montreal?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9f7452c9e5323b8f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270315T113000Z
+DTEND:20270315T133000Z
+SUMMARY:第五十五屆香港藝術節：萊比錫聖多馬合唱團與萊比錫布業大廳樂團 — 巴赫 《聖馬太受難曲》
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$1\,080\, HK$920\, HK$760\, HK$600\, HK$440\, HK$280
+URL:https://www.hk.artsfestival.org/tc/programme/Bachs-St-Matthew-Passion?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4a9b4f2c7ee247ec@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:冬日交響
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$988\, HK$788\, HK$388\, HK$188
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18942
+ 4
+END:VEVENT
+END:VCALENDAR

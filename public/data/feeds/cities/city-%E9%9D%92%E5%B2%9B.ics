@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 青岛
+BEGIN:VEVENT
+UID:perf_973fc6051a8112eb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:《中西交融》
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:¥40
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=10106500
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_afb0af77354cae19@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:【租场演出】献礼2027中国年·维也纳皇家乐团2027新年音乐会
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:中国年·维也纳皇家乐团\n¥126 - ¥880
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=9911100
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_56bfe5de2d8ace22@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:俄罗斯爱乐交响乐团2027新年音乐会
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:俄罗斯爱乐交响乐团\n¥180 - ¥1320\n芭蕾舞剧·天鹅湖 组曲选段：（1）进行曲（2）西班牙之舞，（3）小天鹅 作
+ 曲：柴可夫斯基\n芭蕾舞剧·胡桃夹子 组曲
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=10084800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_caed143ef2eaac92@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:俄罗斯爱乐交响乐团2027新年音乐会
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:俄罗斯爱乐交响乐团\n¥180 - ¥1320\n芭蕾舞剧·天鹅湖 组曲选段：（1）进行曲（2）西班牙之舞，（3）小天鹅 作
+ 曲：柴可夫斯基\n芭蕾舞剧·胡桃夹子 组曲
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=10084800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7d36b346f441055f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T070000Z
+DTEND:20270103T090000Z
+SUMMARY:【租场演出】《维也纳皇家交响乐团2027新年音乐会》
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥78 - ¥1280
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=9936300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_06824c0397587b39@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:【租场演出】《维也纳皇家交响乐团2027新年音乐会》
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥98 - ¥1280
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=9936300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0e9c6c3a33546667@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270105T113000Z
+DTEND:20270105T133000Z
+SUMMARY:【租场演出】维也纳皇家交响乐团2027新年音乐会
+LOCATION:青岛大剧院 青岛大剧院-音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥90 - ¥1280
+URL:https://qingdaograndtheatre.polyt.cn/#/detail?productId=9932000
+END:VEVENT
+END:VCALENDAR

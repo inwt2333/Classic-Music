@@ -13,7 +13,7 @@ import {
   samePersonName,
 } from "./person-identity";
 import { matchesExpandedSearch, type PersonalEventStatus } from "./product-features";
-import { dateMatchesPreset, normalizeEnsembleName, normalizeVenueName } from "./utils";
+import { dateMatchesPreset, lowestTicketPrice, normalizeEnsembleName, normalizeVenueName } from "./utils";
 
 export type FollowTargetType = "person" | "composer" | "work" | "ensemble" | "venue" | "city" | "filter";
 
@@ -31,6 +31,7 @@ export type FollowMap = Record<string, FollowTarget>;
 export type SortMode = "time" | "updated" | "price" | "program";
 
 export type SavedFilterState = {
+  sourceId?: string;
   query: string;
   datePreset: "all" | "week" | "weekend" | "month";
   city: string;
@@ -314,7 +315,7 @@ export function latestChangesByEvent(changes: ChangeDataset | null) {
   return map;
 }
 
-export function recentChangeLabel(change: DatasetChange | undefined, generatedAt: string | null) {
+export function recentChangeLabel(change: Pick<DatasetChange, "type" | "detectedAt"> | undefined, generatedAt: string | null) {
   if (!change || !generatedAt) return undefined;
   if (change.type === "program" || change.type === "lineup") return undefined;
   const age = new Date(generatedAt).getTime() - new Date(change.detectedAt).getTime();
@@ -335,7 +336,7 @@ export function recentChangeLabel(change: DatasetChange | undefined, generatedAt
 export function sortConcerts(
   events: ConcertEventSummary[],
   mode: SortMode,
-  changesByEvent: Map<string, DatasetChange>,
+  changesByEvent: ReadonlyMap<string, Pick<DatasetChange, "type" | "detectedAt">>,
 ) {
   return [...events].sort((left, right) => {
     if (mode === "updated") {
@@ -344,7 +345,7 @@ export function sortConcerts(
       return rightTime.localeCompare(leftTime) || left.startTime.localeCompare(right.startTime);
     }
     if (mode === "price") {
-      return lowestPrice(left.price) - lowestPrice(right.price) || left.startTime.localeCompare(right.startTime);
+      return lowestTicketPrice(left.price) - lowestTicketPrice(right.price) || left.startTime.localeCompare(right.startTime);
     }
     if (mode === "program") {
       return Number(right.hasProgram) - Number(left.hasProgram)
@@ -353,13 +354,6 @@ export function sortConcerts(
     }
     return left.startTime.localeCompare(right.startTime);
   });
-}
-
-function lowestPrice(price?: string) {
-  if (!price) return Number.MAX_SAFE_INTEGER;
-  if (/免费/.test(price)) return 0;
-  const values = [...price.matchAll(/\d+(?:\.\d+)?/g)].map((match) => Number(match[0]));
-  return values.length ? Math.min(...values) : Number.MAX_SAFE_INTEGER;
 }
 
 export function buildSavedFilterNotifications(
@@ -461,6 +455,7 @@ export function buildRecommendations({
 }
 
 function eventMatchesSavedFilter(event: ConcertEventSummary, filter: SavedFilterState) {
+  if (filter.sourceId && !event.sourceIds?.includes(filter.sourceId)) return false;
   if (filter.city !== "全部城市" && event.city !== filter.city) return false;
   if (filter.venue !== "全部场馆" && normalizeVenueName(event.venue) !== filter.venue) return false;
   if (filter.ensemble !== "全部乐团" && normalizeEnsembleName(event.ensemble) !== filter.ensemble) return false;
@@ -556,8 +551,9 @@ function isSuspiciousProgramItem(item: ProgramItem) {
     || /(?:本场音乐会|将为观众|音乐会现场|敬请期待|演出阵容|指挥[：:]|演奏[：:])/.test(text);
 }
 
-export function buildSavedFilterName(state: SavedFilterState) {
+export function buildSavedFilterName(state: SavedFilterState, sourceName?: string) {
   const parts = [
+    sourceName,
     state.city !== "全部城市" ? state.city : undefined,
     state.venue !== "全部场馆" ? state.venue : undefined,
     state.ensemble !== "全部乐团" ? state.ensemble : undefined,

@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
-import { formatEventVenue, normalizeEnsembleName, normalizeVenueName } from "../src/utils";
+import { formatEventVenue, lowestTicketPrice, normalizeEnsembleName, normalizeVenueName } from "../src/utils";
+
+assert.equal(lowestTicketPrice("2 人套票 HK$1,980 / HK$480"), 480);
+assert.equal(lowestTicketPrice("免費入場"), 0);
+assert.equal(lowestTicketPrice("按场次定价"), Infinity);
 
 assert.equal(normalizeVenueName("Beijing Concert Hall"), "北京音乐厅");
 assert.equal(normalizeVenueName("Concert Hall of National Centre for the Performing Arts"), "国家大剧院");

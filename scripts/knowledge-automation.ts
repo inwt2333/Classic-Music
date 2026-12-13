@@ -344,7 +344,7 @@ function matchesGeneratedWork(item: ProgramItem, work: KnowledgeWork, registry: 
     .some((value) => normalizeIdentity(value!) === normalizeIdentity(item.composer!));
   if (!composerMatches) return false;
   const catalogue = normalizeCatalogue(item.opus ?? extractCatalogue(item.title));
-  if (catalogue && normalizeCatalogue(work.opus) === catalogue) return true;
+  if (catalogue && work.opus) return normalizeCatalogue(work.opus) === catalogue;
   return [work.title, work.originalTitle, ...work.aliases]
     .filter(Boolean)
     .some((value) => normalizeWorkTitle(value!) === normalizeWorkTitle(item.title));
@@ -358,7 +358,10 @@ export function resolveExistingWork(candidate: KnowledgeCandidate, registry: Kno
     .map((composer) => composer.id));
   if (!composerIds.size) return null;
   const works = registry.works.filter((work) => composerIds.has(work.composerId));
-  const candidateCatalogue = normalizeCatalogue(candidate.opus ?? extractCatalogue(candidate.title));
+  const titleCatalogue = normalizeCatalogue(extractCatalogue(candidate.title));
+  const suppliedCatalogue = normalizeCatalogue(candidate.opus);
+  if (suppliedCatalogue && titleCatalogue && suppliedCatalogue !== titleCatalogue) return null;
+  const candidateCatalogue = suppliedCatalogue || titleCatalogue;
   const compatibleAlternateTitles = candidate.alternateTitles.filter((title) => {
     const alternateCatalogue = normalizeCatalogue(extractCatalogue(title));
     return !candidateCatalogue || !alternateCatalogue || alternateCatalogue === candidateCatalogue;
@@ -368,7 +371,11 @@ export function resolveExistingWork(candidate: KnowledgeCandidate, registry: Kno
     .filter(Boolean)
     .map((value) => normalizeWorkTitle(value!))
     .some((value) => candidateTitles.includes(value)));
-  if (titleMatches.length === 1) return { candidate, workId: titleMatches[0].id, reason: "title" };
+  if (titleMatches.length) {
+    const compatible = titleMatches.filter((work) =>
+      !candidateCatalogue || !work.opus || normalizeCatalogue(work.opus) === candidateCatalogue);
+    return compatible.length === 1 ? { candidate, workId: compatible[0].id, reason: "title" } : null;
+  }
 
   const catalogue = candidateCatalogue;
   if (!catalogue) return null;

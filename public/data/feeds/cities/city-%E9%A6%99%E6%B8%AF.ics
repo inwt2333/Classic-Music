@@ -1,0 +1,1397 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 香港
+BEGIN:VEVENT
+UID:perf_869a6196fb527396@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261217T023000Z
+DTEND:20261217T043000Z
+SUMMARY:太古人人乐赏系列：柴可夫斯基睡美人
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：钦米尼亚尼卓夫\n免费入场，需预先登记。每票只限一人入场，不论年龄亦需凭票入场。\n柴可夫斯基·《睡美人》选段
+URL:https://www.hkphil.org/sc/concert/swire-music-for-everyone-series-tcha
+ ikovsky-sleeping-beauty
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bbef75ff992eb250@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:中国联通荣誉呈献：钦米尼亚尼卓夫的胡桃夹子
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：钦米尼亚尼卓夫\nHK$680 HK$540 HK$400 HK$260\n柴可夫斯基·《睡美人》选段\n莫扎特·A大
+ 调第二十三钢琴协奏曲，K. 488\n柴可夫斯基·《胡桃夹子》第一组曲
+URL:https://www.urbtix.hk/event-detail/15026
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_36cdc12d2b64270c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:中国联通荣誉呈献：钦米尼亚尼卓夫的胡桃夹子
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：钦米尼亚尼卓夫\nHK$680 HK$540 HK$400 HK$260\n柴可夫斯基·《睡美人》选段\n莫扎特·A大
+ 调第二十三钢琴协奏曲，K. 488\n柴可夫斯基·《胡桃夹子》第一组曲
+URL:https://www.urbtix.hk/event-detail/15026
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_35682def4f1dfced@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261222T113000Z
+DTEND:20261222T133000Z
+SUMMARY:中国工商银行（亚洲）荣誉呈献： 节庆华彩：张贝芝的梦幻圣诞乐章
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：廖国敏\nHK$680 HK$540 HK$400 HK$260
+URL:https://www.urbtix.hk/event-detail/15027
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_14a00fc2f67da9d5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T113000Z
+DTEND:20261223T133000Z
+SUMMARY:中国工商银行（亚洲）荣誉呈献： 节庆华彩：张贝芝的梦幻圣诞乐章
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：廖国敏\nHK$680 HK$540 HK$400 HK$260
+URL:https://www.urbtix.hk/event-detail/15027
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bc14c814551dc6a8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:中国人寿（海外）荣誉呈献：新年音乐会：爱与再会
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：伊曼纽尔．捷勒窝利安\nHK$520 HK$420 HK$320 HK$220\n小约翰．史特劳斯·《酒、女人与歌》，
+ op. 333\n法雅·《七首西班牙民谣》\n比才·《卡门》选段\n海顿·升F小调第四十五交响曲，Hob I:45，「告别」\n拉威尔·《波莱罗》
+URL:https://www.urbtix.hk/event-detail/15028
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_fba6b2e6c8735a4a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T133000Z
+SUMMARY:中国人寿（海外）荣誉呈献：新年音乐会：爱与再会
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：伊曼纽尔．捷勒窝利安\nHK$520 HK$420 HK$320 HK$220\n小约翰．史特劳斯·《酒、女人与歌》，
+ op. 333\n法雅·《七首西班牙民谣》\n比才·《卡门》选段\n海顿·升F小调第四十五交响曲，Hob I:45，「告别」\n拉威尔·《波莱罗》
+URL:https://www.urbtix.hk/event-detail/15028
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_923c93c55a89226c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270106T113000Z
+DTEND:20270106T133000Z
+SUMMARY:太古轻松乐聚系列：杜博斯与魔幻的莱格管风琴
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：伊曼纽尔．捷勒窝利安\nHK$520 HK$420 HK$320 HK$220\n史特劳斯·《节日序曲》，op. 61
+ \n哈察都量·《嘉雅妮》组曲\n圣桑·C小调第三交响曲，op. 78，「管风琴」
+URL:https://www.urbtix.hk/event-detail/15029
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_dd7b99449818c0c5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270113T113000Z
+DTEND:20270113T133000Z
+SUMMARY:恒基兆业地产荣誉呈献：郎朗钢琴独奏会
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$1\,980 HK$1\,480 HK$980 HK$480\n莫扎特·D 大调轮旋曲，K. 485\n贝多芬·C 小
+ 调第八钢琴奏鸣曲，op. 13，「悲怆」\n贝多芬·降 A 大调第三十一钢琴奏鸣曲，op. 110\n阿尔贝尼兹·《西班牙组曲》，op. 47（选
+ 段）\n格拉纳多斯·《哥雅画集》， op. 11：IV. 叹息，或姑娘与夜莺
+URL:https://www.urbtix.hk/event-detail/15834
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2dba8b74137e82bd@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270114T113000Z
+DTEND:20270114T133000Z
+SUMMARY:贝托祺的布鲁赫纳七
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$880 HK$700 HK$520 HK$380\n史特劳斯·《最后四首艺术歌曲》\n布鲁赫纳·E大调
+ 第七交响曲，WAB 107
+URL:https://www.urbtix.hk/event-detail/15030
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3ae925f94d22ac0d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270115T113000Z
+DTEND:20270115T133000Z
+SUMMARY:贝托祺的布鲁赫纳七
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$880 HK$700 HK$520 HK$380\n史特劳斯·《最后四首艺术歌曲》\n布鲁赫纳·E大调
+ 第七交响曲，WAB 107
+URL:https://www.urbtix.hk/event-detail/15030
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6cf79e9b3f217ed6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270125T113000Z
+DTEND:20270125T133000Z
+SUMMARY:渣打环球私人银行荣誉呈献：马友友的艾尔加
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：余隆\nHK$2\,080 HK$1\,480 HK$880 HK$680\n艾尔加·《威仪堂堂》第一进行曲，op. 
+ 39/1\n佛汉威廉士·《英国民谣组曲》\n陈其钢·《京剧瞬间》\n艾尔加·E小调大提琴协奏曲，op. 85
+URL:https://www.urbtix.hk/event-detail/15042/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_41837a91a86698c6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270128T023000Z
+DTEND:20270128T043000Z
+SUMMARY:太古人人乐赏系列：约翰 · 亚当斯和声教案
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：廖国敏\n免费入场，须预先登记\n约翰 ・ 亚当斯·《和声教案》
+URL:https://www.hkphil.org/sc/concert/swire-music-for-everyone-series-john
+ -adams-harmonielehre
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bf216734717b99ac@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270129T113000Z
+DTEND:20270129T133000Z
+SUMMARY:格拉斯与约翰．亚当斯生日快乐
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：廖国敏\nHK$520 HK$420 HK$320 HK$220\n约翰．亚当斯·《快速机器的短途旅程》\n格拉斯·第
+ 二小提琴协奏曲，「美国四季」\n约翰．亚当斯·《和声教案》
+URL:https://www.urbtix.hk/event-detail/15031
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e2e8c1758b859286@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270203T113000Z
+DTEND:20270203T133000Z
+SUMMARY:送马迎羊新春盛会
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：钱骏平\nHK$520\, HK$420\, HK$320\, HK$220\n尼古拉·《温莎的风流娘儿们》序曲\n高
+ 世章·《空游境界》（世界首演，香港管弦乐团委约）\n（严励行编曲）·香港电影金曲串烧\n谭盾·网络交响曲「英雄」\n安纳斯古·第一罗马尼亚狂想曲
+URL:https://www.urbtix.hk/event-detail/15032
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_8e8bdd2344aac553@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270211T113000Z
+DTEND:20270211T133000Z
+SUMMARY:赛马会齐奏音乐梦计划： 赛马会音乐巨匠系列： 指挥大师杜达美： 西蒙．玻利瓦尔交响乐团的贝多芬费黛里奥
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:玻利瓦尔交响乐团\n指挥：杜达美\nHK$1\,480 HK$1\,080 HK$780 HK$480\n贝多芬·《费黛里奥
+ 》，op. 72
+URL:https://www.urbtix.hk/event-detail/15033
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_cb0dd3ad3cf20b1f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270213T113000Z
+DTEND:20270213T133000Z
+SUMMARY:赛马会齐奏音乐梦计划： 赛马会音乐巨匠系列： 指挥大师杜达美： 贝多芬第九交响曲
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：杜达美\nHK$1\,480 HK$1\,080 HK$780 HK$480\n贝多芬·D小调第九交响曲，op. 12
+ 5
+URL:https://www.hkphil.org/sc/concert/jockey-club-masters-series-gustavo-d
+ udamel-beethoven-9-with-hk-phil
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_da0ccb0dafcad407@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T070000Z
+DTEND:20270214T090000Z
+SUMMARY:赛马会齐奏音乐梦计划： 赛马会音乐巨匠系列： 指挥大师杜达美： 罗密欧与茱丽叶
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：杜达美\nHK$680 HK$540 HK$400 HK$260\n柴可夫斯基·《罗密欧与茱丽叶》幻想序曲\n浦罗哥菲
+ 夫·《罗密欧与茱丽叶》选段\n伯恩斯坦·《梦断城西》交响舞曲\n珍纳舒特拿·《牧场》：舞曲四首
+URL:https://www.urbtix.hk/event-detail/15038
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5881c7cba2d1802c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270219T113000Z
+DTEND:20270219T133000Z
+SUMMARY:色彩妙想 庆祝逸夫演艺中心五周年
+LOCATION:香港科技大学逸夫演艺中心礼堂
+DESCRIPTION:指挥：伊斯林\n免费入场，需预先登记。每票只限一人入场，不论年龄亦需凭票入场。\n康奈松·《谢肉节》\n卡尔 ・ 维恩·第二
+ 钢琴协奏曲\n伊勒里·《噢，多美好的一天》\n亨德密特·《韦伯主题交响蜕变》
+URL:https://www.hkphil.org/sc/concert/colour-and-wit-celebrating-shaw-audi
+ torium-s-5th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ea3285d953154844@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T070000Z
+DTEND:20270220T090000Z
+SUMMARY:色彩妙想 庆祝逸夫演艺中心五周年
+LOCATION:香港科技大学逸夫演艺中心礼堂
+DESCRIPTION:指挥：伊斯林\n免费入场，需预先登记。每票只限一人入场，不论年龄亦需凭票入场。\n康奈松·《谢肉节》\n卡尔 ・ 维恩·第二
+ 钢琴协奏曲\n伊勒里·《噢，多美好的一天》\n亨德密特·《韦伯主题交响蜕变》
+URL:https://www.hkphil.org/sc/concert/colour-and-wit-celebrating-shaw-audi
+ torium-s-5th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2b6b0d8bfead009a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270301T113000Z
+DTEND:20270301T133000Z
+SUMMARY:港乐 × 大馆：室乐音乐会系列： 格拉斯与约翰．亚当斯音乐精选
+LOCATION:赛马会立方，大馆
+DESCRIPTION:格拉斯·第四弦乐四重奏，「布查克」：第二乐章\n格拉斯·第五弦乐四重奏：第三乐章\n约翰．亚当斯·《约翰的虚构舞本》：帕凡舞
+ 曲：她是如此美丽\n汤玛斯．欧柏．李·《莫朗高⋯⋯近乎探戈》\n西格富斯多蒂尔·《时钟运转》
+URL:https://www.hkphil.org/sc/concert/hk-phil-tai-kwun-chamber-music-serie
+ s-celebrating-philip-glass-and-john-adams
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_fbcc1990803f9f77@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T090000Z
+DTEND:20270306T110000Z
+SUMMARY:港乐 × 港大缪思乐季：贝九之夜
+LOCATION:香港大学李兆基会议中心大会堂
+DESCRIPTION:指挥：占士．夏洛克\nHK$520\, HK$400\, HK$280\n贝多芬·《大楼献礼》序曲，op. 124\n贝多芬
+ ·D大调《庄严弥撒曲》，op. 123（选段）\n贝多芬·D小调第九交响曲，op. 125：终曲
+URL:https://www.urbtix.hk/event-detail/14934
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_85eb51844a264e2e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T070000Z
+DTEND:20270307T090000Z
+SUMMARY:港乐 × 港大缪思乐季：贝九之夜
+LOCATION:香港大学李兆基会议中心大会堂
+DESCRIPTION:指挥：占士．夏洛克\nHK$520\, HK$400\, HK$280\n贝多芬·《大楼献礼》序曲，op. 124\n贝多芬
+ ·D大调《庄严弥撒曲》，op. 123（选段）\n贝多芬·D小调第九交响曲，op. 125：终曲
+URL:https://www.urbtix.hk/event-detail/14934
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5f8b0f3c2e780fef@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270319T113000Z
+DTEND:20270319T133000Z
+SUMMARY:香港艺术节闭幕演出：阿斯塔纳国家歌剧院芭蕾舞团《斯巴达卡斯》
+LOCATION:香港文化中心 大剧院
+DESCRIPTION:按场次定价
+URL:https://www.hkphil.org/sc/concert/hkaf-festival-finale-the-state-balle
+ t-company-of-astana-opera-theater-spartacus
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c7f80c355a157d86@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270320T113000Z
+DTEND:20270320T133000Z
+SUMMARY:香港艺术节闭幕演出：阿斯塔纳国家歌剧院芭蕾舞团《斯巴达卡斯》
+LOCATION:香港文化中心 大剧院
+DESCRIPTION:按场次定价
+URL:https://www.hkphil.org/sc/concert/hkaf-festival-finale-the-state-balle
+ t-company-of-astana-opera-theater-spartacus
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c2f10952c68ac046@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270326T113000Z
+DTEND:20270326T133000Z
+SUMMARY:太古音乐大师系列：贝托祺的佛汉威廉士四
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$680\, HK$540\, HK$400\, HK$260\n华格纳·《罗恩格林》：前奏曲\n沙罗伦
+ ·大提琴协奏曲\n佛汉威廉士·F小调第四交响曲
+URL:https://www.urbtix.hk/event-detail/15043
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_26957fb43c7b384d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270327T090000Z
+DTEND:20270327T110000Z
+SUMMARY:太古音乐大师系列：贝托祺的佛汉威廉士四
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$680\, HK$540\, HK$400\, HK$260\n华格纳·《罗恩格林》：前奏曲\n沙罗伦
+ ·大提琴协奏曲\n佛汉威廉士·F小调第四交响曲
+URL:https://www.urbtix.hk/event-detail/15043
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4d9a1b6abac64ad6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270328T070000Z
+DTEND:20270328T090000Z
+SUMMARY:太古乐在社区音乐会：英雄传奇
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\n免费入场，需预先登记。每票只限一人入场，不论年龄亦需凭票入场。\n华格纳·《罗恩格林》：第三幕前奏曲\n华格
+ 纳·《罗恩格林》：第一幕前奏曲\n华格纳·《崔斯坦与伊索尔德》：前奏曲\n约翰．威廉斯·《星球大战》组曲
+URL:https://www.hkphil.org/sc/concert/swire-community-concert-the-heros-sa
+ ga
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5b36e990b4045a3a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270328T090000Z
+DTEND:20270328T110000Z
+SUMMARY:太古乐在社区音乐会：英雄传奇
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\n免费入场，需预先登记。每票只限一人入场，不论年龄亦需凭票入场。\n华格纳·《罗恩格林》：第三幕前奏曲\n华格
+ 纳·《罗恩格林》：第一幕前奏曲\n华格纳·《崔斯坦与伊索尔德》：前奏曲\n约翰．威廉斯·《星球大战》组曲
+URL:https://www.hkphil.org/sc/concert/swire-community-concert-the-heros-sa
+ ga
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_36f07edccca6e809@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270402T113000Z
+DTEND:20270402T133000Z
+SUMMARY:贝托祺的马勒二
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$880\, HK$700\, HK$520\, HK$380\n华格纳·《崔斯坦与伊索尔德》：前奏曲\
+ n马勒·C小调第二交响曲，「复活」
+URL:https://www.urbtix.hk/event-detail/15044
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_dcd4256880f07b12@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270403T090000Z
+DTEND:20270403T110000Z
+SUMMARY:贝托祺的马勒二
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：贝托祺\nHK$880\, HK$700\, HK$520\, HK$380\n华格纳·《崔斯坦与伊索尔德》：前奏曲\
+ n马勒·C小调第二交响曲，「复活」
+URL:https://www.urbtix.hk/event-detail/15044
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e07ac883ac263929@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270414T023000Z
+DTEND:20270414T043000Z
+SUMMARY:赛马会齐奏音乐梦计划2026/27 – 学校专场音乐会
+LOCATION:屯门大会堂 演奏厅
+DESCRIPTION:只限学校报名
+URL:https://www.hkphil.org/sc/concert/jockey-club-tutti-programme-2026-27-
+ school-concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_27ecd9866df93221@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270414T053000Z
+DTEND:20270414T073000Z
+SUMMARY:赛马会齐奏音乐梦计划2026/27 – 学校专场音乐会
+LOCATION:屯门大会堂 演奏厅
+DESCRIPTION:只限学校报名
+URL:https://www.hkphil.org/sc/concert/jockey-club-tutti-programme-2026-27-
+ school-concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9820911a86817ef1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270415T023000Z
+DTEND:20270415T043000Z
+SUMMARY:赛马会齐奏音乐梦计划2026/27 – 学校专场音乐会
+LOCATION:屯门大会堂 演奏厅
+DESCRIPTION:只限学校报名
+URL:https://www.hkphil.org/sc/concert/jockey-club-tutti-programme-2026-27-
+ school-concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4adf10142b9fc9af@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270416T113000Z
+DTEND:20270416T133000Z
+SUMMARY:太古家＋赏系列：朱亨基的钢琴・管弦乐团对战
+LOCATION:屯门大会堂 演奏厅
+DESCRIPTION:管弦乐团\n指挥：罗菲\nHK$420 HK$320 HK$220
+URL:https://www.urbtix.hk/event-detail/14939
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_775208327794c85a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270417T070000Z
+DTEND:20270417T090000Z
+SUMMARY:太古家＋赏系列：朱亨基的钢琴・管弦乐团对战
+LOCATION:屯门大会堂 演奏厅
+DESCRIPTION:管弦乐团\n指挥：罗菲\nHK$420 HK$320 HK$220
+URL:https://www.urbtix.hk/event-detail/14939
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5f6256cad0b5d247@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270423T113000Z
+DTEND:20270423T133000Z
+SUMMARY:太古音乐大师系列：雷西与艾尼斯
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：雷西\nHK$880\, HK$700\, HK$520\, HK$380\n巴伯·小提琴协奏曲\n马勒·升C小调第五
+ 交响曲
+URL:https://www.urbtix.hk/event-detail/15046
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f59174947c2805ed@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270424T090000Z
+DTEND:20270424T110000Z
+SUMMARY:太古音乐大师系列：雷西与艾尼斯
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：雷西\nHK$880\, HK$700\, HK$520\, HK$380\n巴伯·小提琴协奏曲\n马勒·升C小调第五
+ 交响曲
+URL:https://www.urbtix.hk/event-detail/15046
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_fd0c66e2c43a800c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270430T113000Z
+DTEND:20270430T133000Z
+SUMMARY:向布拉姆斯致敬 ―― 钢琴协奏曲
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：基斯杜化．阿尔斯达德\nHK$680\, HK$540\, HK$400\, HK$260
+URL:https://www.urbtix.hk/event-detail/15048
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c2a869437862c6f4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270501T090000Z
+DTEND:20270501T110000Z
+SUMMARY:向布拉姆斯致敬 ―― 钢琴协奏曲
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：基斯杜化．阿尔斯达德\nHK$680\, HK$540\, HK$400\, HK$260
+URL:https://www.urbtix.hk/event-detail/15048
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_514de6d6f2ee6c8d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270502T070000Z
+DTEND:20270502T090000Z
+SUMMARY:港乐 × 港大缪思乐季：向布拉姆斯致敬 ―― 激动与柔情
+LOCATION:香港大学李兆基会议中心大会堂
+DESCRIPTION:指挥：凌显祐\n布拉姆斯·降B大调第一弦乐六重奏，op. 18\n布拉姆斯·F小调钢琴五重奏，op. 34
+URL:https://www.hkphil.org/sc/concert/hk-phil-hku-muse-salute-to-brahms-pa
+ ssion-and-tenderness
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_54ddfbc82de18c2e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270503T113000Z
+DTEND:20270503T133000Z
+SUMMARY:港乐 × 大馆：室乐音乐会系列：向布拉姆斯致敬 ―― 感怀与感恩
+LOCATION:赛马会立方，大馆
+DESCRIPTION:布拉姆斯·《在秋天》，op. 104 （为弦乐四重奏改编）\n布拉姆斯·间奏曲，op. 119/1 （为弦乐四重奏改编）\n
+ 鲍云·《幻想五重奏》，为低音单簧管及弦乐而作，op. 93\n布拉姆斯·B 小调单簧管五重奏， op. 115
+URL:https://www.hkphil.org/sc/concert/hk-phil-tai-kwun-chamber-music-serie
+ s-salute-to-brahms-nostalgia-and-poise
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_48557cf9f942133c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270506T113000Z
+DTEND:20270506T133000Z
+SUMMARY:向布拉姆斯致敬 ―― 小提琴协奏曲
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：基斯杜化．阿尔斯达德\nHK$520\, HK$420\, HK$320\, HK$220\n布拉姆斯·《悲歌》，op
+ . 82\n布拉姆斯·《命运之歌》，op. 54\n布拉姆斯·D大调小提琴协奏曲，op. 77
+URL:https://www.urbtix.hk/event-detail/15049
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_18652c64ea1ad381@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270514T113000Z
+DTEND:20270514T133000Z
+SUMMARY:辻井伸行的萧斯达高维契
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：连杜\nHK$680\, HK$540\, HK$400\, HK$260\n拉特化拿·第七交响曲，「光之天使」\n萧
+ 斯达高维契·F大调第二钢琴协奏曲，op. 102\n斯克里亚宾·《狂喜之诗》，op. 54
+URL:https://www.urbtix.hk/event-detail/15050
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a7775625ea160d5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270515T090000Z
+DTEND:20270515T110000Z
+SUMMARY:辻井伸行的萧斯达高维契
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：连杜\nHK$680\, HK$540\, HK$400\, HK$260\n拉特化拿·第七交响曲，「光之天使」\n萧
+ 斯达高维契·F大调第二钢琴协奏曲，op. 102\n斯克里亚宾·《狂喜之诗》，op. 54
+URL:https://www.urbtix.hk/event-detail/15050
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b8d9d2d5ab5609c2@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270520T023000Z
+DTEND:20270520T043000Z
+SUMMARY:太古人人乐赏系列：拉赫曼尼诺夫第三交响曲
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：冈扎雷兹–蒙哈斯\n免费入场，须预先登记\n拉赫曼尼诺夫·A小调第三交响曲，op. 44
+URL:https://www.hkphil.org/sc/concert/swire-music-for-everyone-series-rach
+ maninov-symphony-no-3
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d77c654a04085903@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270521T113000Z
+DTEND:20270521T133000Z
+SUMMARY:赫德里希的巴格尼尼
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：冈扎雷兹–蒙哈斯\nHK$880\, HK$700\, HK$520\, HK$380\n约翰．威廉斯·《奥林匹克号曲
+ 与主题》\n巴格尼尼·D小调第四小提琴协奏曲\n拉赫曼尼诺夫·A小调第三交响曲，op. 44
+URL:https://www.urbtix.hk/event-detail/15051
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_93d60a4ed8055e5f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270522T090000Z
+DTEND:20270522T110000Z
+SUMMARY:赫德里希的巴格尼尼
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：冈扎雷兹–蒙哈斯\nHK$880\, HK$700\, HK$520\, HK$380\n约翰．威廉斯·《奥林匹克号曲
+ 与主题》\n巴格尼尼·D小调第四小提琴协奏曲\n拉赫曼尼诺夫·A小调第三交响曲，op. 44
+URL:https://www.urbtix.hk/event-detail/15051
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_014393190933fdeb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270528T113000Z
+DTEND:20270528T133000Z
+SUMMARY:太古轻松乐聚系列：黎卓宇的贝多芬
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$520\, HK$420\, HK$320\, HK$220\n贝多芬·《普罗米修斯的生民》序曲，op. 43\n贝多
+ 芬·C大调第一钢琴协奏曲，op. 15\n贝多芬·C大调第一交响曲，op. 21
+URL:https://www.urbtix.hk/event-detail/15052
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a17bda5629958fb4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270529T090000Z
+DTEND:20270529T110000Z
+SUMMARY:太古轻松乐聚系列：黎卓宇的贝多芬
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$520\, HK$420\, HK$320\, HK$220\n贝多芬·《普罗米修斯的生民》序曲，op. 43\n贝多
+ 芬·C大调第一钢琴协奏曲，op. 15\n贝多芬·C大调第一交响曲，op. 21
+URL:https://www.urbtix.hk/event-detail/15052
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_da0a507d22dbdc13@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270611T113000Z
+DTEND:20270611T133000Z
+SUMMARY:法国巴黎银行财富管理荣誉呈献：十八世纪音乐经典
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:指挥：史宾诺斯\nHK$520 HK$420 HK$320 HK$220\n巴赫·F大调第二布兰登堡协奏曲，BWV 1047
+ \n韦华第·A小调巴松管协奏曲，RV 498\n韩德尔·《水上音乐》选段\n莫扎特·C大调第四十一交响曲，K. 551，「茱比特」
+URL:https://www.urbtix.hk/event-detail/14935
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2f86f8e5f7bec201@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270612T090000Z
+DTEND:20270612T110000Z
+SUMMARY:法国巴黎银行财富管理荣誉呈献：十八世纪音乐经典
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:指挥：史宾诺斯\nHK$520 HK$420 HK$320 HK$220\n巴赫·F大调第二布兰登堡协奏曲，BWV 1047
+ \n韦华第·A小调巴松管协奏曲，RV 498\n韩德尔·《水上音乐》选段\n莫扎特·C大调第四十一交响曲，K. 551，「茱比特」
+URL:https://www.urbtix.hk/event-detail/14935
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_048f6fbc147113c9@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270618T113000Z
+DTEND:20270618T133000Z
+SUMMARY:乐季压轴：沙华斯达与列维特
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：沙华斯达\nHK$880\, HK$700\, HK$520\, HK$380\n塔基凯宁·《午夜太阳变奏曲》\n浦罗
+ 哥菲夫·G小调第二钢琴协奏曲，op. 16\n柴可夫斯基·F小调第四交响曲，op. 36
+URL:https://www.urbtix.hk/event-detail/15053
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a4829cfdb468ed8f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270619T090000Z
+DTEND:20270619T110000Z
+SUMMARY:乐季压轴：沙华斯达与列维特
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：沙华斯达\nHK$880\, HK$700\, HK$520\, HK$380\n塔基凯宁·《午夜太阳变奏曲》\n浦罗
+ 哥菲夫·G小调第二钢琴协奏曲，op. 16\n柴可夫斯基·F小调第四交响曲，op. 36
+URL:https://www.urbtix.hk/event-detail/15053
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_938aafc59c7a6d81@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270624T113000Z
+DTEND:20270624T133000Z
+SUMMARY:上海巡演前音乐会： 余隆的萧斯达高维契七
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：余隆\nHK$520\, HK$420\, HK$320\, HK$220\n萧斯达高维契·C大调第七交响曲，op. 
+ 60，「列宁格勒」
+URL:https://www.urbtix.hk/event-detail/15054
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_01ea2d1f40032b55@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270703T090000Z
+DTEND:20270703T110000Z
+SUMMARY:太古荣誉呈献：庆祝回归 30 载音乐会
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:指挥：余隆\nHK$680 HK$540 HK$400 HK$260\n西贝辽士·《芬兰颂》，op. 26\n赵季平·第一小
+ 提琴协奏曲\n殷承宗、刘庄、储望华、盛礼洪、石叔诚、许斐星改编·《黄河》钢琴协奏曲\n史密塔纳·《我的祖国》：莫尔道河
+URL:https://www.urbtix.hk/event-detail/15055
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_029363f0d361b7b5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T120000Z
+DTEND:20261218T140000Z
+SUMMARY:香港文化中心場地伙伴計劃：HKCO4U — 薪火相傳
+LOCATION:香港文化中心 剧场
+DESCRIPTION:HK$300\, HK$250
+URL:https://www.hkco.org/tc/Concerts/Passing-The-Torch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ff9bb2299e2b5f20@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T090000Z
+DTEND:20261219T110000Z
+SUMMARY:香港文化中心場地伙伴計劃：HKCO4U — 薪火相傳
+LOCATION:香港文化中心 剧场
+DESCRIPTION:HK$300\, HK$250
+URL:https://www.hkco.org/tc/Concerts/Passing-The-Torch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c7246084ecfb2233@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270305T120000Z
+DTEND:20270305T140000Z
+SUMMARY:香港文化中心場地伙伴計劃：中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$550\, HK$450\, HK$350\, HK$250
+URL:https://www.hkco.org/tc/Concerts/The-Flower-Princess.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ad738ba526525e9c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T114500Z
+DTEND:20270110T134500Z
+SUMMARY:新年合唱音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$200\, HK$160\, HK$120
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19051
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b2cf164a8c75847f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T053000Z
+DTEND:20261227T073000Z
+SUMMARY:2026 鋼琴奇妙音樂會
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$160
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18956
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_90767a8311a83f95@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T113000Z
+DTEND:20270122T133000Z
+SUMMARY:66|125 — 玩到返屋企二重奏音樂會
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$250
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19146
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_955573adca665589@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:草田合唱團68周年音樂會
+LOCATION:香港大会堂 剧院
+DESCRIPTION:HK$180
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19058
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6d1c0f023230f065@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T113000Z
+DTEND:20270122T133000Z
+SUMMARY:飛躍新星：蔡珂宜小提琴獨奏會 鋼琴，朱利安·昆汀
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$880\, HK$680\, HK$380\, HK$280
+URL:https://www.pphk.org/zh-hant/event/chloe-chua/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_46ca3139352a5c8f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b30772a16f760fd3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6c21dbc4de61c820@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T063000Z
+DTEND:20261213T083000Z
+SUMMARY:歌劇：普契尼《波希米亞生涯》
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$720\, HK$520\, HK$380\, HK$280
+URL:https://www.musicavivahk.org/zh/productions/labohemebypuccini/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_100959488db8f732@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270111T120000Z
+DTEND:20270111T140000Z
+SUMMARY:楊習禮鋼琴演奏會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$350\, HK$260\, HK$180
+URL:https://www.rhapsoarts.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_39782ff4eb9fb2d6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:Stanley Wong 鋼琴演奏會：虛構的擁抱 — 遺憾五線譜 x 潛意識解構下的命運藍圖
+LOCATION:香港大会堂 演奏厅
+DESCRIPTION:HK$580\, HK$320
+URL:https://www.monafestival.com/calendar/signatureswhk
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_44a57ccdd55e8c03@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270308T121500Z
+DTEND:20270308T141500Z
+SUMMARY:第五十五屆香港藝術節：史蒂芬・伊瑟利斯大提琴獨奏會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$880\, HK$760\, HK$640\, HK$500\, HK$380
+URL:https://www.hk.artsfestival.org/tc/programme/Steven-Isserlis-Cello-Rec
+ ital
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2d4d0da85995f216@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T120000Z
+DTEND:20270220T140000Z
+SUMMARY:第五十五屆香港藝術節：傑登・伊積—祖高的鋼琴前奏曲
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$300\, HK$220\, HK$140
+URL:https://www.hk.artsfestival.org/tc/programme/Jaeden-Izik-Dzurko-Piano-
+ Recital
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c5ef64ffe78c6f68@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270228T070000Z
+DTEND:20270228T090000Z
+SUMMARY:第五十五屆香港藝術節：曾韻 X 韋子健——圓號與鋼琴的童話歷險記
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$320\, HK$260\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Horn-and-Piano-Fairytale-
+ Adventure
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_647e4ba34496de9e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270227T120000Z
+DTEND:20270227T140000Z
+SUMMARY:第五十五屆香港藝術節：曾韻 X 韋子健——圓號及鋼琴音樂會
+LOCATION:香港大会堂 音乐厅
+DESCRIPTION:HK$380\, HK$320\, HK$260\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Yun-Zeng-and-Zijian-Wei-H
+ orn-and-Piano-Recital
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_327e1638a2bf45b6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T070000Z
+DTEND:20270103T090000Z
+SUMMARY:2027 香港青年交響樂團周年音樂會「巨匠經典 · 交響共鳴—天鵝湖 與 巴松管」
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$130\, HK$100\, HK$80
+URL:https://www.lcsd.gov.hk/tc/mo/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a9ffdc78459d33a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:香港文化中心「樂器之王」- 管風琴教育系列2026 學員總結音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:免費節目
+URL:https://www.art-mate.net/tc/doc/102338
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7932a8e9b79fb758@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:Pro Arte 聖誕音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$150
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18942
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_38dd073cc74b6f62@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270316T120000Z
+DTEND:20270316T140000Z
+SUMMARY:第五十五屆香港藝術節：柳愛莎小提琴與張昊辰鋼琴演奏會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$480\, HK$380\, HK$280\, HK$180
+URL:https://www.hk.artsfestival.org/tc/programme/Esther-Yoo-Haochen-Zhang-
+ Duo-Recital?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_49fe73fdf316d9df@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270320T120000Z
+DTEND:20270320T140000Z
+SUMMARY:第五十五屆香港藝術節：管中萬象：陳瑋亮與林芍彬管風琴演奏會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$380\, HK$300\, HK$220\, HK$160
+URL:https://www.hk.artsfestival.org/tc/programme/Ryan-Chan-and-Anne-Lam-Or
+ gan-Recital?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_84eb6be06536e78d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270314T070000Z
+DTEND:20270314T090000Z
+SUMMARY:第五十五屆香港藝術節：韓經arte愛樂樂團 X SM Classics：K-pop音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$1\,380\, HK$1\,180\, HK$880\, HK$680
+URL:https://www.hk.artsfestival.org/tc/programme/Hankyung-arte-Philharmoni
+ c-X-SM-Classics-K-pop-Concert?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2a4f5d02f717f4d8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270219T120000Z
+DTEND:20270219T140000Z
+SUMMARY:第五十五屆香港藝術節：傑登．伊積 — 祖高與蒙特利爾交響樂團
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$620\, HK$520\, HK$440\, HK$360\, HK$280\, HK$200
+URL:https://www.hk.artsfestival.org/tc/programme/Jaeden-Izik-Dzurko-with-t
+ he-Orchestre-Symphonique-de-Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b59ffd3380e90b53@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T114500Z
+DTEND:20270306T134500Z
+SUMMARY:第五十五屆香港藝術節：雷奈．雅各斯、巴．羅克樂團與蘇黎世合唱學院 — 巴赫 《聖約翰受難曲》
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$680\, HK$600\, HK$520\, HK$440\, HK$360\, HK$280
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19066
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7670f96176b4aed4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270218T120000Z
+DTEND:20270218T140000Z
+SUMMARY:第五十五屆香港藝術節：香港賽馬會藝粹系列：劉曉禹與蒙特利爾交響樂團
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$820\, HK$720\, HK$620\, HK$520\, HK$420\, HK$320
+URL:https://www.hk.artsfestival.org/tc/programme/Bruce-Liu-with-the-Orches
+ tre-symphonique-de-Montreal?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9f7452c9e5323b8f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270315T113000Z
+DTEND:20270315T133000Z
+SUMMARY:第五十五屆香港藝術節：萊比錫聖多馬合唱團與萊比錫布業大廳樂團 — 巴赫 《聖馬太受難曲》
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$1\,080\, HK$920\, HK$760\, HK$600\, HK$440\, HK$280
+URL:https://www.hk.artsfestival.org/tc/programme/Bachs-St-Matthew-Passion?
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4a9b4f2c7ee247ec@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:冬日交響
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$988\, HK$788\, HK$388\, HK$188
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18942
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c79b35904d6be701@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T113000Z
+DTEND:20261223T133000Z
+SUMMARY:《星音》聖誕合唱音樂會
+LOCATION:东九文化中心 樂館
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18955
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6f7946bad8b087d5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T063000Z
+DTEND:20261213T083000Z
+SUMMARY:《第三十八屆九龍城區學校音樂匯演》
+LOCATION:高山剧场 剧院
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18945
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_15025192483f3c5b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:妖魅誌異:從白蛇到鬼滅的中樂之旅
+LOCATION:荃湾大会堂 文娱厅
+DESCRIPTION:HK$220
+URL:https://www.facebook.com/loksumco
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a3c32f6c86ef53e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T064500Z
+DTEND:20261213T084500Z
+SUMMARY:「冬日開懷集」系列：《香港聖樂團七十周年音樂會系列III：聖誕感恩頌》
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$380\, HK$280\, HK$180
+URL:https://www.oratorio.org.hk/web/zh/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_39e820dd07c1b315@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270116T120000Z
+DTEND:20270116T140000Z
+SUMMARY:泛亞交響樂團﹕《黃河．梁祝》音樂會
+LOCATION:荃湾大会堂 演奏厅
+DESCRIPTION:HK$280\, HK$240\, HK$200
+URL:https://www.instagram.com/pan_asia_symphony_orchestra/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_1905d0fe6a1957d1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270117T070000Z
+DTEND:20270117T090000Z
+SUMMARY:泛亞交響樂團﹕《黃河．梁祝》音樂會
+LOCATION:元朗剧院 演艺厅
+DESCRIPTION:HK$220\, HK$200
+URL:https://www.instagram.com/pan_asia_symphony_orchestra/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f5cca87cdd0f678c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T120000Z
+DTEND:20261212T140000Z
+SUMMARY:香港愛樂民樂團「民樂新氣象」音樂會：思．念
+LOCATION:元朗剧院 演艺厅
+DESCRIPTION:HK$280\, HK$200\, HK$140
+URL:https://www.facebook.com/hkmlco
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_04287e941b113b28@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261221T113000Z
+DTEND:20261221T133000Z
+SUMMARY:蘇家慶學生音樂會2026
+LOCATION:沙田大会堂 文娱厅
+DESCRIPTION:HK$100
+URL:https://www.youtube.com/@soflutemario
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e777687e64b57cc4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T111500Z
+DTEND:20270101T131500Z
+SUMMARY:2027南區少年兒童合唱團新年音樂會
+LOCATION:上环文娱中心 剧院
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19069
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_aa48f100c0c9d167@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261211T113000Z
+DTEND:20261211T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c36562904d93ebf0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T063000Z
+DTEND:20261212T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e4f5dcbca4aeeb25@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T113000Z
+DTEND:20261212T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_501a401a299826c1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T070000Z
+DTEND:20261213T090000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d121fcc5f1ee8c08@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4f918f8ad1ddbb24@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e883aae69c216dc6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T063000Z
+DTEND:20261219T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f1b04f98ca321d3a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_740633c533726843@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T063000Z
+DTEND:20261220T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7a658bf3d2bdbd2d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3f5146f067da0ba7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261222T113000Z
+DTEND:20261222T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c109a9fa27922896@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T113000Z
+DTEND:20261223T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d86928822d274165@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T063000Z
+DTEND:20261224T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,080 (限量貴賓票)\, HK$820\, HK$660\, HK$480\, HK$320\, HK$180
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a6c5f311d7727860@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T113000Z
+DTEND:20261224T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_49bc1b7512311a72@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T063000Z
+DTEND:20261225T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_34b80c0a1df9bbb7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261225T113000Z
+DTEND:20261225T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a17c04c5840084cf@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T063000Z
+DTEND:20261226T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_13f736dc0c706524@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_468ac4677b5f14df@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T063000Z
+DTEND:20261227T083000Z
+SUMMARY:香港芭蕾舞團：《胡桃夾子》
+LOCATION:香港文化中心 大劇院
+DESCRIPTION:HK$1\,280 (限量貴賓票)\, HK$920\, HK$760\, HK$560\, HK$400\, HK$260
+URL:https://hksl.org/zh-hant/concert/hong-kong-ballet-the-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ba94977e6ed96831@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ab0f5d648ebc2359@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T113000Z
+DTEND:20270109T133000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_62b5fad6354a126b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T070000Z
+DTEND:20270110T090000Z
+SUMMARY:《我的音樂日記》 麥萊叔叔的超級玩具王國
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$480\, HK$300\, HK$200\n羅西尼/雷史碧基編·《奇妙的玩具店》：終曲\n柴可夫斯基·《胡桃夾子》，
+ 作品71：玩具士兵進行曲\n比才/麥萊編·《兒童遊戲》，作品22：陀螺\n金恩在/桑南布歷克/IDO/24/朴洪俊/麥萊編·《Kpop獵魔女團》：
+ 燦金\n奧東諾爾/坎貝爾/麥萊編·《湯瑪士小火車》
+URL:https://hksl.org/zh-hant/concert/alasdairs-super-kingdom-of-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_62cb15b688f721eb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270201T044000Z
+DTEND:20270201T064000Z
+SUMMARY:Panasonic Proudly Sponsors Good Music This Lunch 午間室樂音樂會
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:免費入場 (毋須登記，屆時請於音樂會前台領取門票，憑票對號入座)\n羅賓遜·巴松管三重奏小組曲（2014） 巴松管：廖冬保、
+ 田口美奈子、歐啟詩 *\n博特西尼·《羅西尼幻想曲》 大提琴：朴詩媛 低音大提琴：永井雅美 鋼琴：查海倫 *\n嘉蘿普·《小片段》（2000） 小
+ 提琴：羅莎莉 大提琴：葉俊禧 * 單簧管：陳秋媛 鋼琴：羅乃新 *\n李察‧史特勞斯·弦樂六重奏（自《隨想曲》，作品85） 小提琴：蔡君賢、潘迦薇
+  中提琴：龍君蔚、陳敏聰 大提琴：葉俊禧 *、何國芝 *\n哈察圖良·單簧管、小提琴及鋼琴三重奏 單簧管：禹希秀 小提琴：陳倬朗 鋼琴：李嘉齡（駐
+ 團藝術家 2010-2011）*
+URL:https://hksl.org/zh-hant/concert/good-music-this-lunch-1-feb/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bb2f0d2cc7e0d0da@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270213T063000Z
+DTEND:20270213T083000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a7a46038890ef95e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270213T090000Z
+DTEND:20270213T110000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6e342e8f2b755d51@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T063000Z
+DTEND:20270214T083000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d78be3ed434ba4dd@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270214T090000Z
+DTEND:20270214T110000Z
+SUMMARY:寶寶愛音樂
+LOCATION:香港大会堂 劇院
+DESCRIPTION:HK$420\, HK$300\n貝多芬·《12首對舞》，WoO 14（選段）\n艾爾加·《愛之祝福》\n貝多芬·F大調第六
+ 交響曲，作品68，「田園」：第一樂章（選段）\n德布西·《月光曲》\n莫扎特·F大調嬉遊曲，K138：第三樂章
+URL:https://hksl.org/zh-hant/concert/good-music-for-babies-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ff988853c0c8eb16@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270217T120000Z
+DTEND:20270217T140000Z
+SUMMARY:雙簧管法式狂想
+LOCATION:香港大会堂 音樂廳
+DESCRIPTION:HK$580\, HK$380\, HK$240\n佛瑞·《佩利亞與梅麗桑德》組曲，作品80\n德布西/斯維斯特里尼編·雙簧
+ 管及英國管狂想曲\n巴克里·雙簧管及弦樂隊夜曲（2001）（亞洲首演）\n比才·C大調第一交響曲
+URL:https://hksl.org/zh-hant/concert/francoix-leleux-french-delights/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_1f862efb998c8b40@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270226T113000Z
+DTEND:20270226T133000Z
+SUMMARY:Chamber Gems by Hong Kong Sinfonietta
+LOCATION:香港中文大学 利希慎音樂廳
+DESCRIPTION:免費入場，需預先登記 (詳情容後公布)
+URL:https://hksl.org/zh-hant/concert/chamber-gems-by-hong-kong-sinfonietta
+ -26-feb/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a8d37a7df7e80d08@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270303T044000Z
+DTEND:20270303T064000Z
+SUMMARY:Panasonic Proudly Sponsors Good Music This Lunch 午間室樂音樂會
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:免費入場 (毋須登記，屆時請於音樂會前台領取門票，憑票對號入座)\n哈爾沃森·帕薩卡利亞舞曲（根據韓德爾主題而作） 小提琴：
+ 楊淇煜 中提琴：龍君蔚\n鮑雲·C小調圓號及弦樂五重奏，作品85 圓號：包文慶 小提琴：周業瑋 *、周止善 中提琴：陳敏聰 大提琴：葉俊禧 *\n
+ 盧托斯瓦夫斯基·雙簧管、單簧管及巴松管三重奏 雙簧管：徐智雨 單簧管：禹希秀 巴松管：廖冬保\n格拉祖諾夫·A大調弦樂五重奏，作品39：第一樂章 
+ 小提琴：陳倬朗、潘迦薇 中提琴：龍君蔚 大提琴：何國芝、葉俊禧 *
+URL:https://hksl.org/zh-hant/concert/good-music-this-lunch-3-mar/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_25d3e40895ea905f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270306T070000Z
+DTEND:20270306T090000Z
+SUMMARY:聽見芭蕾
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:HK$400\, HK$280
+URL:https://hksl.org/zh-hant/concert/lets-listen-music-for-the-ballet/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_db133dac3e34ed1d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T070000Z
+DTEND:20270307T090000Z
+SUMMARY:聽見芭蕾
+LOCATION:元朗剧院 演藝廳
+DESCRIPTION:HK$400\, HK$280
+URL:https://hksl.org/zh-hant/concert/lets-listen-music-for-the-ballet/
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ba86b4814adb9728@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270131T113000Z
+DTEND:20270131T133000Z
+SUMMARY:《日月星辰》— 喇沙舊生中樂團音樂會
+LOCATION:荃湾大会堂 演奏厅
+DESCRIPTION:HK$250\, HK$180
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19055
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3645666088187168@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T070000Z
+DTEND:20261220T090000Z
+SUMMARY:童真仰望
+LOCATION:荃湾大会堂 演奏厅
+DESCRIPTION:HK$420\, HK$320
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18952
+ 9
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7327ab5baa5dcd0d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T083000Z
+DTEND:20261227T103000Z
+SUMMARY:NHKP青年弦樂團聖誕音樂會
+LOCATION:荃湾大会堂 文娱厅
+DESCRIPTION:HK$120
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18954
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_0c99516e40933259@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T114500Z
+DTEND:20270122T134500Z
+SUMMARY:Fun Fun中聽貝多芬2027經典名曲慈善音樂會
+LOCATION:香港文化中心 音乐厅
+DESCRIPTION:HK$880\, HK$580\, HK$380\, HK$180
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=19051
+ 5
+END:VEVENT
+END:VCALENDAR

@@ -89,8 +89,8 @@ export default function KnowledgeLibraryPage({
       .then((data) => {
         if (!cancelled) setIndex(data);
       })
-      .catch((reason) => {
-        if (!cancelled) setError(reason instanceof Error ? reason.message : String(reason));
+      .catch(() => {
+        if (!cancelled) setError("请检查网络连接后重试。");
       });
     return () => {
       cancelled = true;
@@ -163,7 +163,7 @@ export default function KnowledgeLibraryPage({
         if (difficulty !== allOption && work.difficulty !== difficulty) return false;
         if (liveOnly && work.upcomingEventCount === 0) return false;
         if (!normalizedQuery) return true;
-        return [
+        const searchable = [
           work.title,
           work.originalTitle,
           work.composerName,
@@ -172,7 +172,8 @@ export default function KnowledgeLibraryPage({
           work.summary,
           ...work.tags,
         ].filter((value): value is string => Boolean(value))
-          .some((value) => value.toLocaleLowerCase("zh-CN").includes(normalizedQuery));
+          .join(" ").toLocaleLowerCase("zh-CN");
+        return normalizedQuery.split(/\s+/).every((word) => searchable.includes(word));
       })
       .sort(sortWorks);
   }, [composer, difficulty, genre, genreFamily, index, liveOnly, period, query]);
@@ -184,9 +185,10 @@ export default function KnowledgeLibraryPage({
         if (period !== "all" && item.periodKey !== period) return false;
         if (liveOnly && item.upcomingEventCount === 0) return false;
         if (!normalizedQuery) return true;
-        return [item.name, item.originalName, item.period]
+        const searchable = [item.name, item.originalName, item.period]
           .filter((value): value is string => Boolean(value))
-          .some((value) => value.toLocaleLowerCase("zh-CN").includes(normalizedQuery));
+          .join(" ").toLocaleLowerCase("zh-CN");
+        return normalizedQuery.split(/\s+/).every((word) => searchable.includes(word));
       })
       .sort((left, right) => (left.birthYear ?? 9999) - (right.birthYear ?? 9999) || left.name.localeCompare(right.name, "zh-CN"));
   }, [index, liveOnly, period, query]);
@@ -239,7 +241,8 @@ export default function KnowledgeLibraryPage({
       <section className="knowledge-library knowledge-library-state" role="alert">
         <BookOpenText size={30} />
         <h1>作品目录加载失败</h1>
-        <p>未能读取已发布的作品索引：{error}</p>
+        <p>{error}</p>
+        <button type="button" onClick={onBack}>返回演出</button>
         <button type="button" onClick={() => window.location.reload()}>重新加载</button>
       </section>
     );
@@ -260,14 +263,12 @@ export default function KnowledgeLibraryPage({
       <header className="library-hero">
         <div className="library-hero-copy">
           <button type="button" className="library-back" onClick={onBack}>返回演出</button>
+          <a className="library-back" href="?sources=knowledge">知识资料来源</a>
           <span>知识库 · {index.composers.length} 位作曲家 · {index.works.length} 部作品</span>
-          <h1>沿着音乐史，找到下一部作品</h1>
-          <p>从时期、作曲家和体裁进入作品，也从近期舞台回到音乐本身。</p>
+          <h1>古典音乐作品库</h1>
+
         </div>
-        <div className="library-score-mark" aria-hidden="true">
-          <strong>{String(index.works.length).padStart(2, "0")}</strong>
-          <span>WORKS<br />IN LIBRARY</span>
-        </div>
+
       </header>
 
       <nav className="library-view-tabs" aria-label="知识库视图">
@@ -522,7 +523,7 @@ function ComposerDirectory({
   })).filter((group) => group.composers.length);
   return <div className="library-directory">
     <div className="library-directory-toolbar">
-      <label className="library-search"><Search size={17} /><span className="sr-only">搜索作曲家</span><input value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索作曲家" /></label>
+      <label className="library-search"><Search size={17} /><span className="sr-only">搜索作曲家</span><input type="search" value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索作曲家" /></label>
       <label className="library-live-toggle"><input type="checkbox" checked={liveOnly} onChange={(event) => onLiveOnlyChange(event.target.checked)} /><CalendarDays size={16} /><span>近期有现场</span></label>
     </div>
     <PeriodFilterBar value={period} onChange={onPeriodChange} />
@@ -588,7 +589,7 @@ function WorkDirectory({
 }) {
   return <div className="library-directory">
     <div className="library-controls" aria-label="筛选作品">
-      <label className="library-search"><Search size={17} /><span className="sr-only">搜索作品</span><input value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索作品、作曲家或标签" /></label>
+      <label className="library-search"><Search size={17} /><span className="sr-only">搜索作品</span><input type="search" value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="搜索作品、作曲家或标签" /></label>
       <label><span>作曲家</span><select value={composer} onChange={(event) => onComposerChange(event.target.value)}><option>{allOption}</option>{composers.map((value) => <option key={value}>{value}</option>)}</select></label>
       <label><span>具体体裁</span><select value={genre} onChange={(event) => onGenreChange(event.target.value)}><option>{allOption}</option>{genres.map((value) => <option key={value}>{value}</option>)}</select></label>
       <label><span>聆听门槛</span><select value={difficulty} onChange={(event) => onDifficultyChange(event.target.value)}><option>{allOption}</option>{difficulties.map((value) => <option key={value}>{value}</option>)}</select></label>

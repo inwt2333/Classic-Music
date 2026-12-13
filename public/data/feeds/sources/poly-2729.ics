@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 辽阳大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_57ea1900736358ec@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T155959Z
+DTEND:20261231T175959Z
+SUMMARY:【非演出项目】探索艺术 畅想未来--辽阳大剧院艺术教育（青少年交响乐团）
+LOCATION:辽阳大剧院 大剧场
+DESCRIPTION:青少年交响乐团
+URL:https://lydjypoly.polyt.cn/#/detail?productId=9876600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ac7d8d4f27c068c8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270105T110000Z
+DTEND:20270105T130000Z
+SUMMARY:一起向未来”莫斯科新古典交响乐团2027新年音乐会
+LOCATION:辽阳大剧院 大剧场
+DESCRIPTION:莫斯科新古典交响乐团\n¥100 - ¥680
+URL:https://lydjypoly.polyt.cn/#/detail?productId=9947200
+END:VEVENT
+END:VCALENDAR

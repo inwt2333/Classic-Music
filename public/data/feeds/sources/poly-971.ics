@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 宁波文化广场大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_f76050616b07318d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:【2026“茧·声”演出季】《星河旅馆》金承志与上海彩虹室内合唱团2026-2027演出季宁波音乐会（合作演出）
+LOCATION:宁波文化广场大剧院
+DESCRIPTION:金承志与上海彩虹室内合唱团\n¥180 - ¥1280
+URL:https://nbpolytheatre.polyt.cn/#/detail?productId=9345400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_110678254c46c650@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T063000Z
+DTEND:20261220T083000Z
+SUMMARY:【2026“茧·声”演出季】《星河旅馆》金承志与上海彩虹室内合唱团2026-2027演出季宁波音乐会（合作演出）
+LOCATION:宁波文化广场大剧院
+DESCRIPTION:金承志与上海彩虹室内合唱团\n¥180 - ¥1280
+URL:https://nbpolytheatre.polyt.cn/#/detail?productId=9345400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_962a347f29636705@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261221T113000Z
+DTEND:20261221T133000Z
+SUMMARY:维也纳皇家交响乐团2027新年音乐会 一宁波站（租场代售）
+LOCATION:宁波文化广场大剧院
+DESCRIPTION:维也纳皇家交响乐团\n¥108 - ¥1280
+URL:https://nbpolytheatre.polyt.cn/#/detail?productId=9707300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_fd135e6d66d2d4b0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:【2026“茧·声”演出季】2027宁波市新年音乐会（合作演出）
+LOCATION:宁波文化广场大剧院
+DESCRIPTION:¥100 - ¥280\n歌剧·鹊贼 序曲\n歌剧·奥菲欧 序曲
+URL:https://nbpolytheatre.polyt.cn/#/detail?productId=10181500
+END:VEVENT
+END:VCALENDAR

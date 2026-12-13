@@ -19,11 +19,13 @@ export default function CalendarView({
   selectedId,
   month,
   onMonthChange,
+  onReset,
   onSelect,
 }: {
   events: ConcertEventSummary[];
   selectedId?: string;
   month: Date;
+  onReset: () => void;
   onMonthChange: (month: Date) => void;
   onSelect: (event: ConcertEventSummary) => void;
 }) {
@@ -32,7 +34,9 @@ export default function CalendarView({
     const grouped = new Map<string, ConcertEventSummary[]>();
     for (const event of events) {
       const key = eventDateKey(event.startTime);
-      grouped.set(key, [...(grouped.get(key) ?? []), event]);
+      const day = grouped.get(key);
+      if (day) day.push(event);
+      else grouped.set(key, [event]);
     }
     return grouped;
   }, [events]);
@@ -40,13 +44,11 @@ export default function CalendarView({
     () => events.filter((event) => eventDateKey(event.startTime).startsWith(monthValue)),
     [events, monthValue],
   );
-  const [activeDay, setActiveDay] = useState(() => eventDateKey(monthEvents[0]?.startTime ?? month));
+  const [selectedDay, setActiveDay] = useState("");
   const [expandedDays, setExpandedDays] = useState<Set<string>>(() => new Set());
-
-  useEffect(() => {
-    const firstEventDay = monthEvents[0] ? eventDateKey(monthEvents[0].startTime) : `${monthValue}-01`;
-    if (!activeDay.startsWith(monthValue)) setActiveDay(firstEventDay);
-  }, [activeDay, monthEvents, monthValue]);
+  const firstDay = [...eventsByDate.keys()].filter((day) => day.startsWith(monthValue)).sort()[0];
+  const activeDay = selectedDay.startsWith(monthValue) ? selectedDay : firstDay ?? `${monthValue}-01`;
+  const nearestDay = [...eventsByDate.keys()].sort()[0];
 
   useEffect(() => {
     setExpandedDays((current) => {
@@ -72,7 +74,10 @@ export default function CalendarView({
           <button title="上个月" aria-label="上个月" onClick={() => onMonthChange(new Date(month.getFullYear(), month.getMonth() - 1, 1))}>
             <ChevronLeft size={18} />
           </button>
-          <button className="today-button" onClick={() => onMonthChange(startOfMonth(new Date()))}>
+          <button className="today-button" onClick={() => {
+            setActiveDay(todayKey);
+            onMonthChange(startOfMonth(new Date(todayKey + "T12:00:00")));
+          }}>
             今天
           </button>
           <button title="下个月" aria-label="下个月" onClick={() => onMonthChange(new Date(month.getFullYear(), month.getMonth() + 1, 1))}>
@@ -81,6 +86,13 @@ export default function CalendarView({
         </div>
       </header>
 
+      {!monthEvents.length && <div className="month-empty" role="status">
+        {nearestDay ? "这个月没有匹配的演出" : "没有匹配的演出"}
+        {nearestDay ? <button onClick={() => {
+          setActiveDay(nearestDay);
+          onMonthChange(startOfMonth(new Date(nearestDay + "T12:00:00")));
+        }}>跳到首场演出</button> : <button onClick={onReset}>清除筛选</button>}
+      </div>}
       <div className="calendar-weekdays" aria-hidden="true">
         {weekdayLabels.map((day) => <span key={day}>周{day}</span>)}
       </div>
@@ -102,6 +114,7 @@ export default function CalendarView({
               <button
                 className="day-number"
                 aria-label={`${day.getMonth() + 1}月${day.getDate()}日，${dayEvents.length}场演出`}
+                aria-pressed={inMonth && key === activeDay}
                 disabled={!inMonth}
                 onClick={() => setActiveDay(key)}
               >
@@ -157,7 +170,7 @@ export default function CalendarView({
       </div>
 
       <section className="day-agenda" aria-label="当日演出">
-        <div className="agenda-heading">
+        <div className="agenda-heading" aria-live="polite">
           <h3>{formatDayHeading(activeDay)}</h3>
           <span>{activeDayEvents.length} 场</span>
         </div>
@@ -171,7 +184,7 @@ export default function CalendarView({
               <time>{event.timeLabel}</time>
               <span>
                 <strong>{event.title}</strong>
-                <small>{formatEventVenue(event)}</small>
+                <small>{event.city} · {formatEventVenue(event)}</small>
               </span>
             </button>
           ))

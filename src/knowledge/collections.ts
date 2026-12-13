@@ -1,3 +1,4 @@
+import { lowestTicketPrice } from "../utils";
 import type { ConcertEventSummary } from "../types";
 import type { KnowledgeIndex, KnowledgeWorkSummary } from "./types";
 
@@ -70,7 +71,7 @@ const definitions: CollectionDefinition[] = [
     title: "两百元以内听经典",
     description: "从最低公开票价不高于 200 元的场次中，选择已有作品指南可供听前了解的演出。",
     reason: "票价直接来自官网采集；免费场次也会纳入。",
-    matches: (_work, events) => events.some((event) => lowestPrice(event.price) <= 200),
+    matches: (_work, events) => events.some((event) => !event.price?.includes("HK$") && lowestTicketPrice(event.price) <= 200),
   },
 ];
 
@@ -110,11 +111,4 @@ export function isKnowledgeCollectionKey(value: string | null): value is Knowled
 function uniqueEvents(events: ConcertEventSummary[]) {
   return Array.from(new Map(events.map((event) => [event.id, event])).values())
     .sort((left, right) => left.startTime.localeCompare(right.startTime));
-}
-
-function lowestPrice(price?: string) {
-  if (!price) return Number.POSITIVE_INFINITY;
-  if (/免费/.test(price)) return 0;
-  const values = [...price.matchAll(/\d+(?:\.\d+)?/g)].map((match) => Number(match[0]));
-  return values.length ? Math.min(...values) : Number.POSITIVE_INFINITY;
 }

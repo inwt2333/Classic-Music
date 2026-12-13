@@ -36,7 +36,7 @@ export default function ReviewAccessGate({ children }: { children: ReactNode }) 
       <AccessPage icon={<LockKeyhole size={26} />} title="管理员登录" detail="审核工作台仅向管理员账号开放。">
         <form className="review-access-form" onSubmit={submit}>
           <input type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" placeholder="管理员邮箱" required />
-          <input type="password" value={password} onChange={(event) => setPassword(event.target.value)} autoComplete="current-password" placeholder="密码" minLength={8} required />
+          <input type="password" value={password} onChange={(event) => setPassword(event.target.value)} autoComplete="current-password" placeholder="密码" required />
           <button type="submit" disabled={sending}>{sending ? <LoaderCircle className="spin" size={16} /> : <KeyRound size={16} />}{sending ? "正在登录" : "登录"}</button>
         </form>
         {error ? <p className="account-error" role="alert">{error}</p> : null}

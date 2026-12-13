@@ -11,7 +11,8 @@ import {
   UserRound,
   X,
 } from "lucide-react";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { createPortal } from "react-dom";
 import { useAuth } from "../auth/AuthProvider";
 import { formatAuthError } from "../auth/auth-request";
 
@@ -36,15 +37,14 @@ export default function AccountControl({
   const [sending, setSending] = useState(false);
   const [notice, setNotice] = useState<Notice>(null);
   const [error, setError] = useState("");
+  const dialogRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     if (!open) return undefined;
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && !auth.passwordRecovery) closeDialog();
-    };
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [auth.passwordRecovery, open]);
+    const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    dialogRef.current?.focus();
+    return () => { if (trigger?.isConnected) trigger.focus(); };
+  }, [open]);
 
   useEffect(() => {
     if (auth.authError && !auth.user) setOpen(true);
@@ -69,6 +69,9 @@ export default function AccountControl({
   const closeDialog = () => {
     if (auth.passwordRecovery) return;
     setOpen(false);
+    setPassword("");
+    setPasswordAgain("");
+    setShowPassword(false);
     auth.dismissSignInRequest();
   };
 
@@ -85,7 +88,7 @@ export default function AccountControl({
   const submit = async (event: FormEvent) => {
     event.preventDefault();
     if (mode !== "password" && !email.trim()) return;
-    if ((mode === "login" || mode === "register" || mode === "password") && password.length < 8) {
+    if ((mode === "register" || mode === "password") && password.length < 8) {
       setError("密码至少需要 8 位字符。");
       return;
     }
@@ -103,7 +106,7 @@ export default function AccountControl({
     try {
       if (mode === "login") {
         await auth.signInWithPassword(email, password);
-        setOpen(false);
+        closeDialog();
         return;
       }
       if (mode === "register") {
@@ -115,7 +118,7 @@ export default function AccountControl({
             canResendConfirmation: true,
           });
         } else {
-          setOpen(false);
+          closeDialog();
         }
         return;
       }
@@ -180,11 +183,25 @@ export default function AccountControl({
         </button>
       )}
 
-      {open ? (
+      {open ? createPortal(
         <div className="modal-layer" role="presentation" onMouseDown={(event) => {
           if (event.target === event.currentTarget) closeDialog();
         }}>
-          <section className="feature-dialog account-dialog" role="dialog" aria-modal="true" aria-label="用户账号">
+          <section ref={dialogRef} tabIndex={-1} className="feature-dialog account-dialog" role="dialog" aria-modal="true" aria-label="用户账号"
+            onKeyDown={(event) => {
+              if (event.key === "Escape") {
+                event.stopPropagation();
+                closeDialog();
+              }
+              if (event.key !== "Tab") return;
+              const controls = event.currentTarget.querySelectorAll<HTMLElement>("button:not(:disabled), input:not(:disabled), a[href]");
+              const first = controls[0], last = controls[controls.length - 1];
+              if (event.shiftKey && (document.activeElement === first || document.activeElement === dialogRef.current)) {
+                event.preventDefault(); last?.focus();
+              } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault(); first?.focus();
+              }
+            }}>
             <header>
               <div><UserRound size={19} /><span><small>个人账号</small><strong>{auth.user && mode !== "password" ? accountName : modalTitle}</strong></span></div>
               {!auth.passwordRecovery ? <button type="button" onClick={closeDialog} aria-label="关闭账号窗口"><X size={19} /></button> : null}
@@ -254,8 +271,8 @@ export default function AccountControl({
                 ) : null}
                 {mode !== "forgot" ? (
                   <label>
-                    <span>{mode === "password" ? "新密码" : "密码"}</span>
-                    <span className="password-input"><input type={showPassword ? "text" : "password"} value={password} onChange={(event) => setPassword(event.target.value)} autoComplete={mode === "login" ? "current-password" : "new-password"} minLength={8} required /><button type="button" onClick={() => setShowPassword((value) => !value)} aria-label={showPassword ? "隐藏密码" : "显示密码"}>{showPassword ? <EyeOff size={16} /> : <Eye size={16} />}</button></span>
+                    <span>{mode === "password" ? "新密码" : "密码"}{mode !== "login" && <small>（至少 8 位）</small>}</span>
+                    <span className="password-input"><input type={showPassword ? "text" : "password"} value={password} onChange={(event) => setPassword(event.target.value)} autoComplete={mode === "login" ? "current-password" : "new-password"} minLength={mode === "login" ? undefined : 8} required /><button type="button" onClick={() => setShowPassword((value) => !value)} aria-pressed={showPassword} title={showPassword ? "隐藏密码" : "显示密码"} aria-label={showPassword ? "隐藏密码" : "显示密码"}>{showPassword ? <EyeOff size={16} /> : <Eye size={16} />}</button></span>
                   </label>
                 ) : null}
                 {mode === "register" || mode === "password" ? (
@@ -273,7 +290,7 @@ export default function AccountControl({
             )}
             {error || (!auth.user && auth.authError) ? <p className="account-error" role="alert">{error || auth.authError}</p> : null}
           </section>
-        </div>
+        </div>, document.body
       ) : null}
     </>
   );

@@ -1,0 +1,20 @@
+[
+  {"id":"hk-tsuen-wan-lcsd","name":"荃湾大会堂","venueIds":["87210045","87210046"]},
+  {"id":"hk-yuen-long-lcsd","name":"元朗剧院","venueIds":["87310051","87310196"]},
+  {"id":"hk-east-kowloon-lcsd","name":"东九文化中心","venueIds":["826817420","826817392","826817393"]},
+  {"id":"hk-sai-wan-ho-lcsd","name":"西湾河文娱中心","venueIds":["87710033","87710034"]},
+  {"id":"hk-sheung-wan-lcsd","name":"上环文娱中心","venueIds":["87810042"]},
+  {"id":"hk-ngau-chi-wan-lcsd","name":"牛池湾文娱中心","venueIds":["87410030"]},
+  {"id":"hk-sha-tin-lcsd","name":"沙田大会堂","venueIds":["36310036"]},
+  {"id":"hk-tuen-mun-lcsd","name":"屯门大会堂","venueIds":["76810049"]},
+  {"id":"hk-ko-shan-lcsd","name":"高山剧场","venueIds":["87610118"]},
+  {"id":"hk-pan-asia-lcsd","name":"泛亚交响乐团","presenter":"泛亞交響樂團主辦"},
+  {"id":"hk-oratorio-lcsd","name":"香港圣乐团","presenter":"香港聖樂團主辦"},
+  {"id":"hk-chinese-orchestra-lcsd","name":"香港中乐团","presenter":"香港中樂團主辦"},
+  {"id":"hk-youth-philharmonia-lcsd","name":"香港青年爱乐乐团慈善基金会","presenter":"香港青年愛樂樂團慈善基金會主辦"},
+  {"id":"hk-city-choir-lcsd","name":"香港城市合唱团","presenter":"香港城市合唱團主辦"},
+  {"id":"hk-field-choir-lcsd","name":"草田合唱团","presenter":"草田合唱團主辦"},
+  {"id":"hk-youth-symphony-lcsd","name":"港青交响协会","presenter":"港青交響協會主辦"},
+  {"id":"hk-lok-sum-lcsd","name":"乐心中乐团","presenter":"樂心中樂團主辦"},
+  {"id":"hk-phil-chinese-lcsd","name":"香港爱乐民乐团","presenter":"香港愛樂民樂團主辦"}
+]

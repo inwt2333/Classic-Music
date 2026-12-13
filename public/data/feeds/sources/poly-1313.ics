@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 东莞玉兰大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_56bae535f56e0ffc@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T120000Z
+DTEND:20261230T140000Z
+SUMMARY:【合作项目】12月30日 2027维也纳之声新年音乐会-维也纳宫廷圆舞曲交响乐团中国巡演-东莞站
+LOCATION:东莞玉兰大剧院 大剧场
+DESCRIPTION:维也纳宫廷圆舞曲交响乐团\n¥80 - ¥880
+URL:https://dgyldjy.polyt.cn/#/detail?productId=9620400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_5cfb5b5c2307bddb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T120000Z
+DTEND:20261231T140000Z
+SUMMARY:12月31日维也纳节日交响乐团新年音乐会
+LOCATION:东莞玉兰大剧院 大剧场
+DESCRIPTION:日维也纳节日交响乐团\n¥100 - ¥880\n歌剧·鲁斯兰与柳德米拉 序曲\n轻歌剧·美丽的加拉蒂亚 序曲\n一心一意 
+ 玛祖卡波尔卡，作品323\n印度舞妓 快速波尔卡，作品351\n万众团结 圆舞曲，作品443
+URL:https://dgyldjy.polyt.cn/#/detail?productId=9822400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d8f3b8adce7719c5@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:【合作项目】1月17日2027新年交响音乐会-东莞站
+LOCATION:东莞玉兰大剧院 大剧场
+DESCRIPTION:¥98 - ¥1080
+URL:https://dgyldjy.polyt.cn/#/detail?productId=10003200
+END:VEVENT
+END:VCALENDAR

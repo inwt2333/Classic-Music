@@ -7382,10 +7382,10 @@ summary:focus-visible {
 
 .source-directory-tabs {
   display: grid;
-  width: min(430px, 100%);
+  width: min(580px, 100%);
   margin: 24px 0 30px;
   padding: 4px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
   background: #f1f4f2;
   border: 1px solid #dfe5e2;
@@ -9458,12 +9458,12 @@ body {
 }
 
 .account-mode-tabs button {
-  min-height: 34px;
+  min-height: 44px;
   color: var(--muted);
   background: transparent;
   border: 0;
   border-radius: 3px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -9482,7 +9482,7 @@ body {
   color: #315e54;
   background: #edf5f1;
   border-left: 3px solid var(--teal);
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .account-login-form label {
@@ -9492,7 +9492,7 @@ body {
 
 .account-login-form label > span {
   color: #5d6964;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -9514,16 +9514,16 @@ body {
 }
 
 .password-input input {
-  padding-right: 42px;
+  padding-right: 48px;
 }
 
 .password-input button {
   position: absolute;
   top: 50%;
-  right: 5px;
+  right: 0;
   display: grid;
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   place-items: center;
   color: var(--muted);
@@ -9539,12 +9539,16 @@ body {
   justify-content: flex-end;
 }
 
+.account-login-form > button, .account-form-links button {
+  min-height: 44px;
+  font-size: 14px;
+}
+
 .account-form-links button {
   padding: 2px 0;
   color: var(--teal);
   background: transparent;
   border: 0;
-  font-size: 10px;
   cursor: pointer;
 }
 
@@ -9907,3 +9911,141 @@ body {
   font-size: 11px;
   color: #6b7a75;
 }
+
+.update-banner { position: fixed; z-index: 100; right: 18px; bottom: 18px; display: flex; max-width: min(520px, calc(100vw - 36px)); padding: 12px 14px; align-items: center; gap: 12px; color: #fff; background: #1d302d; border: 1px solid rgba(255,255,255,.16); border-radius: 8px; box-shadow: 0 12px 36px rgba(0,0,0,.22); }
+.update-banner > div { display: grid; min-width: 0; gap: 3px; flex: 1; }
+.update-banner strong { font-size: 12px; }
+.update-banner span { color: #c8d6d2; font-size: 11px; line-height: 1.45; }
+.update-banner button { display: inline-flex; min-height: 32px; padding: 0 10px; align-items: center; justify-content: center; gap: 5px; color: #1d302d; background: #f2cc8f; border: 0; border-radius: 4px; font: inherit; font-size: 11px; font-weight: 750; white-space: nowrap; }
+.update-banner button:disabled { opacity: .65; }
+.update-banner .update-dismiss { min-width: 28px; padding: 0; color: #e2ebe8; background: transparent; }
+
+/* The calendar pairs a printed-program masthead with an unfiltered stage photograph. */
+.app-shell {
+  width: min(1480px, 100%);
+  padding: 0 clamp(12px, 3.6vw, 56px) 32px;
+}
+body { background: #f6f4ed; }
+.app-shell > .app-header {
+  min-height: 72px;
+  padding-inline: 0;
+  color: var(--forest);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.app-shell .brand-block strong { color: var(--forest); }
+.app-shell .brand-block span { color: #58675e; }
+.app-shell .header-status { gap: clamp(3px, .8vw, 12px); }
+.app-shell .header-link {
+  color: #344c41;
+  border-color: transparent;
+  font-weight: 650;
+}
+.app-shell .header-link:hover { background: #e6e9de; }
+.app-shell .account-button { border-color: #b6c3b6; }
+.season-cover {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  min-height: clamp(192px, 19vw, 255px);
+  margin-bottom: 16px;
+  color: #faf5e6;
+  background: #193b32;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.season-copy {
+  align-self: center;
+  padding: clamp(18px, 3.4vw, 56px);
+}
+.season-date {
+  display: inline-block;
+  padding-bottom: 8px;
+  color: #e2c79c;
+  border-bottom: 1px solid #aa9674;
+  font: 600 13px/1.2 Georgia, "Songti SC", serif;
+}
+.season-copy h1 {
+  margin: .26em 0;
+  font: 600 clamp(32px, 4.2vw, 67px)/1.18 Georgia, "Noto Serif SC", "Songti SC", SimSun, serif;
+  letter-spacing: .04em;
+}
+.season-copy p { margin: 0; font-size: 14px; }
+.season-copy p span { margin-inline: 5px; color: #ab9b78; }
+.season-copy small { display: block; margin-top: 10px; color: #c9d6cb; font-size: 11px; }
+.season-photo { position: relative; min-width: 0; overflow: hidden; }
+.season-photo > img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.season-photo .cover-controls { padding: 3px 5px; background: #172b24e8; border-radius: 6px; }
+.season-photo .cover-controls > button { background: transparent; border: 0; }
+.app-shell > .command-bar { border-radius: 8px 8px 0 0; }
+.app-shell .global-search:focus-within { outline: 2px solid var(--teal); outline-offset: 1px; }
+.app-shell .quick-actions { border-radius: 0 0 8px 8px; }
+.app-shell .control-panel::before, .app-shell .detail-panel::before,
+.app-shell .event-card-shell.active .event-card::after { display: none; }
+.app-shell .event-card { padding-block: 17px; }
+.app-shell .event-title-row h2 { font-family: "Noto Serif SC", "Songti SC", SimSun, serif; }
+.app-shell .date-block strong { font-variant-numeric: tabular-nums; color: var(--wine); }
+.browse-only .detail-panel { display: none; }
+.page-loading { padding: 10vh 6vw; color: var(--forest); }
+@media (min-width: 1201px) {
+  .detail-panel.open .detail-close {
+    display: grid;
+    float: right;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    color: var(--forest);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .app-shell .workspace.browse-only { grid-template-columns: 218px minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .app-shell { padding: 0 10px 20px; }
+  .app-shell > .app-header { min-height: 58px; }
+  .app-shell .brand-block span { display: none; }
+  .season-cover { min-height: 159px; margin-bottom: 10px; grid-template-columns: 1.12fr 1fr; }
+  .season-copy { padding: 14px; }
+  .season-date { font-size: 11px; padding-bottom: 5px; }
+  .season-copy p { font-size: 12px; }
+  .season-copy small { font-size: 10px; line-height: 1.5; }
+  .season-copy time { display: inline-block; }
+  .season-photo .cover-controls { right: 6px; bottom: 6px; gap: 0; }
+  .season-photo .cover-dots { display: none; }
+  .season-photo .cover-controls > button { display: grid; width: 34px; height: 34px; }
+  .app-shell .command-bar { grid-template-columns: minmax(0, 1fr) auto; }
+}
+@media (max-width: 600px) { .update-banner { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); } .update-banner span { max-width: 190px; } }
+
+.reference-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 14px;
+  margin-block: 24px;
+}
+.reference-grid a {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 22px;
+  color: var(--forest);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  text-decoration: none;
+}
+.reference-grid span { font-size: 13px; }
+.reference-grid small { color: var(--teal); }
+.reference-grid a:hover { border-color: var(--teal); }
+
+.source-directory-search, .source-subscribe-links select {
+  padding: 8px 12px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel, white);
+  font: inherit;
+}
+.source-directory-search { width: min(100%, 30rem); margin: 0 0 16px; }

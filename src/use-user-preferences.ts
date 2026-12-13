@@ -17,7 +17,7 @@ import {
 } from "./user-preferences-cloud";
 
 export function useUserPreferences(userId?: string) {
-  const local = readLocalPreferences(userId);
+  const [local] = useState(() => readLocalPreferences(userId));
   const [follows, setFollowsState] = useState(local.follows);
   const [savedFilters, setSavedFiltersState] = useState(local.savedFilters);
   const [notificationHistory, setNotificationHistoryState] = useState(local.notificationHistory);

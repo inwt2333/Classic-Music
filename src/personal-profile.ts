@@ -42,6 +42,7 @@ export function savedFilterHref(filter: SavedFilter) {
   if (filter.query) params.set("q", filter.query);
   if (filter.datePreset !== "all") params.set("date", filter.datePreset);
   if (filter.city !== "全部城市") params.set("city", filter.city);
+  if (filter.sourceId) params.set("source", filter.sourceId);
   if (filter.venue !== "全部场馆") params.set("venue", filter.venue);
   if (filter.ensemble !== "全部乐团") params.set("ensemble", filter.ensemble);
   if (filter.genre !== "全部类型") params.set("genre", filter.genre);

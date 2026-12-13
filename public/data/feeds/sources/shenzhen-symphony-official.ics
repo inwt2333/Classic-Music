@@ -5,73 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:古典音乐演出日历 · 深圳交响乐团官网
 BEGIN:VEVENT
-UID:perf_46e96e010bae8358@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260904T120000Z
-DTEND:20260904T140000Z
-SUMMARY:深圳交响乐团2026-2027乐季开幕：布鲁克纳的苍穹
-LOCATION:深圳音乐厅 演奏大厅
-DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n安东·布鲁克纳·c小调第八交响曲
-URL:https://szyyt.com/performance/show_100000987069388.html
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_de4ee3680ffa173b@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260906T113000Z
-DTEND:20260906T133000Z
-SUMMARY:深圳交响乐团×深圳音乐厅特别呈现 漫游室内乐系列音乐会V 炽夜探戈
-LOCATION:深圳音乐厅 五楼小剧场
-DESCRIPTION:深圳交响乐团\n¥88 - ¥118\n罗琳娜•麦肯尼特（洛德·金 改编）：艾维拉探戈\n尼诺•罗塔（洛德·罗密欧与朱丽叶\
- n阿斯托尔•皮亚佐拉（洛德·金 改编）：布宜诺斯艾利斯午夜零时\n胡安•卡洛斯•科维安（洛德·金 改编）：怀旧\n雅各布•加德（洛德·金 改编）：
- 嫉妒
-URL:https://szyyt.com/performance/show_100001022094115.html
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_bb33e898351f3fcf@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260917T113000Z
-DTEND:20260917T133000Z
-SUMMARY:马林斯基剧院 x 深圳交响乐团 x 深圳歌剧舞剧院 歌剧《图兰朵》首演100周年纪念音乐会
-LOCATION:深圳音乐厅 演奏大厅
-DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n贾科莫·普契尼·图兰朵（音乐会版歌剧）
-URL:https://szyyt.com/performance/show_100001047298239.html
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_a75b383e136ddbe6@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261007T113000Z
-DTEND:20261007T133000Z
-SUMMARY:深圳交响乐团×深圳音乐厅特别呈现 漫游室内乐系列音乐会VI 弦上独白
-LOCATION:深圳音乐厅 五楼小剧场
-DESCRIPTION:深圳交响乐团\n¥88 - ¥118\n弗朗茨·舒伯特·c小调弦乐四重奏，D.703\n亚历山大·鲍罗丁·D大调第二弦乐四重
- 奏\n德米特里·肖斯塔科维奇·c小调第八弦乐四重奏，Op.110
-URL:https://szyyt.com/performance/show_100001033279885.html
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_0f8d051a4d184de0@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261016T113000Z
-DTEND:20261016T133000Z
-SUMMARY:新世界的“记忆” 深圳交响乐团2026-2027音乐季
-LOCATION:深圳音乐厅
-DESCRIPTION:深圳交响乐团\n扬·贝拉·节日序曲\n安东宁·德沃夏克·g小调钢琴协奏曲\,作品33\n安东宁·德沃夏克·e小调第九交响曲“
- 自新世界”\,作品95
-URL:http://www.sso.org.cn/infodetail.action?id=8a7d559d9eedeea001a013e794a
- 600cd&pid=305
-END:VEVENT
-BEGIN:VEVENT
-UID:perf_384dd1e014ee7aaf@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261127T120000Z
-DTEND:20261127T140000Z
-SUMMARY:深圳交响乐团2026-2027乐季——海之交响
-LOCATION:深圳音乐厅 演奏大厅
-DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n艾尔玛·兰普森·海之交响I\n艾尔玛·兰普森·海之交响Ⅱ\n克洛德·德彪西·大海
-URL:https://szyyt.com/performance/show_100000988433573.html
-END:VEVENT
-BEGIN:VEVENT
 UID:perf_8dd97e7476f6e81b@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261211T120000Z
 DTEND:20261211T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——布鲁克纳的浪漫
@@ -82,7 +17,7 @@ URL:https://szyyt.com/performance/show_100000989128224.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_f5d2b227832d0b74@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20261218T120000Z
 DTEND:20261218T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——醇享勃兰登堡
@@ -92,8 +27,31 @@ DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n约翰·塞巴斯蒂安·巴赫·F
 URL:https://szyyt.com/performance/show_100000989832713.html
 END:VEVENT
 BEGIN:VEVENT
+UID:perf_5b02535f641e942d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261224T113000Z
+DTEND:20261224T133000Z
+SUMMARY:深圳交响乐团×深圳音乐厅特别呈现 漫游室内乐系列音乐会VII 摇滚施特劳斯新年音乐会
+LOCATION:深圳音乐厅 五楼小剧场
+DESCRIPTION:深圳交响乐团\n¥60 - ¥280\n小约翰·施特劳斯（洛德·蝙蝠\n小约翰·施特劳斯（洛德·金 改编）：闲聊快速波尔卡，
+ Op. 214\n小约翰·施特劳斯（洛德·金 改编）：皇帝圆舞曲，Op. 437\n小约翰·施特劳斯（洛德·金 改编）：游览列车快速波尔卡，Op.
+  281\n小约翰·施特劳斯&约瑟夫·施特劳斯（洛德·金 改编）：拨弦波尔卡
+URL:https://szyyt.com/performance/show_100001054221398.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_a6e5b9fce89db7c2@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270122T120000Z
+DTEND:20270122T140000Z
+SUMMARY:深圳交响乐团2026-2027乐季——谭盾指挥·斯特拉文斯基-现代交响乐与协奏曲之夜
+LOCATION:深圳音乐厅 演奏大厅
+DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n伊戈尔·斯特拉文斯基·焰火\n谭盾·钢琴协奏曲\n伊戈尔·斯特拉文斯基·夜莺之歌\n
+ 伊戈尔·斯特拉文斯基·火鸟组曲
+URL:https://szyyt.com/performance/show_100001105393844.html
+END:VEVENT
+BEGIN:VEVENT
 UID:perf_52c2f62e43fab3e0@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270305T120000Z
 DTEND:20270305T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——庄严巨制
@@ -104,7 +62,7 @@ URL:https://szyyt.com/performance/show_100000990557195.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_41dc098254e33407@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270312T120000Z
 DTEND:20270312T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——命运的抉择
@@ -114,10 +72,10 @@ DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n路德维希・凡・贝多芬·�
 URL:https://szyyt.com/performance/show_100000991282867.html
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_ab3ae8cecc1388d3@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20270326T120000Z
-DTEND:20270326T140000Z
+UID:perf_2bdbc9c4c40399b8@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270328T120000Z
+DTEND:20270328T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——三生万物
 LOCATION:深圳音乐厅 演奏大厅
 DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n谢尔盖·拉赫玛尼诺夫·d小调第三钢琴协奏曲，作品30\n谢尔盖·拉赫玛尼诺夫·a小调
@@ -126,7 +84,7 @@ URL:https://szyyt.com/performance/show_100000991964858.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_45f1258c50b4ac2c@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270409T113000Z
 DTEND:20270409T133000Z
 SUMMARY:深圳交响乐团2026-2027乐季——乐圣与师徒--纪念贝多芬逝世200周年
@@ -138,7 +96,7 @@ URL:https://szyyt.com/performance/show_100000992661244.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_189c497984c0bf4e@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270423T120000Z
 DTEND:20270423T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——峰弦指上
@@ -149,7 +107,7 @@ URL:https://szyyt.com/performance/show_100000993332236.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_b42591e29a237e5c@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270507T120000Z
 DTEND:20270507T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——法兰西绮梦
@@ -160,7 +118,7 @@ URL:https://szyyt.com/performance/show_100000994034146.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_7d3be7939def15f8@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270521T120000Z
 DTEND:20270521T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——英伦之谜
@@ -171,7 +129,7 @@ URL:https://szyyt.com/performance/show_100000994712679.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_74439e3f35d12bfd@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270611T120000Z
 DTEND:20270611T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季——琴歌共舞
@@ -182,12 +140,24 @@ URL:https://szyyt.com/performance/show_100000995458514.html
 END:VEVENT
 BEGIN:VEVENT
 UID:perf_dfbbd9a0909c5829@classic-music
-DTSTAMP:20260828T122718Z
+DTSTAMP:20261210T181507Z
 DTSTART:20270709T120000Z
 DTEND:20270709T140000Z
 SUMMARY:深圳交响乐团2026-2027乐季闭幕：布鲁克纳的丰碑
 LOCATION:深圳音乐厅 演奏大厅
 DESCRIPTION:深圳交响乐团\n¥80 - ¥880\n凯里·特纳·兵马俑\n安东·布鲁克纳·E大调第七交响曲
 URL:https://szyyt.com/performance/show_100000996176323.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d053f609268b79eb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270109T113000Z
+DTEND:20270109T133000Z
+SUMMARY:拉赫林的疯狂一日 深圳交响乐团2025-2026音乐季
+LOCATION:深圳音乐厅
+DESCRIPTION:深圳交响乐团\n约翰·塞巴斯蒂安·巴赫·E大调第二小提琴协奏曲\n沃尔夫冈·阿玛多伊斯·莫扎特·A大调第五小提琴协奏曲\n费
+ 利克斯·门德尔松·e小调小提琴协奏曲\n路德维希·凡·贝多芬·D大调小提琴协奏曲\n谢尔盖·普罗科菲耶夫·g小调第二小提琴协奏曲
+URL:http://www.sso.org.cn/infodetail.action?id=8a7d559d9eedeea001a08a7f7ad
+ 800fb&pid=305
 END:VEVENT
 END:VCALENDAR

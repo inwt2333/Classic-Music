@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 东九文化中心（康文署）
+BEGIN:VEVENT
+UID:perf_c79b35904d6be701@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T113000Z
+DTEND:20261223T133000Z
+SUMMARY:《星音》聖誕合唱音樂會
+LOCATION:东九文化中心 樂館
+DESCRIPTION:免費節目
+URL:https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=18955
+ 3
+END:VEVENT
+END:VCALENDAR

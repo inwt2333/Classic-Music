@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 南宁
+BEGIN:VEVENT
+UID:perf_0327765838c18e8a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:《爱．大声告白》成都知更室内合唱团六周年专场音乐会
+LOCATION:广西文化艺术中心 大剧院
+DESCRIPTION:成都知更室内合唱团\n¥180 - ¥880
+URL:https://gxcac.polyt.cn/#/detail?productId=9784000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4fbb75b9adb15f5d@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261223T120000Z
+DTEND:20261223T140000Z
+SUMMARY:《向海八桂・新年回响》交响音乐会
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:
+URL:https://gxcac.polyt.cn/#/detail?productId=10194500
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9141a17a88dc07a9@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:交行有约 “艺”路同行——白俄罗斯国家大剧院交响乐团2027新年交响音乐会
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:白俄罗斯国家大剧院交响乐团\n¥100 - ¥880\n轻歌剧·轻骑兵 序曲 弗朗茨·苏佩\n费加罗的卡瓦蒂那·快给大忙人让
+ 路，选自歌剧《塞维利亚理发师》 焦阿基诺·罗西尼
+URL:https://gxcac.polyt.cn/#/detail?productId=10051500
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_426dfa83e82f78ef@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T140000Z
+DTEND:20261231T160000Z
+SUMMARY:与南宁·赴新声——乐启2027跨年交响音乐盛典
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:¥150 - ¥880\n春节序曲 （纯音乐）\n莫扎特·序曲“狄托的仁慈”\nC.圣桑·引子与回旋随想曲\nJ.奥芬巴赫·
+ 轻歌剧 地狱中的奥菲欧 序曲（纯音乐）\n小约翰·施特劳斯·蝙蝠序曲
+URL:https://gxcac.polyt.cn/#/detail?productId=10028000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ec194d1b4286241a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T110000Z
+DTEND:20261231T130000Z
+SUMMARY:维也纳皇家交响乐团2027新年音乐会
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥98 - ¥1080
+URL:https://gxcac.polyt.cn/#/detail?productId=9898400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3aeca1ff5fdab5aa@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T120000Z
+DTEND:20270101T140000Z
+SUMMARY:厦门爱歌室内合唱团专场音乐会『万物有声』巡演南宁站
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:厦门爱歌室内合唱团\n¥90 - ¥680
+URL:https://gxcac.polyt.cn/#/detail?productId=10047000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_447a54422f8a00df@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270102T120000Z
+DTEND:20270102T140000Z
+SUMMARY:厦门爱歌室内合唱团专场音乐会『万物有声』巡演南宁站
+LOCATION:广西文化艺术中心 音乐厅
+DESCRIPTION:厦门爱歌室内合唱团\n¥90 - ¥680
+URL:https://gxcac.polyt.cn/#/detail?productId=10047000
+END:VEVENT
+END:VCALENDAR

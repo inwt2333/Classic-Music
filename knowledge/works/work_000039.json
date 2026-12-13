@@ -111,6 +111,17 @@
   "updatedAt": "2026-08-27T12:00:00.000Z",
   "sources": [
     {
+      "id": "boosey-bartok-concerto",
+      "title": "乐队协奏曲 · 时长与配器",
+      "url": "https://www.boosey.com/cr/music/Bela-Bartok-Concerto-for-Orchestra/962",
+      "publisher": "Boosey & Hawkes 出版目录",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "instrumentation"
+      ]
+    },
+    {
       "id": "official-szsorch-bartok-cfo",
       "title": "许忠、祖克曼与苏州交响乐团音乐会",
       "url": "https://www.szsorch.com/2026-27-Music-Season/2087374603217092608.html",

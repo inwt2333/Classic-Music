@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 潍坊大剧院（保利票务）
+BEGIN:VEVENT
+UID:perf_eb93b70a0fbebda7@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:「合作演出」《四大名著》中西新交响经典传承名曲音乐会
+LOCATION:潍坊大剧院 音乐厅
+DESCRIPTION:¥100 - ¥216
+URL:https://weifangdajuyuan.polyt.cn/#/detail?productId=9606200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_517adff6bca617ee@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:「潍坊音乐厅」《白俄罗斯国家大剧院交响乐团2027新年音乐会》
+LOCATION:潍坊大剧院 音乐厅
+DESCRIPTION:白俄罗斯国家大剧院交响乐团\n¥80 - ¥480
+URL:https://weifangdajuyuan.polyt.cn/#/detail?productId=10105200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_abb22e981a3f0da3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270105T113000Z
+DTEND:20270105T133000Z
+SUMMARY:「合作演出」《维也纳皇家交响乐团2027新年音乐会》
+LOCATION:潍坊大剧院 歌剧厅
+DESCRIPTION:维也纳皇家交响乐团\n¥88 - ¥1080
+URL:https://weifangdajuyuan.polyt.cn/#/detail?productId=10017200
+END:VEVENT
+END:VCALENDAR

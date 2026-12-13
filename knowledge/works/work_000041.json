@@ -103,6 +103,18 @@
   "updatedAt": "2026-08-27T12:00:00.000Z",
   "sources": [
     {
+      "id": "tchaikovsky-research-sixth",
+      "title": "第六交响曲 · 编号与结构",
+      "url": "https://en.tchaikovsky-research.net/pages/Symphony_No._6",
+      "publisher": "Tchaikovsky Research",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "opus",
+        "movements"
+      ]
+    },
+    {
       "id": "official-shsymphony-pathetique",
       "title": "波嘉、张昊辰与上海交响乐团演绎普罗科菲耶夫和柴可夫斯基丨上海交响乐团音乐季",
       "url": "https://shsymphony.cn/symphonypc/index.html#/zh-CN/pc/musicale-detail?id=21777&supportSeat=Y",

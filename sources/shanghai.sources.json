@@ -220,6 +220,38 @@
       "city": "武汉",
       "venue": "武汉琴台大剧院",
       "pageSize": 100
+    },
+    {
+      "id": "hk-sinfonietta", "name": "香港小交响乐团官网", "adapter": "hksl-season",
+      "url": "https://hksl.org/zh-hant/concert/", "city": "香港", "venue": "香港大会堂"
+    },
+    {
+      "id": "hkphil-official",
+      "name": "香港管弦乐团官网",
+      "adapter": "hkphil-season",
+      "url": "https://www.hkphil.org/sc/concert",
+      "city": "香港",
+      "venue": "香港文化中心"
+    },
+    {
+      "id": "hk-city-hall-lcsd",
+      "name": "香港大会堂（康文署）",
+      "adapter": "lcsd-concert-hall",
+      "url": "https://www.lcsd.gov.hk/en/hkch/",
+      "feedUrl": "https://www.lcsd.gov.hk/datagovhk/event/events.xml",
+      "venueIds": ["87510008", "87510009", "87510010"],
+      "city": "香港",
+      "venue": "香港大会堂"
+    },
+    {
+      "id": "hk-cultural-centre-lcsd",
+      "name": "香港文化中心（康文署）",
+      "adapter": "lcsd-concert-hall",
+      "url": "https://www.lcsd.gov.hk/en/hkcc/",
+      "feedUrl": "https://www.lcsd.gov.hk/datagovhk/event/events.xml",
+      "venueIds": ["50110014", "50110016"],
+      "city": "香港",
+      "venue": "香港文化中心"
     }
   ]
 }

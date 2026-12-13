@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 太原
+BEGIN:VEVENT
+UID:perf_e5bd97b1b81f1643@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:音乐厅-“在爱的世界歌唱”李强和西安朱雀室内合唱团专场音乐会（剧场服务）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:李强和西安朱雀室内合唱团\n¥60 - ¥580
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=10026700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3750e349b5bb4ea3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T070000Z
+DTEND:20261219T090000Z
+SUMMARY:音乐厅-维也纳皇家交响乐团—2027新年音乐会（剧场服务）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥126 - ¥1280
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=9851400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3312473857ffbe3b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:音乐厅-维也纳皇家交响乐团—2027新年音乐会（剧场服务）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:维也纳皇家交响乐团\n¥126 - ¥1280
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=9851400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_da6df73d7adea6d4@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:音乐厅-音乐会-德国汉诺威交响乐团《2027新年交响音乐会》（剧场服务）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:德国汉诺威交响乐团\n¥80 - ¥880
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=10103400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_67101a473496a000@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:音乐厅-音乐会-德国汉诺威交响乐团X山西省交响乐团《2027新年交响音乐会》（剧场服务）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:德国汉诺威交响乐团X山西省交响乐团\n¥80 - ¥880
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=9989700
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b75c02e3c806497a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:音乐厅-冬日可爱—爱乐男声合唱团专场音乐会（合作）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:爱乐男声合唱团\n¥80 - ¥490
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=10139000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_1b9e33aa17201d70@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270105T113000Z
+DTEND:20270105T133000Z
+SUMMARY:音乐厅-音乐会-维也纳节日交响乐团新年音乐会（自营）
+LOCATION:山西大剧院 音乐厅
+DESCRIPTION:维也纳节日交响乐团\n¥72 - ¥480\n歌剧·鲁斯兰与柳德米拉 序曲\n轻歌剧·美丽的加拉蒂亚 序曲\n一心一意 玛祖
+ 卡波尔卡，作品323\n印度舞姬 快速波尔卡，作品351\n万众团结 圆舞曲，作品443
+URL:https://sxpolytheatre.polyt.cn/#/detail?productId=10176500
+END:VEVENT
+END:VCALENDAR

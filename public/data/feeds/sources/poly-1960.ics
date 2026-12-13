@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 福州海峡文化艺术中心（保利票务）
+BEGIN:VEVENT
+UID:perf_af852a2cca6f8bc3@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261222T120000Z
+DTEND:20261222T140000Z
+SUMMARY:【低至99元】12月22日汉堡新爱乐交响乐团新年音乐会
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:日汉堡新爱乐交响乐团\n¥80 - ¥380
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=10042600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_b835c0914b5ac873@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:（合作）【套票优惠】12月26日闽越留声——福建门虫合唱团合唱专场音乐会
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:福建门虫合唱团\n¥180 - ¥640
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=10158000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f560583c801ef01f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:【双人套票】12月27日2026市民音乐会——国际名家名团系列音乐会《乐享即兴木管五重奏音乐会》
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:¥30 - ¥150\n卡门 组曲（选段改编版）
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=10161800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_69b4b7a28cbbe11c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T120000Z
+DTEND:20261229T140000Z
+SUMMARY:（合作）【全场6折】12月29日维也纳之声2027新年音乐会
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:¥108 - ¥880
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=9712300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6c0cb7713d398eb0@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T113000Z
+DTEND:20261231T133000Z
+SUMMARY:（合作）【全场5折】12月31日《跨年 聆听2027》世界十大经典爱情名曲音乐会
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:¥80 - ¥380
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=9919300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_be4e9325c5359308@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T163000Z
+SUMMARY:（合作）【全场5折】12月31日《跨年 聆听2027》世界十大经典爱情名曲音乐会
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:¥50 - ¥380
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=9919300
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_eb713690a9c3fce6@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270103T120000Z
+DTEND:20270103T140000Z
+SUMMARY:【双人套票】2027年1月3日《格鲁吉亚国家爱乐乐团新年音乐会》企业合作场
+LOCATION:福州海峡文化艺术中心 歌剧院
+DESCRIPTION:格鲁吉亚国家爱乐乐团\n¥80 - ¥580
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=9980600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_9b92f16f8d9f6a7c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270130T113000Z
+DTEND:20270130T133000Z
+SUMMARY:(代售）【85折特惠】1月30日厦门爱歌室内合唱团『万物有声』专场音乐会 巡演福州站
+LOCATION:福州海峡文化艺术中心 音乐厅
+DESCRIPTION:日厦门爱歌室内合唱团\n¥100 - ¥680
+URL:https://fzhxwhyszx.polyt.cn/#/detail?productId=10108700
+END:VEVENT
+END:VCALENDAR

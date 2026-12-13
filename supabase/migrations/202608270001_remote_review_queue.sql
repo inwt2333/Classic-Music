@@ -29,3 +29,5 @@ create policy "remote_reviews_admin_write"
   to authenticated
   using (public.is_admin())
   with check (public.is_admin());
+
+commit;

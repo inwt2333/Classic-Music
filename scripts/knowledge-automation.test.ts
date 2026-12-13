@@ -118,6 +118,8 @@ const newCandidate = candidates.find((candidate) => candidate.opus === "作品99
 assert.equal(resolveExistingWork(existingCandidate, registry)?.workId, "work_test_five");
 assert.equal(resolveExistingWork(existingCandidate, registry)?.reason, "title");
 assert.equal(resolveExistingWork(newCandidate, registry), null);
+assert.equal(resolveExistingWork({ ...existingCandidate, opus: "作品42" }, registry), null);
+assert.equal(resolveExistingWork({ ...existingCandidate, title: "第五交响曲", opus: "作品125", alternateTitles: [] }, registry), null);
 
 const sourceBoundaryDataset: ConcertDataset = {
   ...dataset,

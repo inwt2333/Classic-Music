@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import type { ConcertDataset, ConcertEvent } from "../src/types";
+import { buildFeedIndex } from "./feeds";
 import {
   buildChanges,
   buildChangeEventSnapshot,
@@ -331,6 +332,8 @@ const dataset: ConcertDataset = {
   stats: { rawEvents: 2, normalizedEvents: 1, aiEnhancedEvents: 0, errors: [] },
 };
 const index = buildIndex(dataset);
+const subscribed = buildFeedIndex({ ...dataset, events: [] });
+assert.deepEqual(subscribed.sources["source-a"], { name: "来源 A", path: "feeds/sources/source-a.ics" });
 assert.equal(index.events.length, 1);
 assert.equal(index.events[0].hasProgram, true);
 assert.equal(index.events[0].programPreview[0].title, "C小调第五交响曲");
@@ -646,6 +649,7 @@ assert.deepEqual(changeHistory.latestChangeIds, [priceChanges.changes[0].id]);
 assert.deepEqual(changeHistory.changes.map((item) => item.id), [priceChanges.changes[0].id]);
 assert.equal(changeHistory.runs?.length, 1);
 assert.equal(mergeChangeHistory(changeHistory, priceChanges).changes.length, 1);
+assert.deepEqual(mergeChangeHistory(changeHistory, { ...priceChanges, changes: [] }).latestChangeIds, changeHistory.latestChangeIds);
 
 const failedDataset: ConcertDataset = {
   ...nextDataset,

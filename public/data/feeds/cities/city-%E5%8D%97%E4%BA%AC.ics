@@ -5,138 +5,184 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:古典音乐演出日历 · 南京
 BEGIN:VEVENT
-UID:perf_ec9fcb8c653f47f2@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260829T113000Z
-DTEND:20260829T130000Z
-SUMMARY:瞬息之境——克里斯蒂安·布莱克肖钢琴独奏音乐会
+UID:perf_a23ba1f919c689eb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T130000Z
+SUMMARY:江苏省演艺集团民族乐团《华彩绽放》2027新年音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:与费城管弦乐团\n¥80 - ¥480\n莫扎特·B小调柔板，作品号K.540\n舒曼·交响练习曲，作品号13\n舒伯特·降
- B大调第21号钢琴奏鸣曲，D.960
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238293072
+DESCRIPTION:江苏省演艺集团民族乐团\n指挥：杨春林 演奏：江苏省演艺集团民族乐团\n¥120 - ¥180\n民族管弦乐‌·新春乐 茅沅
+ 曲\n板胡与乐队‌·红军哥哥回来了 张长城 原野曲\n‌花腔女高音独唱·茉莉花变奏曲 杨春林改编\n民族管弦乐‌·美丽的凤尾竹 杨春林曲\n民族管
+ 弦乐‌·超级动感 Dan Morrissey曲
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=241410001
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_6e1709ed8f25b9a8@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260904T113000Z
-DTEND:20260904T130000Z
-SUMMARY:“永恒爱情”罗密欧与朱丽叶——谭利华、黄滨与江苏交响乐团纪念普罗科菲耶夫诞辰135周年交响音乐会
+UID:perf_f310a00877aca453@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T130000Z
+SUMMARY:【积分兑换】“舞夜巴黎”——苏萌遇见费利西安·布吕 古典吉他与手风琴音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:黄滨与江苏交响乐团\n指挥：谭利华\n¥80 - ¥280\n瓦格纳·黎恩济：序曲\n谢尔盖·谢尔盖耶维奇·普罗科菲耶夫·D
- 大调第一小提琴协奏曲，作品19\n谢尔盖·谢尔盖耶维奇·普罗科菲耶夫·罗密欧与朱丽叶 芭蕾组曲，作品64b
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238912026
+DESCRIPTION:¥80 - ¥480\n巴黎及世界各地的圆舞曲 （Valses de Paris et d'ailleurs）\n肖像组曲 
+ （Suite Retratos）
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=240054014
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_97d1df50315e7dd7@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260905T113000Z
-DTEND:20260905T130000Z
-SUMMARY:瑞士华裔钢琴家赵梅笛与欧洲音乐家室内乐团——演绎狂想曲与电影原声之夜音乐
+UID:perf_89453174ac24965c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261227T113000Z
+DTEND:20261227T130000Z
+SUMMARY:江苏大剧院2027新年音乐会-苏韵华章·乐迎新年音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:瑞士华裔钢琴家赵梅笛与欧洲音乐家室内乐团\n¥80 - ¥380\n乔治·格什温·蓝色狂想曲\n帕布罗·德·萨拉萨蒂·流浪者
- 之歌，作品20\n黄河钢琴协奏曲\n约翰·威廉姆斯·辛德勒的名单主题曲\n杰里·博克·屋顶上的提琴手主题曲
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239139005
+DESCRIPTION:苏州民族管弦乐团\n¥80 - ¥880\n茉莉花\n玫瑰三愿\n教我如何不想她\n国风\n礼貌歌 （新加坡）绿袖子（英国）
+ 苏珊娜（美国）卡门序曲（法国）等曲目串烧而成。
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=241226005
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_eb6a71cf9ce2cd59@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260919T113000Z
-DTEND:20260919T130000Z
-SUMMARY:2026年江苏省演艺集团民族乐团音乐季——《山海同鸣》民族管弦音乐会
+UID:perf_ecb9ec7c3529569a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261230T113000Z
+DTEND:20261230T130000Z
+SUMMARY:江苏大剧院2027新年音乐会——“英伦瑰宝”海梅·马丁与BBC威尔士国家交响乐团新年音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:年江苏省演艺集团民族乐团\n指挥：张伟\n¥80 - ¥180
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239529001
+DESCRIPTION:海梅·马丁与BBC威尔士国家交响乐团\n¥80 - ¥1280\n亨利埃特·雷尼–·C小调竖琴协奏曲\n柴可夫斯基 –·E小
+ 调第五交响曲
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=241298012
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_591b7ebdb0da05e7@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260920T113000Z
-DTEND:20260920T130000Z
-SUMMARY:南京市文旅消费政府补贴剧目2026“名家名团”系列-安东尼奥·帕帕诺爵士、刘晓禹和伦敦交响乐团音乐会
+UID:perf_ae6e3a4a641fc3cb@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261231T143000Z
+DTEND:20261231T155900Z
+SUMMARY:江苏大剧院2027新年音乐会 “璀璨迎新” 莫扎特之夜——江苏大剧院室内乐跨年音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:刘晓禹和伦敦交响乐团\n¥72 - ¥1630\n利亚多夫·魔湖，作品号62\n普罗科菲耶夫·C大调第三钢琴协奏曲，作品号2
- 6\n肖斯塔科维奇·D小调第五交响曲，作品号47
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238291104
+DESCRIPTION:并与维也纳爱乐乐团\n¥80 - ¥680
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=241314028
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_df34a89188583544@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20260924T113000Z
-DTEND:20260924T130000Z
-SUMMARY:“幻想与变奏”陈萨钢琴独奏音乐会
+UID:perf_3f40de14e98a6ec2@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270110T063000Z
+DTEND:20270110T083000Z
+SUMMARY:周末音乐会—郭志恒弹谈：巴赫《英国组曲》
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:陈萨受邀与世界知名乐团\n¥80 - ¥580\n勃拉姆斯·舒曼主题变奏曲，作品9\n舒曼·幻想曲集，作品12\n勃拉姆斯·
- C大调第一钢琴奏鸣曲，作品1\n李斯特·奉献，作品566（改编自舒曼）
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238578027
+DESCRIPTION:他合作的乐团包括萨尔茨堡莫扎特管弦乐团\n¥30\n约翰·塞巴斯蒂安·巴赫·英国组曲\n第⼀⾸ G⼩调·英国组曲 第三⾸\,
+  BWV 808\n第⼆⾸ F⼤调·英国组曲 第四⾸\, BWV 809\n第三⾸ E⼩调·英国组曲 第五⾸，BWV 810\n第四⾸ D⼩调·英
+ 国组曲 第六⾸，BWV 811
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=241316048
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_501579502bf85e00@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261004T113000Z
-DTEND:20261004T133000Z
-SUMMARY:“魏”你歌唱——中外经典声乐作品音乐会
+UID:perf_7eafb5c0461d58a1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270115T113000Z
+DTEND:20270115T130000Z
+SUMMARY:“致敬贝多芬”系列音乐会（一）——谭利华、谭小棠与江苏交响乐团音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:江苏交响乐团\n指挥：林友声\n¥80 - ¥1280\n比才·卡门序曲，选自比才歌剧卡门序曲\n威尔第·女人善变，选自威尔
- 第歌剧弄臣公爵的咏叹调\n雷昂卡瓦洛·先生们，女士们，可以开始了吗？，选自雷昂卡瓦洛歌剧丑角托尼奥的咏叹调\n雷昂卡瓦洛·穿上戏袍，选自雷昂卡瓦洛
- 歌剧丑角卡尼奥的咏叹调\n莱哈尔·你是我心中的挚爱，选自莱哈尔轻歌剧微笑王国苏城的咏叹调
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239251010
+DESCRIPTION:谭小棠与江苏交响乐团\n指挥：谭利华\n¥80 - ¥480\n贝多芬·爱格蒙特序曲\n贝多芬·C小调第三钢琴协奏曲，作品3
+ 7\n贝多芬·降E大调第三（英雄）交响曲，作品55
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=242221023
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_1ac573ed35488182@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261005T113000Z
-DTEND:20261005T130000Z
-SUMMARY:【积分兑换】月映山河——江苏大剧院室内乐音乐会
+UID:perf_3508275edc6b700c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270220T113000Z
+DTEND:20270220T130000Z
+SUMMARY:“国乐闹元宵”——无锡民族乐团元宵节音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:任中央民族乐团\n¥80 - ¥380
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239487004
+DESCRIPTION:无锡民族乐团\n指挥：孙鹏\n¥80 - ¥180\n李焕之·春节序曲\n邓雨贤·望春风\n张朝·绿·风之歌 （选自民族管弦
+ 乐组曲《七彩之和》）\n陈思昂·大运之河\n姜莹·丝绸之路
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=242221008
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_0db513999fa416a8@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261007T113000Z
-DTEND:20261007T130000Z
-SUMMARY:“循音·镇厅之宝”管风琴系列——“声声入沁 如风哥德堡”约尔格·哈卢贝克管风琴独奏音乐会
+UID:perf_eafd9085e575a82b@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270226T113000Z
+DTEND:20270226T130000Z
+SUMMARY:不止肖邦——彼得·雅布隆斯基钢琴独奏音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:资深教授创办斯图加特 il Gusto Barocco 巴洛克乐团\n¥80 - ¥380\nJ.S.巴赫·哥德堡变奏曲，B
- WV988
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238922002
+DESCRIPTION:随后便与众多乐团\n¥80 - ¥380\n肖邦·唐璜小夜曲，选自假面舞会，Op.34\n托卡塔，选自·第二钢琴奏鸣曲\n肖
+ 邦·歌剧〈曼鲁〉主题组曲，斯蒂文森改编
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=242194025
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_6cc0029bfad3b9e1@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261018T113000Z
-DTEND:20261018T130000Z
-SUMMARY:“仰望远方·致敬经典”——谢继群与南京民族乐团笛子独奏专场音乐会
+UID:perf_6c431b004b52cd87@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T063000Z
+DTEND:20270307T083000Z
+SUMMARY:“弦键芳华”——黄滨、史博阳小提琴钢琴奏鸣曲音乐会
 LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:谢继群与南京民族乐团\n指挥：张列\n¥80 - ¥380\n该曲为音乐剧场·桃花扇 中的低音笛独白段落，以深沉、悠远的低音
- 笛音色，刻画侯方域梦游莫愁湖的怅惘情境，旋律低回婉转、意境空灵。作品将古典文学意境与现代作曲语言相结合，戏剧张力饱满，是当代低音笛独奏代表作。\n
- 乐曲取材于琅琊山与·醉翁亭记 人文意境，1983 年由俞逊发实地采风创作。作品运用指击音、哨笛音等创新技法，以笛音描摹山林清幽、云雾缭绕之景，气韵
- 清逸、意境空灵，曾获上海音乐之春优秀创作奖，被称为 “当代音乐版《醉翁亭记》”。\n为纪念汤显祖·牡丹亭 问世 400 周年而作，选取游园、情殇、
- 还魂三个核心篇章，吸收《皂罗袍》《绕地游》等经典昆曲曲牌。以竹笛与民族管弦乐演绎杜丽娘生死爱恋，旋律婉转凄美、跌宕深情，是竹笛与戏曲融合的大型经典
- 组曲，亦为竹笛考级高级曲目。
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239111008
+DESCRIPTION:韩国广播交响乐团等众多世界一流乐团\n¥80 - ¥380\n格里格·F大调第一小提琴奏鸣曲，作品8\n福雷·A大调第一小提
+ 琴奏鸣曲，作品13\n克拉拉·舒曼·三首浪漫曲，作品22\n勃拉姆斯·D小调小提琴奏鸣曲，作品108
+URL:https://www.jsartcentre.org/new_ticket_del2.html?id=242071014
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_1b8834796ebba776@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261106T113000Z
-DTEND:20261106T132000Z
-SUMMARY:“弦弹西东”碰碰和亚历山大·波达切夫竖琴古筝重奏音乐会
-LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:也与许多欧洲和俄罗斯管弦乐团\n¥80 - ¥380\n中国舞曲串烧·彝族舞曲瑶族舞曲塔塔尔族舞曲Chinese Folk 
- Dance Medley:Yi Dance\, Yao Dance\, Tatar Dance
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=239520002
+UID:perf_2457711db64bd124@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261218T113000Z
+DTEND:20261218T133000Z
+SUMMARY:（非自营）且听天命《黑神话:悟空》全球音乐会
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥180 - ¥880
+URL:https://njbldjy.polyt.cn/#/detail?productId=9909400
 END:VEVENT
 BEGIN:VEVENT
-UID:perf_5a150e899717b79c@classic-music
-DTSTAMP:20260828T122718Z
-DTSTART:20261113T113000Z
-DTEND:20261113T130000Z
-SUMMARY:2026江苏大剧院“名家名团”“镜像莫扎特”系列——柏林爱乐巴洛克独奏家合奏团与柏林爱乐双首席音乐会
-LOCATION:江苏大剧院 --音乐厅
-DESCRIPTION:年由时任柏林爱乐乐团\n¥80 - ¥780\n莫扎特·降B大调第一小提琴协奏曲 K.207\n莫扎特·A大调单簧管协奏曲K
- .622（中提琴与乐队改编版）\n莫扎特·C小调柔板与赋格 K.546\n莫扎特·降E大调交响复协奏曲 K.364
-URL:https://www.jsartcentre.org/new_ticket_del2.html?id=238910074
+UID:perf_f59b614bc4b84205@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261219T113000Z
+DTEND:20261219T133000Z
+SUMMARY:（非自营）南京市文旅消费政府补贴剧目·2026 马克西姆“边界II”古典跨界钢琴演奏会·南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥266 - ¥955
+URL:https://njbldjy.polyt.cn/#/detail?productId=9681600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_3f41e260b7f80467@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+SUMMARY:（非自营）南京市文旅消费政府补贴剧目·2026 马克西姆“边界II”古典跨界钢琴演奏会·南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:¥266 - ¥955
+URL:https://njbldjy.polyt.cn/#/detail?productId=9681600
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_52646c9d2d656cb1@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261226T113000Z
+DTEND:20261226T133000Z
+SUMMARY:文润建邺·艺美生活·2026·保利周末音乐会·《古典圆桌派pro音乐会》
+LOCATION:南京保利大剧院 金色音乐厅
+DESCRIPTION:¥180 - ¥380
+URL:https://njbldjy.polyt.cn/#/detail?productId=10107400
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7f8c3303da30e001@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261229T113000Z
+DTEND:20261229T133000Z
+SUMMARY:维也纳皇家爱乐乐团新年音乐会
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:维也纳皇家爱乐乐团\n¥144 - ¥880
+URL:https://njbldjy.polyt.cn/#/detail?productId=9781800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_c598e36b5e42653f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:2027保利新年音乐会·维也纳春之声交响乐团新年音乐会——南京站
+LOCATION:南京保利大剧院 南京保利大剧院大剧场
+DESCRIPTION:保利新年音乐会·维也纳春之声交响乐团\n¥180 - ¥680
+URL:https://njbldjy.polyt.cn/#/detail?productId=9689000
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_97d38a212d3fa110@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270209T113000Z
+DTEND:20270209T133000Z
+SUMMARY:文润建邺·艺美生活·2027·保利周末音乐会·迎新春·盼芳菲新春音乐会
+LOCATION:南京保利大剧院 金色音乐厅
+DESCRIPTION:¥180 - ¥380\n4.致敬中国艺术歌曲·5.花之圆舞曲 （柴可夫斯基作曲）
+URL:https://njbldjy.polyt.cn/#/detail?productId=10184600
 END:VEVENT
 END:VCALENDAR

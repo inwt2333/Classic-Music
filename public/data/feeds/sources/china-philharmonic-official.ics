@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 中国爱乐乐团官网
+BEGIN:VEVENT
+UID:perf_7bae5f57a4b001cf@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:征途的变幻：张洁敏携手让 - 伊夫 · 蒂博戴演绎德彪西、圣 - 桑与拉威尔音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：张洁敏\n克劳德・德彪西·三首夜曲，L. 91 （仅演奏第一、二首）\n第一首·云\n第二首·节日\n
+ 卡米尔・圣 - 桑·F 大调第五钢琴协奏曲，作品 103\n莫里斯·拉威尔·西班牙狂想曲，M. 54
+URL:http://www.cpolive.com/col/col1701/art/2026/art_b2cf0a44f0f244fb8d0f9e
+ f935916c47.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2980fb235025a14f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:双峰的协奏： 俞峰携手吕思清演绎德沃夏克与肖斯塔科维奇音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：俞峰\n安东·德沃夏克·a 小调小提琴协奏曲，作品 53
+URL:http://www.cpolive.com/col/col1701/art/2026/art_d84586cc38dc4d8ea244fe
+ 70e014a3af.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_6a478b6f6a61569a@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:名剧笛中笛： 陈琳携手帕胡德与李筱熹演绎双长笛歌剧幻想之夜音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：陈琳\n彼得・伊里奇・柴可夫斯基·罗密欧与朱丽叶幻想序曲\n沃尔夫冈・阿玛迪乌斯・莫扎特·魔笛序曲，K
+ . 620\n罗伯特・福布斯·为长笛与乐队而作莫扎特歌剧魔笛主题幻想曲\n彼得・伊里奇・柴可夫斯基 / 盖伊·布劳恩斯坦·为长笛与乐队而作连斯基的
+ 咏叹调，选自歌剧叶甫盖尼·奥涅金，作品 24（配器：约埃尔・甘祖）\n彼得·伊里奇·柴可夫斯基·哈姆雷特幻想序曲，作品 67
+URL:http://www.cpolive.com/col/col1701/art/2026/art_c1e14df1f3d241a4be6858
+ 97a0ed19b5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_4de00f43448f794f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270228T000000Z
+DTEND:20270228T020000Z
+SUMMARY:大师的意象：西尔凡·坎布雷林携手贝特朗·夏玛尤演绎德彪西与拉威尔音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：西尔凡·坎布雷林\n克劳德・德彪西·牧神午后前奏曲，L. 86\n莫里斯・拉威尔·D 大调左手钢琴协奏
+ 曲，M. 82\n克劳德・德彪西·为管弦乐而作的意象集，L. 122
+URL:http://www.cpolive.com/col/col1701/art/2026/art_5ed90082d3c64788a17789
+ 3b4213b1ae.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_2fa53bb9a99a2d73@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270307T000000Z
+DTEND:20270307T020000Z
+SUMMARY:以经典致念：黄屹携手莱昂尼达斯·卡瓦科斯演绎勃拉姆斯双作音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：黄屹\n约翰内斯・勃拉姆斯·D 大调小提琴协奏曲，作品 77\n约翰内斯・勃拉姆斯·g 小调第一钢琴四
+ 重奏，作品 25（阿诺德·勋伯格改编的管弦乐版本)
+URL:http://www.cpolive.com/col/col1701/art/2026/art_51550ccc2f7c4a0d92d51a
+ 92918a39b0.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_7fb103f0a421ce84@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+SUMMARY:指弦画心象： 余隆携手左章与周颖演绎拉威尔、陈其钢与伯恩斯坦音乐会
+LOCATION:中山公园音乐堂
+DESCRIPTION:中国爱乐乐团\n指挥：余隆\n莫里斯・拉威尔·丑角的晨歌\n陈其钢·悲喜同源（为小提琴与管弦乐队而作）\n伦纳德・伯恩斯坦·
+ 第二交响曲焦虑年代（为钢琴与管弦乐队而作）
+URL:http://www.cpolive.com/col/col1701/art/2026/art_bc96ad698df14cf6948186
+ b42eb26822.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_e3c62b45b7689841@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270411T000000Z
+DTEND:20270411T020000Z
+SUMMARY:暗与光的角力： 克劳斯·彼得·弗洛携手刘孟捷演绎贝多芬与布鲁克纳音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：克劳斯·彼得·弗洛\n路德维希・凡・贝多芬·c 小调第三钢琴协奏曲，作品 37\n安东・布鲁克纳·降 
+ E 大调第四交响曲浪漫，WAB 104
+URL:http://www.cpolive.com/col/col1701/art/2026/art_d848933203774e68b02417
+ 76a9d6b443.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d7fb0c53274a7eba@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270508T000000Z
+DTEND:20270508T020000Z
+SUMMARY:声音的纪念碑： 余隆携手马蒂亚斯·格内与俄罗斯
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：余隆\n德米特里・肖斯塔科维奇·降 b 小调第十三交响曲娘子谷，作品 113
+URL:http://www.cpolive.com/col/col1701/art/2026/art_1738fe3ceb9b4fd9b5ac19
+ 7ced6ba675.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_ce0c2c21246ebc01@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270516T000000Z
+DTEND:20270516T020000Z
+SUMMARY:未竟之境： 古斯塔夫·库恩携手阿尔班·格哈特演绎舒曼和布鲁克纳音乐
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：古斯塔夫·库恩\n罗伯特・舒曼·a 小调大提琴协奏曲，作品 129\n安东・布鲁克纳·d 小调第九交响
+ 曲，WAB 109
+URL:http://www.cpolive.com/col/col1701/art/2026/art_5556147fa7694229ae2e65
+ 8f4827eef7.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_efd4f1e20524191e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270521T000000Z
+DTEND:20270521T020000Z
+SUMMARY:巨人的成长： 安德里斯·波嘉与王雅伦演绎普罗科菲耶夫专场音乐会
+LOCATION:北京保利剧院
+DESCRIPTION:中国爱乐乐团\n指挥：安德里斯·波嘉\n谢尔盖・普罗科菲耶夫·D 大调第一交响曲古典，作品 25\n谢尔盖・普罗科菲耶夫·C
+  大调第三钢琴协奏曲，作品 26\n谢尔盖・普罗科菲耶夫·降 B 大调第五交响曲，作品 100
+URL:http://www.cpolive.com/col/col1701/art/2026/art_333825d309004bceb3fdbf
+ 240de32837.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_17f2607746a6ad38@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270525T000000Z
+DTEND:20270525T020000Z
+SUMMARY:中国爱乐乐团成立 27 周年特别音乐会
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团
+URL:http://www.cpolive.com/col/col1701/art/2026/art_afff5e1c215d4de9ae7006
+ ffafbed2c4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_832d63dd97165c8e@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270605T000000Z
+DTEND:20270605T020000Z
+SUMMARY:古典正青春： 青年艺术家们演绎古典音乐作品
+LOCATION:中山公园音乐堂
+DESCRIPTION:中国爱乐乐团
+URL:http://www.cpolive.com/col/col1701/art/2026/art_e0cbe8b330b84847ad9836
+ ff3d556c98.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_dedaed0db4783949@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270611T000000Z
+DTEND:20270611T020000Z
+SUMMARY:决围的号角： 余隆演绎肖斯塔科维奇第七交响曲
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：余隆\n德米特里・肖斯塔科维奇·C 大调第七交响曲列宁格勒，作品 60
+URL:http://www.cpolive.com/col/col1701/art/2026/art_664c577e3ee240448b4a0a
+ 504d9b7c7f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_f6743e1b0c0d0908@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270626T000000Z
+DTEND:20270626T020000Z
+SUMMARY:中国爱乐乐团 2026-2027 音乐季闭幕音乐会 凯旋蓄远征： 黄屹与王紫桐演绎贝多芬与李斯特
+LOCATION:国家大剧院 音乐厅
+DESCRIPTION:中国爱乐乐团\n指挥：黄屹\n路德维希・凡・贝多芬·莱奥诺拉第三序曲，作品 72b\n弗朗茨・李斯特·降 E 大调第一钢琴协
+ 奏曲，S. 124\n路德维希・凡・贝多芬·c 小调第五交响曲，作品 67
+URL:http://www.cpolive.com/col/col1701/art/2026/art_b39b0b705e5442a092bfa6
+ 5f4f6894f6.html
+END:VEVENT
+END:VCALENDAR

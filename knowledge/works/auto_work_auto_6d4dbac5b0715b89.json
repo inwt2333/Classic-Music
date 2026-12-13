@@ -117,6 +117,18 @@
   "updatedAt": "2026-08-09T01:24:36.448Z",
   "sources": [
     {
+      "id": "dvorak-b180",
+      "title": "第三弦乐五重奏 · B.180",
+      "url": "https://www.antonin-dvorak.cz/en/work/string-quintet-no-3-in-e-flat-major-op-97-b180/",
+      "publisher": "德沃夏克作品目录",
+      "accessedAt": "2026-12-11",
+      "supports": [
+        "title",
+        "opus",
+        "instrumentation"
+      ]
+    },
+    {
       "id": "official_a07a5d7289a5",
       "title": "上交室内乐 2：北极星四重奏演绎莫扎特与德沃夏克丨上海交响乐团音乐季",
       "url": "https://shsymphony.cn/symphonypc/index.html#/zh-CN/pc/musicale-detail?id=21805&supportSeat=Y",

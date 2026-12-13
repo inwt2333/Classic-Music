@@ -5,6 +5,17 @@ const supabasePublishableKey = import.meta.env?.VITE_SUPABASE_PUBLISHABLE_KEY?.t
 
 export const supabaseConfigured = Boolean(supabaseUrl && supabasePublishableKey);
 
+export function needsSessionRestore() {
+  if (!supabaseConfigured) return false;
+  if (window.location.hash.includes("access_token=") || new URLSearchParams(window.location.search).has("code")) return true;
+  try {
+    const project = new URL(supabaseUrl!).hostname.split(".")[0];
+    return Boolean(localStorage.getItem(`sb-${project}-auth-token`));
+  } catch {
+    return true;
+  }
+}
+
 let clientPromise: Promise<SupabaseClient | null> | undefined;
 
 export function getSupabase() {
@@ -20,6 +31,9 @@ export function getSupabase() {
         persistSession: true,
       },
     },
-  ));
+  )).catch((error) => {
+    clientPromise = undefined;
+    throw error;
+  });
   return clientPromise;
 }

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "mapping_mozart_k543",
+      "workId": "work_mozart_k543",
+      "composers": [
+        "莫扎特",
+        "Wolfgang Amadeus Mozart",
+        "Mozart"
+      ],
+      "titles": [
+        "降 E 大调第三十九交响曲",
+        "第三十九交响曲",
+        "第39交响曲",
+        "Symphony No. 39 in E-flat major"
+      ],
+      "opus": [
+        "K. 543",
+        "KV 543"
+      ],
+      "method": "reviewed-exact",
+      "reviewedAt": "2026-12-10T16:00:00.000Z"
+    }
+  ]
+}

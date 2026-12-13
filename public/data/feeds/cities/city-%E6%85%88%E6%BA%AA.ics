@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 慈溪
+BEGIN:VEVENT
+UID:perf_4068840bf4d0e52f@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270101T113000Z
+DTEND:20270101T133000Z
+SUMMARY:慈溪大剧院九周年庆演出季——和美银行之夜一 格鲁吉亚国家爱乐乐团新年音乐会
+LOCATION:慈溪大剧院 大剧场
+DESCRIPTION:和美银行之夜一 格鲁吉亚国家爱乐乐团\n¥50 - ¥680
+URL:https://cixidjy.polyt.cn/#/detail?productId=10193200
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_d269b0f2b761e937@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270313T113000Z
+DTEND:20270313T133000Z
+SUMMARY:慈溪大剧院九周年庆演出季——吕思清小提琴独奏音乐会
+LOCATION:慈溪大剧院 大剧场
+DESCRIPTION:¥50 - ¥696
+URL:https://cixidjy.polyt.cn/#/detail?productId=10193500
+END:VEVENT
+END:VCALENDAR

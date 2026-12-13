@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Classic-Music//Concert Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:古典音乐演出日历 · 衢州
+BEGIN:VEVENT
+UID:perf_db9ac7f121ca0097@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20261222T110000Z
+DTEND:20261222T130000Z
+SUMMARY:【衢州】年末大戏演出季·《奥地利维也纳新年之声交响乐团新年音乐会》（合作项目）
+LOCATION:衢州保利大剧院 大剧场
+DESCRIPTION:奥地利维也纳新年之声交响乐团\n¥100 - ¥680
+URL:https://qzbldjy.polyt.cn/#/detail?productId=10120800
+END:VEVENT
+BEGIN:VEVENT
+UID:perf_bcdd3b03a7d1973c@classic-music
+DTSTAMP:20261210T181507Z
+DTSTART:20270107T110000Z
+DTEND:20270107T130000Z
+SUMMARY:【衢州】年末大戏演出季·《罗马尼亚交响乐团新年音乐会》
+LOCATION:衢州保利大剧院 大剧场
+DESCRIPTION:罗马尼亚交响乐团
+URL:https://qzbldjy.polyt.cn/#/detail?productId=10139500
+END:VEVENT
+END:VCALENDAR

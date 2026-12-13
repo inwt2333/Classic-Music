@@ -3,12 +3,24 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import {
   extractPolytProgram,
+  mapPolytLocation,
   mapPolytTicketStatus,
   parsePolytRecommendList,
   parsePolytShowList,
+  isPolytClassicalConcert,
 } from "./poly-theatre";
 
 async function main() {
+  assert.equal(isPolytClassicalConcert({ name: "经典电影金曲交响音乐会", category: "音乐会", subCategory: "交响乐/管弦乐" }), false);
+  assert.equal(isPolytClassicalConcert({ name: "理查德·克莱德曼钢琴音乐会", category: "音乐会", subCategory: "其他" }), false);
+  assert.equal(isPolytClassicalConcert({ name: "拉威尔弦乐四重奏", category: "其他", subCategory: "其他" }), true);
+  assert.equal(isPolytClassicalConcert({ name: "钢琴家的人生", category: "戏剧", subCategory: "其他" }), false);
+  assert.deepEqual(mapPolytLocation({ name: "【柳州站】钢琴演奏会", place: "广西文化艺术中心", city: "城中" },
+    { venueName: "柳州市李宁体育馆" }, { city: "南宁", venue: "广西文化艺术中心" }),
+    { city: "柳州", venue: "柳州市李宁体育馆", hall: undefined });
+  assert.deepEqual(mapPolytLocation({ name: "交响音乐会", place: "深圳音乐厅", city: "" },
+    { venueName: "演奏大厅" }, { city: "深圳", venue: "深圳音乐厅" }),
+    { city: "深圳", venue: "深圳音乐厅", hall: "演奏大厅" });
   const fixtureDir = resolve(process.cwd(), "scripts/fixtures/poly-theatre-wuhan");
   const list = parsePolytRecommendList(await readFile(resolve(fixtureDir, "list-page1.json"), "utf8"));
 
